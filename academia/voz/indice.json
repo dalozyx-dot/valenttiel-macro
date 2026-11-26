@@ -1,0 +1,102 @@
+{
+ "lecciones": {
+  "fed": [
+   "4e8b2cedea",
+   "0850cfd01a",
+   "d2e4c26121",
+   "95c6a9b7cc",
+   "55ddbf6a0c",
+   "9a552144d4"
+  ],
+  "cpi": [
+   "d5db968be3",
+   "cc72b2cbe2",
+   "5d30b3d7e2",
+   "e0b89e8226",
+   "8f55b1d0a9",
+   "c720b60620"
+  ],
+  "pce": [
+   "e7e500861e",
+   "d3f0387ea2",
+   "5985b977a1",
+   "e12f3aa320",
+   "48a1dab289",
+   "a178a08d50"
+  ],
+  "ppi": [
+   "3b7f8a479d",
+   "97e51391fe",
+   "4b5f1ee5fb",
+   "ba63adad82",
+   "98d42f5214",
+   "68b32cb50d"
+  ],
+  "nfp": [
+   "d5a7caab6f",
+   "4a3091a44b",
+   "b329e045cf",
+   "cfbcb200b1",
+   "32692d4860",
+   "d7c3fa64bd"
+  ],
+  "subsidios": [
+   "4e0193798f",
+   "98db305b0b",
+   "158c968de8",
+   "e7c71861ff",
+   "b7be5a086f",
+   "ac5bfa23a0"
+  ],
+  "pib": [
+   "4444a97cf0",
+   "f880f84bb3",
+   "a10023db56",
+   "eb2e67f21b",
+   "b7c30045ad",
+   "ec5210a016"
+  ],
+  "consumo": [
+   "0ae81aee0f",
+   "1989b52661",
+   "da5feed955",
+   "88a2cdfdd0",
+   "3eb985da09",
+   "ea9dc04e00"
+  ],
+  "ism": [
+   "6159b74501",
+   "b5ac251b4f",
+   "331110e418",
+   "8affb1165e",
+   "94bc09f90a",
+   "a89d158a4a"
+  ],
+  "bonos": [
+   "0a8fe52603",
+   "00bdd79a41",
+   "d2ca9f3335",
+   "c92076f02e",
+   "a38cd7851d",
+   "8704dbd0f7"
+  ],
+  "petroleo": [
+   "742456988c",
+   "1e11a2b5e2",
+   "276467bfeb",
+   "c588729655",
+   "30ab1bd4db",
+   "c37c5b58e7"
+  ],
+  "mundo": [
+   "ee68bbc0c8",
+   "c867a54a77",
+   "f7bd9e9aaa",
+   "8513f86c30",
+   "b9edbf5507",
+   "1656e871c2"
+  ]
+ },
+ "ext": "m4a",
+ "voz": "Piper es_MX-claude-high"
+}
