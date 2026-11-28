@@ -39,7 +39,7 @@ PLANES:[
  consistencia:'Ningún día puede superar el 40 % de la ganancia total (opción de 30 %). Solo en la evaluación.',
  dias:'3 (4 con la opción de 30 %)',contratos:'4 minis / 40 micros',
  noticias:'Permite operar noticias de nivel 1.',overnight:'',
- split:'',retiro:'Al pasar elegís para siempre: Flex (cada 5 días ganadores) o Daily (diario, con pérdida diaria de 1.000 USD en 50K).',
+ split:'',retiro:'Al pasar elegís para siempre: Flex (cada 5 días ganadores, tope de 2.500 USD en cuentas compradas desde el 1/9/2026 y 3.000 USD en las anteriores) o Daily (diario, con colchón de 2.100 USD, tope de 1.250 USD en cuentas compradas desde el 1/9/2026 y 1.000 USD en las anteriores, y pérdida diaria de 1.000 USD).',
  precio:'',
  extra:'Sin tarifa de activación.',
  pierde:'Tocás el piso de 2.000 USD en cualquier momento.',
