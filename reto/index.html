@@ -6,7 +6,7 @@
 <title>Liga de Disciplina | Valenttiel Macro</title>
 <meta name="description" content="Competencia semanal de disciplina. Hasta 100 puntos por día por cumplir tu plan. Gratis y con apodo.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#070B0A">
+<meta name="theme-color" content="#070A12">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Valenttiel Macro">
 <meta property="og:locale" content="es_AR">
@@ -24,7 +24,7 @@
 <style>
 /* Layout: primero tu puesto, después tu semana en siete barras, después la tabla. Todo lo demás es secundario. */
 :root{
-  --bg:#070B0A;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.12);--glass:rgba(17,26,22,.6);--glass2:rgba(28,41,35,.66);--field:rgba(6,10,9,.6);
+  --bg:#070A12;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.12);--glass:rgba(17,26,22,.6);--glass2:rgba(28,41,35,.66);--field:rgba(6,10,9,.6);
   --mint:#5FD0A0;--aqua:#5CC6D6;--amber:#EBB24A;--down:#F08A7B;--on:#06110C;
   --f:'Geist',ui-sans-serif,system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;color-scheme:dark;
 }
@@ -142,6 +142,7 @@ option{background:#101815;color:#F1F6F3}
 @media(max-width:860px){.logros{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}.cols>.stack{display:contents}.reglas{grid-template-columns:minmax(0,1fr);gap:14px}}
 @media(max-width:560px){.logros{grid-template-columns:minmax(0,1fr)}.cal{gap:3px}.semana{gap:6px}.semana .col{height:96px;border-radius:11px}.semana .col b{font-size:12px}.pista{grid-template-columns:repeat(5,minmax(0,1fr))}.cifras{grid-template-columns:repeat(2,minmax(0,1fr))}.glass{padding:20px}.btns .btn{flex:1 1 auto}}
 </style>
+<link rel="stylesheet" href="../tema.css">
 </head>
 <body>
 <div class="aura" aria-hidden="true"></div>
@@ -383,7 +384,7 @@ function tablero(foco){
 function dibujar(){
   var W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d'),y=E.yo,F='Geist, system-ui, sans-serif';
   var luz=function(cx,cy,r,col){var g=x.createRadialGradient(cx,cy,0,cx,cy,r);g.addColorStop(0,col);g.addColorStop(1,'rgba(7,11,10,0)');x.fillStyle=g;x.fillRect(0,0,W,H)};
-  x.fillStyle='#070B0A';x.fillRect(0,0,W,H);luz(60,120,900,'rgba(60,180,130,.5)');luz(1080,900,760,'rgba(58,150,178,.42)');luz(540,2000,700,'rgba(212,150,52,.3)');
+  x.fillStyle='#070A12';x.fillRect(0,0,W,H);luz(60,120,900,'rgba(60,180,130,.5)');luz(1080,900,760,'rgba(58,150,178,.42)');luz(540,2000,700,'rgba(212,150,52,.3)');
   var g=x.createLinearGradient(90,0,990,0);g.addColorStop(0,'#5FD0A0');g.addColorStop(1,'#5CC6D6');
   var t=function(s,px,py,f,col,al){x.font=f;x.fillStyle=col;x.textAlign=al||'left';x.fillText(s,px,py)};
   var cabe=function(s,peso,max,ancho){var z=max;do{x.font=peso+' '+z+'px '+F;z-=2}while(x.measureText(s).width>ancho&&z>26);return x.font};
