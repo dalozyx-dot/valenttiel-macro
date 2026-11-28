@@ -84,3 +84,31 @@ a{color:var(--azul2)}
 .puerta .ir{color:var(--azul2)}
 .promo-l{background:rgba(255,152,0,.08);box-shadow:inset 0 0 0 1px rgba(255,152,0,.35)}.promo-l b{color:#FF9800}
 .tag.promo{color:#131722;background:#FF9800}
+
+/* ---------- botón de modo ---------- */
+.modo{border:0;background:var(--panel2);color:var(--ink);width:34px;height:34px;border-radius:50%;font-size:16px;line-height:1;display:inline-grid;place-items:center;cursor:pointer;flex:none;transition:background .2s}
+.modo:hover{background:#363A45}
+header.top nav .modo{margin-left:4px;width:30px;height:30px;font-size:14px}
+.modo.flota{position:fixed;left:14px;bottom:14px;z-index:50}
+
+/* ---------- modo descanso: cálido, menos luz azul, menos contraste, sin animaciones ---------- */
+html[data-tema=descanso]{
+  --bg:#1D1A16;--panel:#25211C;--panel2:#302B24;--line:#3A342C;
+  --ink:#D8CDBC;--ink-fuerte:#EDE3D2;--muted:#9C907E;
+  --glass:#25211C;--glass2:#25211C;--field:#1D1A16;
+  --azul:#C99A5B;--azul2:#D9B27E;--mint:#C99A5B;--aqua:#D9B27E;
+  --up:#7FAE8F;--down:#D27B6A;--red:#D27B6A;
+  --imp3:#D27B6A;--imp2:#D9A05B;--imp1:#CBB76A;--amber:#D9A05B;
+  --a:#C99A5B;--b:#D9B27E;
+}
+html[data-tema=descanso] body{font-size:17px;line-height:1.7}
+html[data-tema=descanso] .top{background:rgba(29,26,22,.96)}
+html[data-tema=descanso] .join,html[data-tema=descanso] .btn.main,html[data-tema=descanso] .fseg button[aria-pressed=true],html[data-tema=descanso] .materia button[aria-pressed=true]{color:#1D1A16;background:var(--azul)}
+html[data-tema=descanso] .join:hover,html[data-tema=descanso] .btn.main:hover{background:var(--azul2)}
+html[data-tema=descanso] .regs button[aria-pressed=true],html[data-tema=descanso] .paises button[aria-pressed=true],html[data-tema=descanso] .seg button[aria-pressed=true],html[data-tema=descanso] .dias button[aria-pressed=true]{background:rgba(201,154,91,.16);box-shadow:inset 0 0 0 1px rgba(201,154,91,.6)}
+html[data-tema=descanso] .fund.n3{background:linear-gradient(90deg,rgba(210,123,106,.1),var(--panel) 40%);box-shadow:inset 3px 0 0 var(--imp3);border-color:rgba(210,123,106,.3)}
+html[data-tema=descanso] .glass .fund,html[data-tema=descanso] .glass .mpaso,html[data-tema=descanso] .card .res div,html[data-tema=descanso] .firma .pierde{background:#211E19}
+html[data-tema=descanso] .btn{background:var(--panel2)}html[data-tema=descanso] .btn:hover,html[data-tema=descanso] .modo:hover{background:#3A342C}
+html[data-tema=descanso] .modo{background:var(--panel2)}
+html[data-tema=descanso] .tv,html[data-tema=descanso] .tradingview-widget-container{filter:sepia(.35) saturate(.8) brightness(.92)}
+html[data-tema=descanso] *,html[data-tema=descanso] *::before,html[data-tema=descanso] *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
