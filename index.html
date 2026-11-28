@@ -20,13 +20,13 @@
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#070B0A">
+<meta name="theme-color" content="#070A12">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
 <style>
 /* Layout: luz difusa que se mueve detrás, todo lo demás quieto y con aire. La pieza propia es la curva de cada activo alrededor del minuto del dato. */
 :root{
-  --bg:#070B0A;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.1);--glass:rgba(17,26,22,.55);--glass2:rgba(28,41,35,.6);
+  --bg:#070A12;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.1);--glass:rgba(17,26,22,.55);--glass2:rgba(28,41,35,.6);
   --mint:#5FD0A0;--aqua:#5CC6D6;--amber:#EBB24A;--up:#5FD0A0;--down:#F08A7B;
   --f:'Geist',ui-sans-serif,system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark;
@@ -285,6 +285,7 @@ footer .wrap{display:grid;gap:8px}
 @media (max-width:860px){.cols{display:flex;flex-direction:column;gap:clamp(40px,5vw,60px)}.cols>.stack{display:contents}.cols>.stack:last-child>*{order:2}.cols #prox{order:-1}.cols section:has(.fuentes){order:3}.gloss{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}.clock{display:none}.join{margin-left:auto}.tabs{order:2;width:100%}table{font-size:14px}th,td{padding-left:8px}.cta .btn,.door .btn{width:100%;text-align:center}.days button{grid-template-columns:minmax(0,1fr);gap:2px}.agenda>li{grid-template-columns:78px minmax(0,1fr)}.rank>button{grid-template-columns:92px minmax(0,1fr) 62px;gap:10px;font-size:14px}.facts{grid-template-columns:minmax(0,1fr);gap:10px}.glass{padding:22px}.tabs a{padding-inline:11px}}
 </style>
+<link rel="stylesheet" href="tema.css">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -739,10 +740,24 @@ function agendaBox(d){
   const pon=()=>{us.hidden=vistaAg!=='us';mu.hidden=vistaAg!=='mundo';bs.forEach((b,i)=>b.setAttribute('aria-pressed',String(['us','mundo'][i]===vistaAg)));};
   caja.append(el('div',{class:'regcab'},el('h2',{text:'Fundamentales'}),el('div',{class:'regs',role:'group','aria-label':'Región'},bs)),us,mu);pon();return caja;
 }
+/* La línea de la sesión: un trazo dorado que se dibuja una vez detrás del título (decorativo, no es un precio). */
+function trazo(semi){
+  const NS='http://www.w3.org/2000/svg',W=720,H=300,n=46;let h=2166136261;for(const c of String(semi))h=Math.imul(h^c.charCodeAt(0),16777619);
+  const rnd=()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);return((h^=h>>>16)>>>0)/4294967296;};
+  let y=200,ys=[];for(let i=0;i<n;i++){y+=(rnd()-.47)*26-(i>n*.6?5:0);y=Math.max(40,Math.min(250,y));ys.push(y);}
+  const pts=ys.map((v,i)=>[i/(n-1)*W,v]);let dd='M'+pts[0][0]+' '+pts[0][1];
+  for(let i=1;i<pts.length;i++){const[x0,y0]=pts[i-1],[x1,y1]=pts[i],cx=(x0+x1)/2;dd+=` C${cx} ${y0} ${cx} ${y1} ${x1} ${y1}`;}
+  const s=(t,a,...k)=>{const e=document.createElementNS(NS,t);for(const x in a)e.setAttribute(x,a[x]);k.forEach(c=>e.append(c));return e;};
+  const [lx,ly]=pts[pts.length-1];
+  return s('svg',{class:'trazo',viewBox:`0 0 ${W} ${H}`,'aria-hidden':'true'},
+    s('defs',{},s('linearGradient',{id:'trazoG',x1:'0',x2:'1'},s('stop',{offset:'0','stop-color':'#D8B260','stop-opacity':'0'}),s('stop',{offset:'.55','stop-color':'#D8B260','stop-opacity':'.55'}),s('stop',{offset:'1','stop-color':'#F2D894'})),
+      s('linearGradient',{id:'trazoA',x1:'0',x2:'0',y1:'0',y2:'1'},s('stop',{offset:'0','stop-color':'#D8B260','stop-opacity':'.16'}),s('stop',{offset:'1','stop-color':'#D8B260','stop-opacity':'0'}))),
+    s('path',{class:'ar',d:dd+` L${W} ${H} L0 ${H} Z`}),s('path',{class:'ln',d:dd}),s('circle',{class:'halo',cx:lx-4,cy:ly,r:5}),s('circle',{class:'pt',cx:lx-4,cy:ly,r:4.5}));
+}
 function pintar(d,box,archivo,anima){
   const pend=archivo?[]:sinResumir(d),esHoy=d.fecha===isoDia(new Date()),top=medidas(d).sort((a,b)=>Math.abs(veces(b))-Math.abs(veces(a))).slice(0,6);
   box.classList.toggle('in',!!anima);
-  const hero=el('div',{class:'hero'},
+  const hero=el('div',{class:'hero'},archivo?null:trazo(d.fecha),
     el('p',{class:'stamp'},diaLargo(d.fecha)+', resumen de las '+hora(new Date(d.actualizado)),archivo?null:el('span',{id:'hace'})),
     el('h1',{class:'grad',text:d.titular}),el('p',{class:'lead',text:partir(d.bajada,2)[0]}),partir(d.bajada,2)[1]&&mas('Seguir leyendo',el('p',{class:'lead',text:partir(d.bajada,2)[1]})),
     !archivo&&!esHoy&&el('p',{class:'warn',text:'Este es el último resumen disponible. Todavía no hay uno de hoy; los datos en vivo están en la pestaña En vivo.'}),

@@ -1,0 +1,91 @@
+/* Tema Valenttiel: "Nueva York de noche".
+   Se carga al final de cada página y unifica colores y tipografía de todas.
+   Noche (fondo), Oro Valenttiel (marca), verde y rojo de vela (datos que suben y bajan), Hielo (información). */
+@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&display=swap');
+
+:root{
+  --bg:#070A12;
+  --ink:#EEF1F6;
+  --muted:#8C97AA;
+  --line:rgba(190,205,230,.1);
+  --glass:rgba(13,19,31,.72);
+  --glass2:rgba(21,29,46,.72);
+  --field:rgba(5,8,15,.65);
+  --oro:#D8B260;--oro2:#F2D894;
+  --mint:#D8B260;--aqua:#F2D894;   /* el acento de toda la web pasa a ser el oro */
+  --amber:#F0A04B;                 /* atención e impacto: naranja cálido, distinto del oro */
+  --up:#26A69A;--down:#EF5350;--red:#EF5350;
+  --hielo:#7FB4F0;
+  --on:#171104;
+  --a:#D8B260;--b:#F2D894;
+  --d:'Schibsted Grotesk',ui-sans-serif,system-ui,-apple-system,sans-serif;
+  color-scheme:dark;
+}
+html,body{background:var(--bg)}
+html{overflow-x:clip}
+h1,h2,h3,.brand{font-family:var(--d)}
+h1{font-weight:800;letter-spacing:-.035em}
+h2{font-weight:700;letter-spacing:-.025em}
+h3{font-weight:600;letter-spacing:-.012em}
+::selection{background:rgba(216,178,96,.35);color:#fff}
+:focus-visible{outline-color:var(--oro)}
+
+/* fondo: luz de la ciudad de noche */
+.aura{background:radial-gradient(60vw 46vw at -6% -14%,rgba(216,178,96,.13),transparent 70%),radial-gradient(58vw 50vw at 106% 4%,rgba(70,110,210,.2),transparent 70%),radial-gradient(70vw 40vw at 50% 118%,rgba(38,166,154,.09),transparent 70%),var(--bg)}
+.aura i:nth-child(1){background:radial-gradient(closest-side,rgba(216,178,96,.2),transparent)}
+.aura i:nth-child(2){background:radial-gradient(closest-side,rgba(70,110,210,.26),transparent)}
+.aura i:nth-child(3){background:radial-gradient(closest-side,rgba(38,166,154,.12),transparent)}
+
+/* títulos en tinta pura: el oro queda para la línea de la sesión y las acciones */
+.grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink)}
+
+/* barra superior y menú */
+.top{background:rgba(7,10,18,.66)}
+.pill{background:linear-gradient(120deg,rgba(216,178,96,.22),rgba(216,178,96,.1));box-shadow:inset 0 0 0 1px rgba(216,178,96,.38)}
+.brand span{color:var(--oro)}
+.join,.btn.main,.btn.g{color:var(--on);background:linear-gradient(110deg,var(--oro),var(--oro2));box-shadow:0 6px 22px -10px rgba(216,178,96,.7)}
+.btn.main:hover,.join:hover{filter:brightness(1.06)}
+
+/* etiquetas en minúscula normal: más calmo y legible */
+.k,.mk,.k-cab,.stamp,.tag,.fund .k,.sem .k{text-transform:none;letter-spacing:0}
+
+/* lo que es "bien" o "sube" sigue en verde de vela */
+.chip.ok{color:#5ED1C3;box-shadow:inset 0 0 0 1px rgba(38,166,154,.55)}
+.mops button.bien{background:rgba(38,166,154,.16);box-shadow:inset 0 0 0 1px rgba(38,166,154,.65)}
+.mpaso.hecho{box-shadow:inset 0 0 0 1px rgba(38,166,154,.4)}.mpaso.hecho .mk{color:#5ED1C3}
+.mfin{background:rgba(38,166,154,.08);box-shadow:inset 0 0 0 1px rgba(38,166,154,.32)}
+.sem.verde{--c:#2BC4B0}
+.btn.g{color:#04110F;background:linear-gradient(110deg,#26A69A,#4FD1C0);box-shadow:none}
+.hist .w{color:#5ED1C3}
+.check input:checked{background:var(--oro);border-color:var(--oro)}
+.tag.estatico,.tag.no{color:#5ED1C3;background:rgba(38,166,154,.14)}
+.sello{color:var(--oro2);background:rgba(216,178,96,.08);box-shadow:inset 0 0 0 1px rgba(216,178,96,.35)}
+
+/* botones presionados y filtros, con oro */
+.regs button[aria-pressed=true],.paises button[aria-pressed=true],.seg button[aria-pressed=true]{background:rgba(216,178,96,.16);box-shadow:inset 0 0 0 1px rgba(216,178,96,.55);color:var(--ink)}
+.fseg button[aria-pressed=true]{color:var(--on);background:linear-gradient(110deg,var(--oro),var(--oro2));box-shadow:none}
+.dias button[aria-pressed=true]{background:rgba(240,160,75,.13);box-shadow:inset 0 0 0 1px rgba(240,160,75,.55)}
+
+/* tarjetas: panel sólido y borde fino, sin brillo de más */
+.glass,.card{background:linear-gradient(170deg,var(--glass2),var(--glass));border-color:var(--line)}
+
+/* impacto alto: naranja cálido */
+.fund.n3{background:linear-gradient(90deg,rgba(240,160,75,.11),rgba(190,205,230,.03) 45%);box-shadow:inset 3px 0 0 var(--amber),inset 0 0 0 1px rgba(240,160,75,.28)}
+
+/* ---------- el momento de la portada: la línea de la sesión ---------- */
+.hero{position:relative;isolation:isolate}
+.trazo{position:absolute;z-index:-1;left:46%;top:6px;width:min(60vw,760px);height:auto;pointer-events:none;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.trazo .ln{fill:none;stroke:url(#trazoG);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.trazo .ar{fill:url(#trazoA)}
+.trazo .pt{fill:var(--oro2)}
+.trazo .halo{fill:none;stroke:var(--oro);stroke-width:1.5;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  .trazo .ln{stroke-dasharray:1600;stroke-dashoffset:1600;animation:trazar 2.2s cubic-bezier(.65,0,.25,1) .15s forwards}
+  .trazo .ar{opacity:0;animation:aparece 1.2s ease 1.6s forwards}
+  .trazo .pt{opacity:0;animation:aparece .3s ease 2.2s forwards}
+  .trazo .halo{animation:latido 2.4s ease-out 2.3s 3}
+  @keyframes trazar{to{stroke-dashoffset:0}}
+  @keyframes aparece{to{opacity:1}}
+  @keyframes latido{0%{opacity:.8;r:5}100%{opacity:0;r:26}}
+}
+@media(max-width:760px){.trazo{left:auto;right:0;width:100%;top:-30px;opacity:.5}}

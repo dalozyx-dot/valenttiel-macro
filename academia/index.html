@@ -6,7 +6,7 @@
 <title>Academia | Valenttiel Macro</title>
 <meta name="description" content="Lecciones animadas de fundamentales, análisis técnico y el Método Valenttiel, y un gimnasio diario para entrenar la lectura del gráfico.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#070B0A">
+<meta name="theme-color" content="#070A12">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Valenttiel Macro">
 <meta property="og:locale" content="es_AR">
@@ -24,7 +24,7 @@
 <style>
 /* Layout: la pantalla de video manda. La pieza propia es el motor: cada lección se dibuja en vivo, nada está grabado. */
 :root{
-  --bg:#070B0A;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.12);--glass:rgba(17,26,22,.6);--glass2:rgba(28,41,35,.66);
+  --bg:#070A12;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.12);--glass:rgba(17,26,22,.6);--glass2:rgba(28,41,35,.66);
   --mint:#5FD0A0;--aqua:#5CC6D6;--amber:#EBB24A;--down:#F08A7B;--on:#06110C;--a:#5FD0A0;--b:#5CC6D6;
   --f:'Geist',ui-sans-serif,system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark;
 }
@@ -53,9 +53,9 @@ main{display:grid;gap:clamp(26px,4vw,46px);padding-block:clamp(26px,5vw,54px) 60
 .aviso{border-radius:18px;padding:16px 20px;background:rgba(235,178,74,.1);box-shadow:inset 0 0 0 1px rgba(235,178,74,.42);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 18px}.aviso b{font-weight:600}
 
 /* pantalla */
-.player{position:relative;border-radius:26px;overflow:hidden;background:#070B0A;border:1px solid var(--line);box-shadow:0 40px 120px -50px color-mix(in srgb,var(--a) 70%,transparent);user-select:none;-webkit-user-select:none}
+.player{position:relative;border-radius:26px;overflow:hidden;background:#070A12;border:1px solid var(--line);box-shadow:0 40px 120px -50px color-mix(in srgb,var(--a) 70%,transparent);user-select:none;-webkit-user-select:none}
 .player canvas{display:block;width:100%;aspect-ratio:16/9;cursor:pointer}
-.sub{position:absolute;left:0;right:0;bottom:74px;padding:0 6%;text-align:center;font-size:clamp(17px,2.35vw,27px);line-height:1.32;font-weight:500;letter-spacing:-.018em;text-wrap:balance;pointer-events:none;text-shadow:0 2px 18px #070B0A,0 0 4px #070B0A}
+.sub{position:absolute;left:0;right:0;bottom:74px;padding:0 6%;text-align:center;font-size:clamp(17px,2.35vw,27px);line-height:1.32;font-weight:500;letter-spacing:-.018em;text-wrap:balance;pointer-events:none;text-shadow:0 2px 18px #070A12,0 0 4px #070A12}
 .nota .probar{border:0;border-radius:999px;padding:5px 12px;margin-left:4px;background:rgba(241,246,243,.12);font-size:14px}.nota .diag{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
 .nota{border-radius:14px;padding:12px 16px;font-size:15px;background:rgba(235,178,74,.12);box-shadow:inset 0 0 0 1px rgba(235,178,74,.45)}
 .sub span{color:rgba(241,246,243,.42);transition:color .2s}.sub span.ya{color:var(--ink)}
@@ -114,6 +114,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 40px;display:grid;gap
 @media(max-width:620px){.ej{aspect-ratio:4/3.4}.gstats{grid-template-columns:repeat(2,minmax(0,1fr))}.player{border-radius:20px;margin-inline:-8px}.player canvas{aspect-ratio:4/5}.sub{position:static;min-height:5.4em;padding:14px 18px 4px;font-size:18px;text-shadow:none}.ctl{position:static;background:none;padding:6px 10px 12px;gap:6px}.tapa{padding-bottom:20px}.ctl .vel{display:none}.segs{gap:3px}.glass{padding:20px}.imp li{grid-template-columns:104px minmax(0,1fr)}header.top nav{gap:14px}}
 @media(max-width:520px){.grid{grid-template-columns:minmax(0,1fr)}.card canvas{aspect-ratio:1.9}}
 </style>
+<link rel="stylesheet" href="../tema.css">
 </head>
 <body>
 <div class="aura" aria-hidden="true"></div>
