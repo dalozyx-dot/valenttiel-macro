@@ -136,6 +136,22 @@ td small{display:block;color:var(--muted);font-size:13px}
 @media(max-width:620px){.tnum thead{display:none}.tnum,.tnum tbody{display:block}.tnum tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:6px 10px;align-items:end;padding:14px 0;border-bottom:1px solid var(--line)}.tnum td{border:0;padding:0;text-align:left}.tnum td:first-child{grid-column:1/-1;font-weight:500}.tnum td[data-k]::before{content:attr(data-k);display:block;font:400 11px/1.6 var(--f,inherit);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.tnum .sor{justify-self:end}}
 .niv4{display:grid;gap:0;padding:0;margin:14px 0 10px;counter-reset:n}.niv4 li{list-style:none;display:grid;grid-template-columns:28px minmax(0,1fr);gap:2px 12px;padding:12px 0;border-top:1px solid var(--line);counter-increment:n}.niv4 li::before{content:counter(n);grid-row:span 2;font:600 13px/1 var(--m);color:var(--amber);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(235,178,74,.45)}.niv4 span{font-size:14.5px}
 .door.cab{text-decoration:none;color:inherit;display:grid;gap:14px;border-color:rgba(235,178,74,.35)}.door.cab .btn{justify-self:start}.k-cab{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--amber);margin-bottom:4px}
+.minuto{display:grid;gap:18px;border-color:rgba(235,178,74,.3)}
+.mcab{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}.mcab h2{margin-top:2px}
+.mrach{display:grid;justify-items:center;padding:8px 14px;border-radius:14px;background:rgba(235,178,74,.1);box-shadow:inset 0 0 0 1px rgba(235,178,74,.35);min-width:84px}.mrach b{font-size:28px;line-height:1;color:var(--amber)}.mrach span{font-size:11.5px;color:var(--muted);text-align:center}
+.mbarra{display:flex;gap:6px}.mbarra i{flex:1;height:6px;border-radius:6px;background:rgba(210,240,226,.09);transition:background .4s}.mbarra i.on{background:linear-gradient(90deg,var(--amber),#F6D79A)}
+.mpasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mpaso{display:grid;gap:10px;align-content:start;padding:16px;border-radius:16px;background:rgba(6,10,9,.45);box-shadow:inset 0 0 0 1px var(--line)}.mpaso.hecho{box-shadow:inset 0 0 0 1px rgba(95,208,160,.35)}
+.mpaso h3{font-size:15.5px;line-height:1.35}.mk{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--amber)}.mpaso.hecho .mk{color:var(--mint)}
+.mops{display:grid;gap:6px}.mops button{text-align:left;border:0;border-radius:10px;padding:9px 12px;font-size:14px;background:rgba(210,240,226,.05);box-shadow:inset 0 0 0 1px var(--line);transition:background .2s}.mops button:hover:not(:disabled){background:rgba(210,240,226,.1)}.mops button:disabled{cursor:default;opacity:.55}
+.mops button.bien{opacity:1;color:var(--ink);background:rgba(95,208,160,.16);box-shadow:inset 0 0 0 1px rgba(95,208,160,.6)}.mops button.mal{opacity:1;background:rgba(240,138,123,.12);box-shadow:inset 0 0 0 1px rgba(240,138,123,.5)}
+.mexp{font-size:14px;color:var(--muted)}.mpaso .btn{justify-self:start}
+.mfin{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:14px;background:rgba(95,208,160,.08);box-shadow:inset 0 0 0 1px rgba(95,208,160,.3);font-size:14.5px}.mfin p{max-width:62ch}
+.puertas{display:grid;gap:14px}.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.puerta{display:grid;gap:8px;align-content:start;padding:18px;border-radius:18px;text-decoration:none;color:inherit;background:rgba(210,240,226,.035);box-shadow:inset 0 0 0 1px var(--line);transition:transform .3s var(--ease),background .3s}.puerta:hover{transform:translateY(-3px);background:rgba(210,240,226,.07)}
+.puerta.tuya{box-shadow:inset 0 0 0 1px rgba(235,178,74,.5);background:rgba(235,178,74,.07)}.puerta .ir{color:var(--mint);font-size:14px;font-weight:500;margin-top:4px}
+@media(max-width:960px){.mpasos{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pgrid{grid-template-columns:minmax(0,1fr)}.mrach{min-width:70px;padding:6px 10px}.mrach b{font-size:22px}}
 .agenda{display:grid;padding:0}
 .agenda>li{list-style:none;display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
 .agenda .num{font-size:13px;line-height:1.85;color:var(--amber)}
@@ -371,6 +387,7 @@ footer .wrap{display:grid;gap:8px}
 
 <script src="medir.js" defer></script>
 <script src="academia/lecciones.js"></script>
+<script src="fondeo/firmas.js"></script>
 <script>
 'use strict';
 const TZ='America/Argentina/Buenos_Aires',$=id=>document.getElementById(id),CALMA=matchMedia('(prefers-reduced-motion:reduce)');
@@ -635,6 +652,86 @@ function dichosBox(d,archivo){
     vienen.length?el('div',{},el('h3',{class:'diat',text:'Próximos discursos'}),el('ol',{class:'discursos'},vienen.map(e=>{const t=new Date(e.t),p=PAIS[e.pais];return el('li',{},el('span',{class:'num',text:(isoDia(t)===isoDia(new Date())?'Hoy':fmt(t,{weekday:'short',day:'numeric'}))+' '+hora(t)}),el('span',{},p[0]+' ',traducir(e.titulo)),estrellas(IMPN[e.imp]||'bajo'));}))):null);
   return caja;
 }
+/* ---------- Tu minuto de hoy: dos preguntas y una lección, con racha ---------- */
+/* Preguntas de técnica, Método Valenttiel y fondeo. Las de fundamentales salen de la Academia. */
+const PREG_TEC=[
+ ['Una vela con mecha larga abajo y cierre cerca del máximo, después de una caída, suele mostrar…',['Que los compradores rechazaron precios más bajos','Que la caída sigue con fuerza','Nada: las mechas no importan'],0,'La mecha larga abajo marca un rechazo. Sola no es entrada: necesita contexto y confirmación.','velas'],
+ ['¿Qué es un Sweep en el Método Valenttiel?',['Que el precio pase un máximo o mínimo para tomar la liquidez y vuelva','Una ruptura limpia que sigue de largo','Un tipo de indicador'],0,'El Sweep barre la liquidez que había detrás del nivel y el precio vuelve adentro.','barrido'],
+ ['Un CHoCH es válido cuando…',['El cuerpo de la vela cierra del otro lado de la estructura','Una mecha toca el nivel','El RSI pasa de 70'],0,'En el método, quiebre de estructura y CHoCH se confirman con cierre de cuerpo, no con mecha.','estructura'],
+ ['Un order block alcista es…',['La última vela bajista antes del impulso que rompe estructura','Cualquier vela verde grande','El máximo del día'],0,'Es la última vela contraria antes del impulso. La zona se marca con el cuerpo de esa vela.','order-block'],
+ ['Un Imbalance es…',['Un hueco entre mechas que deja un movimiento muy rápido','Una zona donde el precio no se movió','Un cruce de medias'],0,'Es un desequilibrio: el precio se movió tan rápido que dejó un hueco que suele volver a visitar.','imbalance'],
+ ['En el rango actual, para comprar buscás precio…',['En descuento, debajo del 50 %','En premium, arriba del 50 %','En cualquier parte del rango'],0,'Se compra barato (descuento) y se vende caro (premium). El 50 % divide las dos mitades.','premium-descuento'],
+ ['En horario de invierno de EE.UU., la ventana del método en Argentina es…',['De 10:30 a 12:30','De 4:00 a 7:00','De 18:00 a 20:00'],0,'Es el corazón de la sesión de Nueva York. Londres (4 a 7) suele manipular antes.','sesiones'],
+ ['Tenés una cuenta de fondeo con 2.000 USD de drawdown y arriesgás 200 USD por operación. ¿Cuántas perdidas seguidas aguantás?',['10','20','2'],0,'2.000 dividido 200 = 10. Medí tu riesgo contra el drawdown, no contra el saldo de la cuenta.',null],
+ ['En un drawdown trailing intradía, una ganancia que todavía no cerraste…',['Igual sube el piso de la cuenta','No cuenta hasta que cerrás','Baja el piso'],0,'Por eso el intradía es el más exigente: el piso sigue tu mejor momento aunque después se dé vuelta.',null],
+ ['Si la firma corta tu día a los 1.000 USD de pérdida, ¿dónde conviene tu stop diario propio?',['Alrededor de 500 USD','En 1.000 USD justos','No hace falta tener uno'],0,'Cortá vos antes que la firma: así un mal día nunca te deja al borde de perder la cuenta.',null],
+ ['Antes de un dato de impacto alto, en la mayoría de las cuentas fondeadas…',['Hay que estar afuera 2 a 5 minutos antes y después','Conviene entrar con más contratos','No hay ninguna regla'],0,'Muchas firmas prohíben operar en esa ventana en la cuenta fondeada. Revisalo en Fondeo.',null],
+ ['Con una relación riesgo/beneficio de 1:2, ¿qué porcentaje de aciertos necesitás para no perder?',['Un 33 %','Un 50 %','Un 66 %'],0,'Si ganás 2 cuando acertás y perdés 1 cuando fallás, con 1 de cada 3 ya empatás.',null]];
+const KM='valenttiel-minuto';
+let MN={dias:{},obj:''};try{const x=JSON.parse(localStorage.getItem(KM));if(x)MN={dias:x.dias||{},obj:x.obj||''};}catch(e){}
+const guardarMN=()=>{try{const ks=Object.keys(MN.dias).sort();while(ks.length>60)delete MN.dias[ks.shift()];localStorage.setItem(KM,JSON.stringify(MN));}catch(e){}};
+const semilla=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;};
+function racha(){let n=0;const d=new Date();if(!(MN.dias[isoDia(d)]||{}).ok)d.setDate(d.getDate()-1);while((MN.dias[isoDia(d)]||{}).ok){n++;d.setDate(d.getDate()-1);}return n;}
+function preguntasDeHoy(d){
+  const f=isoDia(new Date()),A=window.ACADEMIA,s=semilla(f);
+  const fund=A?A.L.flatMap(l=>(l.q||[]).map(q=>[...q,l.id])):[];
+  /* si hoy hay un dato fuerte con lección, la pregunta de fundamentales es de ese tema */
+  const fuerte=(d&&d.agenda||[]).filter(a=>a.impacto==='alto'&&isoDia(new Date(a.cuando))===f).map(a=>A&&A.buscar(a.evento)).find(Boolean);
+  const pool=fuerte?fuerte.q.map(q=>[...q,fuerte.id]):fund;
+  return[pool[s%pool.length],PREG_TEC[(s>>>8)%PREG_TEC.length]].filter(Boolean);
+}
+function leccionDeHoy(d){
+  const A=window.ACADEMIA,f=isoDia(new Date());
+  const prox=(d&&d.agenda||[]).filter(a=>new Date(a.cuando)>Date.now()&&a.impacto!=='bajo').sort((a,b)=>new Date(a.cuando)-new Date(b.cuando)).map(a=>A&&A.buscar(a.evento)).find(Boolean);
+  if(prox)return{id:prox.id,n:prox.n,por:'Es el tema del próximo dato importante.'};
+  const M=[['liquidez','Liquidez: el motor del precio'],['barrido','Sweep: la trampa de la liquidez'],['estructura','Estructura: BOS y CHoCH'],['imbalance','Imbalance: la huella institucional'],['order-block','Order block e IFC'],['sesiones','Killzones y Power of 3']][semilla(f)%6];
+  return{id:M[0],n:M[1],por:'Demo gratis del Método Valenttiel.'};
+}
+/* mismo orden mezclado todo el día para cada pregunta */
+const orden=q=>{const h=semilla(q[0]);return q[1].map((_,i)=>i).sort((a,b)=>((semilla(h+'-'+a)%97)-(semilla(h+'-'+b)%97)));};
+function minutoBox(d){
+  const f=isoDia(new Date()),hoyM=MN.dias[f]||(MN.dias[f]={r:[],lec:false,ok:false}),qs=preguntasDeHoy(d),lec=leccionDeHoy(d);
+  const caja=el('section',{class:'glass minuto',id:'minuto'});
+  const pinta=()=>{
+    const hechos=qs.filter((_,i)=>hoyM.r[i]!=null).length+(hoyM.lec?1:0),total=qs.length+1;
+    if(hechos===total&&!hoyM.ok){hoyM.ok=true;guardarMN();if(window.medirAccion)medirAccion('minuto');}
+    const r=racha();
+    const paso=(i,q)=>{const resp=hoyM.r[i],hecho=resp!=null;
+      return el('div',{class:'mpaso'+(hecho?' hecho':'')},
+        el('p',{class:'mk',text:(i===0?'Fundamentales':'Técnica, método y fondeo')+(hecho?(resp===q[2]?' · ✓ Bien':' · Repasalo'):'')}),
+        el('h3',{text:q[0]}),
+        el('div',{class:'mops'},orden(q).map(k=>[q[1][k],k]).map(([o,k])=>el('button',{type:'button',disabled:hecho||null,class:hecho?(k===q[2]?'bien':k===resp?'mal':''):'',onclick:()=>{hoyM.r[i]=k;guardarMN();pinta();}},o))),
+        hecho?el('p',{class:'mexp'},q[3]+' ',q[4]?el('a',{href:'academia/#'+q[4],text:'Ver la lección'}):el('a',{href:'fondeo/',text:'Ver Fondeo'})):null);};
+    caja.replaceChildren(
+      el('div',{class:'mcab'},
+        el('div',{},el('p',{class:'k-cab',text:'Tu minuto de hoy'}),el('h2',{text:hechos===total?'Listo por hoy. Mañana, otra pregunta.':'Aprendé algo antes de cerrar esta pestaña'})),
+        el('div',{class:'mrach'},el('b',{class:'num',text:String(r)}),el('span',{text:r===1?'día seguido':'días seguidos'}))),
+      el('div',{class:'mbarra',role:'progressbar','aria-valuemin':'0','aria-valuemax':String(total),'aria-valuenow':String(hechos),'aria-label':'Progreso del minuto de hoy'},...Array.from({length:total},(_,i)=>el('i',{class:i<hechos?'on':''}))),
+      el('div',{class:'mpasos'},...qs.map((q,i)=>paso(i,q)),
+        el('div',{class:'mpaso'+(hoyM.lec?' hecho':'')},el('p',{class:'mk',text:'Lección de 1 minuto'+(hoyM.lec?' · ✓ Vista':'')}),el('h3',{text:lec.n}),el('p',{class:'muted small',text:lec.por}),
+          el('a',{class:'btn'+(hoyM.lec?'':' main'),href:'academia/#'+lec.id,onclick:()=>{hoyM.lec=true;guardarMN();},text:hoyM.lec?'Verla de nuevo':'Ver la lección'}))),
+      hechos===total?el('div',{class:'mfin'},el('p',{},r>1?'Llevás '+r+' días seguidos. ':'Primer día completo. ','Cada día hay una pregunta nueva: el que aprende un poco todos los días le gana al que estudia una vez por mes.'),
+        el('button',{class:'btn',type:'button',onclick:recordatorio,text:'Recordármelo todos los días'})):
+      el('p',{class:'muted small',text:'Son 3 pasos, menos de un minuto. Lo que respondés queda solo en este dispositivo.'}));
+  };
+  pinta();return caja;
+}
+function recordatorio(){
+  const t=new Date();t.setDate(t.getDate()+1);const f=isoDia(t).replace(/-/g,'');
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Valenttiel Macro//ES','BEGIN:VEVENT','UID:minuto-diario@valenttiel-macro','DTSTAMP:'+utc(Date.now()),'DTSTART:'+f+'T130000Z','DTEND:'+f+'T131000Z','RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR','SUMMARY:Tu minuto de Valenttiel Macro','DESCRIPTION:Pregunta del día y dato fuerte: https://dalozyx-dot.github.io/valenttiel-macro/','END:VEVENT','END:VCALENDAR',''].join('\r\n');
+  const u=URL.createObjectURL(new Blob([ics],{type:'text/calendar;charset=utf-8'})),k=el('a',{href:u,download:'minuto-valenttiel.ics'});document.body.append(k);k.click();k.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+}
+/* ---------- ¿Qué venís a buscar? Puertas por objetivo, con datos reales ---------- */
+function puertasBox(d){
+  const F=window.FONDEO,p=prox(d),fondeo=F?F.PLANES.length:13;
+  const P=[['fondeo','fondeo/','Pasar mi prueba de fondeo','Reglas de '+fondeo+' planes leídas de la web oficial, el simulador de drawdown y las promos vigentes.','Ver Fondeo'],
+    ['dato','#fundamentales','Entender el dato de hoy',p?'Próximo: '+p.evento+' · '+cuando(p)+'. Con estrellas de impacto y qué suele mover.':'La agenda de EE.UU. y del mundo, con estrellas de impacto.','Ver fundamentales'],
+    ['grafico','academia/#liquidez','Leer el gráfico con método','Liquidez, Sweep, estructura, order blocks e Imbalance, en demos animadas de un minuto.','Ver el Método'],
+    ['disciplina','cabina/','Operar mi sesión con disciplina','Semáforo de la ventana del método, tu límite diario y tu tamaño, en una sola pantalla.','Abrir la Cabina']];
+  const orden=MN.obj?[...P.filter(x=>x[0]===MN.obj),...P.filter(x=>x[0]!==MN.obj)]:P;
+  return el('section',{class:'puertas'},el('h2',{text:MN.obj?'Seguí por donde ibas':'¿Qué venís a buscar?'}),
+    el('div',{class:'pgrid'},orden.map((x,i)=>el('a',{class:'puerta'+(MN.obj===x[0]&&i===0?' tuya':''),href:x[1],onclick:()=>{MN.obj=x[0];guardarMN();}},el('h3',{text:x[2]}),el('p',{class:'muted small',text:x[3]}),el('span',{class:'ir',text:x[4]+' →'})))));
+}
 let vistaAg='us';
 function agendaBox(d){
   const us=fundamentos(d,false),mu=mundoBox(),caja=el('section',{class:'glass fundas',id:'fundamentales'});
@@ -668,7 +765,7 @@ function pintar(d,box,archivo,anima){
     dichosBox(d,archivo),
     !archivo&&cajaLiga(),
     sec('Compartir',el('div',{class:'btns'},copiar,el('a',{class:'btn',href:'https://wa.me/?text='+encodeURIComponent(d.mensaje),target:'_blank',rel:'noopener',text:'Abrir en WhatsApp'}))));
-  box.replaceChildren(...[hero,archivo?fundamentos(d,true):agendaBox(d),el('div',{class:'cols'},izq,der)].filter(Boolean),...(archivo?[]:[cta('macro-hoy','¿Querés llegar a esta lectura por tu cuenta?','Te enseñamos a leer un dato antes de operar.')]));
+  box.replaceChildren(...[hero,archivo?null:minutoBox(d),archivo?null:puertasBox(d),archivo?fundamentos(d,true):agendaBox(d),el('div',{class:'cols'},izq,der)].filter(Boolean),...(archivo?[]:[cta('macro-hoy','¿Querés llegar a esta lectura por tu cuenta?','Te enseñamos a leer un dato antes de operar.')]));
 }
 function tick(){
   const now=new Date();$('clock').textContent=fmt(now,{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false})+' ARG';
