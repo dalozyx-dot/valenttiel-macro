@@ -66,6 +66,8 @@ main{display:grid;gap:clamp(54px,7vw,96px);padding-block:clamp(36px,6vw,72px) 70
 .tag.estatico{color:var(--mint);background:rgba(95,208,160,.12)}.tag.eod{color:var(--amber);background:rgba(235,178,74,.12)}.tag.intradia{color:var(--red);background:rgba(240,123,107,.12)}.tag.mixto,.tag.x{color:var(--muted);background:rgba(210,240,226,.08)}
 .tag.pausa{color:var(--amber);background:rgba(235,178,74,.12)}.tag.falla{color:var(--red);background:rgba(240,123,107,.12)}.tag.no{color:var(--mint);background:rgba(95,208,160,.12)}
 .todas summary{cursor:pointer;color:var(--amber);font-size:14px;font-weight:500;padding:4px 0}.todas[open] summary{margin-bottom:4px}
+.tag.promo{color:#1a1205;background:var(--amber)}.promo-l{font-size:13.5px;padding:8px 12px;border-radius:12px;background:rgba(235,178,74,.1);box-shadow:inset 0 0 0 1px rgba(235,178,74,.4)}.promo-l b{color:var(--amber)}
+.promos{display:grid;gap:6px;border-color:rgba(235,178,74,.35)}.plist{display:grid;padding:0;margin:8px 0 0}.plist li{list-style:none;display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr) auto;gap:4px 14px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;align-items:baseline}@media(max-width:700px){.plist li{grid-template-columns:minmax(0,1fr)}}
 .nd{color:rgba(148,166,158,.7);font-style:italic}
 .fuentes{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
 .sinv{display:grid;gap:8px;padding:0}.sinv li{list-style:none;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
@@ -127,6 +129,7 @@ footer{padding-block:10px 44px;color:var(--muted);font-size:13px;display:grid;ga
     <section class="sec" id="comparador">
       <header><h2>Las reglas de cada firma</h2><p class="muted" id="comp-sub"></p></header>
       <div class="filtros"><div class="seg" role="group" aria-label="Mercado" id="mercados"></div><span class="muted small">No tenemos acuerdos con ninguna firma ni recomendamos una. Esto es para que compares con datos.</span></div>
+      <div class="card promos" id="promos" hidden></div>
       <div class="firmas" id="firmas"></div>
       <div class="card"><h3>Webs que no pudimos verificar</h3><p class="muted small" style="margin-top:4px">Sus páginas no permiten la lectura automática. No publicamos números sin leerlos de la fuente: entrá directo a su web.</p><ul class="sinv" id="sinv"></ul></div>
     </section>
@@ -219,6 +222,7 @@ const fila=(k,...v)=>el('div',{},el('dt',{text:k}),el('dd',{},...(v.filter(x=>x!
 function tarjeta(p){
   return el('article',{class:'firma'},
     el('header',{},el('div',{},el('h3',{text:p.f}),el('div',{class:'plan',text:p.plan+(p.cuenta?' · '+p.cuenta:'')}))),
+    p.promo?el('p',{class:'promo-l'},el('b',{text:'Promo: '}),p.promo):null,
     el('p',{class:'pierde'},el('b',{text:'Se pierde si: '}),p.pierde),
     el('dl',{class:'kv'},
       fila('Objetivo',p.objetivo),
@@ -233,9 +237,14 @@ function tarjeta(p){
       fila('Reparto',p.split),
       fila('Retiros',p.retiro),
       p.precio?fila('Precio',p.precio):null,
+      p.promo?fila('Promo',el('span',{class:'tag promo',text:'Vigente al '+fecha(F.VERIFICADO)}),p.promo):null,
       p.extra?fila('Además',p.extra):null)),
     el('p',{class:'fuentes'},'Fuente oficial: ',p.fuentes.map((u,i)=>el('a',{href:u,target:'_blank',rel:'noopener nofollow',text:new URL(u).hostname.replace('www.','')+(p.fuentes.length>1?' ('+(i+1)+')':'')}))));
 }
+function promos(){const xs=F.PLANES.filter(p=>p.promo);$('promos').hidden=!xs.length;if(!xs.length)return;
+  $('promos').replaceChildren(el('h3',{text:'Promos vigentes en las webs oficiales'}),el('p',{class:'muted small',text:'Vistas el '+fecha(F.VERIFICADO)+'. Cambian seguido: confirmalas antes de pagar. No ganamos comisión por ninguna.'}),
+    el('ul',{class:'plist'},xs.map(p=>el('li',{},el('b',{text:p.f+' · '+p.plan}),el('span',{class:'muted',text:p.promo}),el('a',{href:p.fuentes[0],target:'_blank',rel:'noopener nofollow',text:'Ver en su web'})))));}
+promos();
 function comparador(){
   const xs=F.PLANES.filter(p=>p.m===merc),n=new Set(xs.map(p=>p.f)).size;
   $('comp-sub').textContent=n+' firmas y '+xs.length+' planes de '+MERC[merc].toLowerCase()+', leídos de su web oficial el '+fecha(F.VERIFICADO)+'.';
