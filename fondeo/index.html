@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fondeo sin letra chica | Valenttiel Macro</title>
+<meta name="description" content="Las reglas de las prop firms de futuros, forex y cripto, leídas de su web oficial y explicadas simple. Qué mirar antes de pagar una evaluación y cómo operar sin romper ninguna regla.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Valenttiel Macro">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Fondeo sin letra chica">
+<meta property="og:description" content="Drawdown, pérdida diaria, consistencia, noticias y retiros de cada prop firm, con su fuente oficial. Gratis.">
+<meta property="og:url" content="https://dalozyx-dot.github.io/valenttiel-macro/fondeo/">
+<meta property="og:image" content="https://dalozyx-dot.github.io/valenttiel-macro/img/icono-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="../img/icono.png">
+<meta name="theme-color" content="#070B0A">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
+<script src="../medir.js" defer></script>
+<script src="firmas.js"></script>
+<style>
+:root{--bg:#070B0A;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.1);--glass:rgba(17,26,22,.55);--glass2:rgba(28,41,35,.6);
+  --mint:#5FD0A0;--aqua:#5CC6D6;--amber:#EBB24A;--red:#F07B6B;--violet:#A58CE6;--f:'Geist',ui-sans-serif,system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,Menlo,monospace;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{background:var(--bg)}body{margin:0;color:var(--ink);font:400 16px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(36px,6.4vw,70px);line-height:1.02;letter-spacing:-.045em}
+h2{font-size:clamp(23px,2.8vw,32px);line-height:1.15}h3{font-size:17px;line-height:1.3}
+a{color:var(--mint)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.muted{color:var(--muted)}.small{font-size:14px}.num{font-family:var(--m);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.grad{background:linear-gradient(100deg,var(--ink) 30%,var(--amber) 75%,#F6D79A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.aura{position:fixed;inset:0;z-index:-1;background:radial-gradient(55% 45% at 0% -10%,rgba(212,150,52,.16),transparent),radial-gradient(50% 50% at 100% 0%,rgba(58,150,178,.16),transparent),radial-gradient(60% 50% at 50% 110%,rgba(60,180,130,.12),transparent),var(--bg)}
+header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 18px;padding-block:18px 0}
+.brand{font-weight:600;font-size:17px;letter-spacing:-.03em;text-decoration:none;color:inherit}.brand span{color:var(--amber)}
+header nav{display:flex;flex-wrap:wrap;gap:4px 16px}header nav a{font-size:14px;color:var(--muted);text-decoration:none}header nav a:hover{color:var(--ink)}
+main{display:grid;gap:clamp(54px,7vw,96px);padding-block:clamp(36px,6vw,72px) 70px}
+.hero{display:grid;gap:20px;max-width:880px}.lead{font-size:clamp(17px,1.9vw,20px);line-height:1.5;color:var(--muted);max-width:62ch}
+.sello{display:inline-flex;align-items:center;gap:8px;font:500 13px var(--m);color:var(--mint);padding:6px 12px;border-radius:999px;background:rgba(95,208,160,.08);box-shadow:inset 0 0 0 1px rgba(95,208,160,.3);justify-self:start}
+.card{background:linear-gradient(160deg,var(--glass2),var(--glass));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:24px}
+.sec{display:grid;gap:22px}.sec>header{display:grid;gap:8px;max-width:760px}
+.btn{border:0;background:rgba(210,240,226,.07);box-shadow:inset 0 0 0 1px var(--line);border-radius:999px;padding:10px 17px;font-size:14.5px;font-weight:500;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:6px;transition:transform .25s var(--ease),background .25s}
+.btn:hover{transform:translateY(-1px);background:rgba(210,240,226,.12)}.btn.main{color:#1a1205;background:linear-gradient(110deg,var(--amber),#F6D79A);box-shadow:none}
+.seg{display:inline-flex;gap:3px;padding:3px;border-radius:12px;background:rgba(6,10,9,.6);border:1px solid var(--line);flex-wrap:wrap}
+.seg button{border:0;background:none;border-radius:9px;padding:8px 14px;font-size:14px;color:var(--muted)}.seg button[aria-pressed=true]{background:rgba(235,178,74,.16);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(235,178,74,.5)}
+/* simulador */
+.sim{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}
+.sim svg{display:block;width:100%;height:auto}
+.veredicto{display:grid;gap:10px}.veredicto .est{font:600 22px/1.2 var(--f);letter-spacing:-.03em}.veredicto .est.ok{color:var(--mint)}.veredicto .est.mal{color:var(--red)}
+.tipos{display:grid;gap:8px;margin-top:6px}.tipos div{display:grid;grid-template-columns:14px minmax(0,1fr);gap:10px;align-items:start;font-size:14px;color:var(--muted)}.tipos i{width:14px;height:3px;border-radius:2px;margin-top:10px}
+/* reglas */
+.reglas{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding:0}
+.regla{list-style:none;padding:20px;border-radius:18px;background:rgba(210,240,226,.035);box-shadow:inset 0 0 0 1px var(--line);display:grid;gap:8px;align-content:start}
+.regla b.n{font:600 12px var(--m);color:var(--amber)}.regla p{font-size:14.5px;color:var(--muted)}.regla p strong{color:var(--ink);font-weight:500}
+/* comparador */
+.filtros{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.firmas{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.firma{display:grid;gap:12px;align-content:start;padding:20px;border-radius:20px;background:linear-gradient(160deg,var(--glass2),var(--glass));border:1px solid var(--line)}
+.firma header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.firma h3{font-size:19px}.firma .plan{color:var(--muted);font-size:14px}
+.pierde{font-size:14px;padding:10px 12px;border-radius:12px;background:rgba(240,123,107,.08);box-shadow:inset 0 0 0 1px rgba(240,123,107,.28)}.pierde b{color:var(--red);font-weight:600}
+.kv{display:grid;gap:0;margin:0}.kv>div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.kv dt{color:var(--muted)}.kv dd{min-width:0}
+.tag{display:inline-block;font:600 11.5px var(--m);padding:2px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
+.tag.estatico{color:var(--mint);background:rgba(95,208,160,.12)}.tag.eod{color:var(--amber);background:rgba(235,178,74,.12)}.tag.intradia{color:var(--red);background:rgba(240,123,107,.12)}.tag.mixto,.tag.x{color:var(--muted);background:rgba(210,240,226,.08)}
+.tag.pausa{color:var(--amber);background:rgba(235,178,74,.12)}.tag.falla{color:var(--red);background:rgba(240,123,107,.12)}.tag.no{color:var(--mint);background:rgba(95,208,160,.12)}
+.todas summary{cursor:pointer;color:var(--amber);font-size:14px;font-weight:500;padding:4px 0}.todas[open] summary{margin-bottom:4px}
+.nd{color:rgba(148,166,158,.7);font-style:italic}
+.fuentes{font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+.sinv{display:grid;gap:8px;padding:0}.sinv li{list-style:none;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+/* checklist y operar */
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.preg{display:grid;gap:0;padding:0;counter-reset:q}.preg li{list-style:none;counter-increment:q;display:grid;grid-template-columns:30px minmax(0,1fr);gap:4px 12px;padding:13px 0;border-top:1px solid var(--line)}
+.preg li::before{content:counter(q);grid-row:span 2;font:600 13px/24px var(--m);color:var(--amber);width:24px;height:24px;border-radius:50%;text-align:center;box-shadow:inset 0 0 0 1px rgba(235,178,74,.45)}.preg span{font-size:14px;color:var(--muted)}
+.campos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+label.f{display:grid;gap:4px;font-size:12.5px;color:var(--muted)}
+input.n{width:100%;background:rgba(6,10,9,.6);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-family:var(--m);font-size:15px;color:var(--ink)}input.n:focus{outline:none;border-color:rgba(235,178,74,.6)}
+.res{display:grid;gap:10px;margin-top:16px}.res div{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:12px 14px;border-radius:12px;background:rgba(6,10,9,.5);box-shadow:inset 0 0 0 1px var(--line);font-size:14.5px}.res b{font:600 22px var(--m);letter-spacing:-.04em}
+.consejos{display:grid;gap:0;padding:0;margin-top:6px}.consejos li{list-style:none;padding:13px 0;border-top:1px solid var(--line);font-size:15px}.consejos li b{display:block;font-weight:600;margin-bottom:2px}.consejos li span{color:var(--muted);font-size:14.5px}
+footer{padding-block:10px 44px;color:var(--muted);font-size:13px;display:grid;gap:6px;border-top:1px solid var(--line);padding-top:22px}
+@media(max-width:860px){.sim,.dos{grid-template-columns:minmax(0,1fr)}.firmas{grid-template-columns:minmax(0,1fr)}.kv>div{grid-template-columns:104px minmax(0,1fr)}.card{padding:20px}}
+</style>
+</head>
+<body>
+<div class="aura" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top"><a class="brand" href="../">Valenttiel <span>Fondeo</span></a><nav aria-label="Secciones"><a href="../">Macro</a><a href="../cabina/">Cabina</a><a href="../academia/">Academia</a><a href="../calculadora/">Calculadora</a><a href="../reto/">Liga</a></nav></header>
+  <main>
+    <section class="hero">
+      <span class="sello" id="sello"></span>
+      <h1 class="grad">Fondeo sin letra chica</h1>
+      <p class="lead">Las reglas de las prop firms de futuros, forex y cripto, leídas de su web oficial y explicadas simple. Antes de pagar una evaluación, sabé exactamente cómo se pierde la cuenta.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn main" href="#comparador">Ver las reglas de cada firma</a><a class="btn" href="#simulador">Entender el drawdown</a><a class="btn" href="#operar">Cómo operar una cuenta fondeada</a></div>
+    </section>
+
+    <section class="sec" id="simulador">
+      <header><h2>La regla que más cuentas funde</h2><p class="lead" style="font-size:17px">El mismo día de trading, con tres tipos de drawdown. Elegí uno y mirá dónde queda el piso.</p></header>
+      <div class="card sim">
+        <div id="sim-svg"></div>
+        <div class="veredicto">
+          <div class="seg" role="group" aria-label="Tipo de drawdown" id="sim-tipos"></div>
+          <p class="est" id="sim-est"></p>
+          <p class="muted small" id="sim-txt"></p>
+          <div class="tipos">
+            <div><i style="background:var(--ink)"></i><span>Tu saldo: sube a 52.400 USD sin cerrar, cierra el día en 51.200 y al día siguiente baja hasta 49.150.</span></div>
+            <div><i style="background:var(--red)"></i><span>El piso: si tu cuenta lo toca, se pierde.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <header><h2>Las 8 reglas que deciden todo</h2><p class="muted">Cada firma las combina distinto. Leelas en este orden antes de comprar.</p></header>
+      <ol class="reglas">
+        <li class="regla"><b class="n">01 · Drawdown máximo</b><h3>Cuánto podés perder en total</h3><p><strong>Fijo</strong>: el piso no se mueve. <strong>Trailing al cierre</strong>: sube con tu mejor saldo de cierre. <strong>Trailing intradía</strong>: sube con tu mejor momento, aunque no hayas cerrado. Es el más exigente.</p></li>
+        <li class="regla"><b class="n">02 · Pérdida diaria</b><h3>Cuánto podés perder en un día</h3><p>Preguntá si <strong>pausa</strong> el día o <strong>funde</strong> la cuenta, si se mide con saldo o con equity (incluye lo abierto) y a qué hora se reinicia.</p></li>
+        <li class="regla"><b class="n">03 · Objetivo</b><h3>Cuánto tenés que ganar</h3><p>En futuros suele ser un monto fijo (3.000 USD en 50K). En forex, un porcentaje por fase (8 a 10 % y después 5 %).</p></li>
+        <li class="regla"><b class="n">04 · Consistencia</b><h3>Que un solo día no haga todo</h3><p>Ej.: con 40 %, si ganaste 3.000 USD, ningún día puede pasar de 1.200. Un día enorme no te descalifica, pero te obliga a seguir operando.</p></li>
+        <li class="regla"><b class="n">05 · Días mínimos</b><h3>Cuántos días tenés que operar</h3><p>Algunas piden 1, otras 4 o 5 por fase. Algunas cuentan solo días <strong>rentables</strong>.</p></li>
+        <li class="regla"><b class="n">06 · Noticias</b><h3>Si podés operar el dato</h3><p>Muchas lo permiten en la evaluación y lo <strong>prohíben en la cuenta fondeada</strong>, de 2 a 5 minutos antes y después de FOMC, NFP o IPC.</p></li>
+        <li class="regla"><b class="n">07 · Horario</b><h3>Overnight y fin de semana</h3><p>En futuros casi siempre hay que cerrar todo antes del cierre de la sesión. En forex y cripto suele estar permitido mantener.</p></li>
+        <li class="regla"><b class="n">08 · Retiros</b><h3>Cuándo y cuánto cobrás</h3><p>Mirá el reparto (80 a 90 %), el <strong>colchón</strong> que tenés que dejar, el mínimo y el tope por retiro, y cada cuánto podés pedir.</p></li>
+      </ol>
+    </section>
+
+    <section class="sec" id="comparador">
+      <header><h2>Las reglas de cada firma</h2><p class="muted" id="comp-sub"></p></header>
+      <div class="filtros"><div class="seg" role="group" aria-label="Mercado" id="mercados"></div><span class="muted small">No tenemos acuerdos con ninguna firma ni recomendamos una. Esto es para que compares con datos.</span></div>
+      <div class="firmas" id="firmas"></div>
+      <div class="card"><h3>Webs que no pudimos verificar</h3><p class="muted small" style="margin-top:4px">Sus páginas no permiten la lectura automática. No publicamos números sin leerlos de la fuente: entrá directo a su web.</p><ul class="sinv" id="sinv"></ul></div>
+    </section>
+
+    <section class="sec dos" id="operar">
+      <div class="card"><h2>Antes de pagar</h2><p class="muted small" style="margin-top:6px">Si no podés responder las diez, no compres todavía.</p>
+        <ol class="preg" style="margin-top:12px">
+          <li><b>¿El drawdown es fijo, al cierre o intradía?</b><span>Y cuándo deja de subir: muchas lo congelan en el saldo inicial + 100 USD.</span></li>
+          <li><b>¿La pérdida diaria pausa o funde?</b><span>No es lo mismo perder el día que perder la cuenta.</span></li>
+          <li><b>¿Se mide con saldo o con equity?</b><span>Con equity, una posición abierta en contra ya cuenta.</span></li>
+          <li><b>¿Hay consistencia y en qué fase?</b><span>Calculá cuánto podés ganar como máximo en tu mejor día.</span></li>
+          <li><b>¿Puedo operar noticias en la cuenta fondeada?</b><span>La evaluación y la fondeada suelen tener reglas distintas.</span></li>
+          <li><b>¿Tengo que cerrar todo antes de una hora?</b><span>Pasalo a hora de Argentina y ponelo en tu alarma.</span></li>
+          <li><b>¿Cuánto colchón hay que dejar para cobrar?</b><span>Muchas exigen dejar el monto del drawdown + 100 USD.</span></li>
+          <li><b>¿Cuál es el mínimo, el tope y la frecuencia de retiro?</b><span>Diario, cada 48 horas, cada 5 días ganadores o cada 14 días.</span></li>
+          <li><b>¿Hay tarifa de activación o de reinicio?</b><span>Sumalas al precio real de la evaluación.</span></li>
+          <li><b>¿Pagan de verdad?</b><span>Buscá comprobantes de pago recientes de traders reales, no solo publicidad.</span></li>
+        </ol>
+      </div>
+      <div class="card"><h2>Tu colchón</h2><p class="muted small" style="margin-top:6px">Cuánto aire te da la cuenta según tu riesgo por operación.</p>
+        <div class="campos">
+          <label class="f">Drawdown máximo (USD)<input class="n" type="number" id="c-dd" value="2000" min="100" step="100"></label>
+          <label class="f">Pérdida diaria (USD, 0 si no tiene)<input class="n" type="number" id="c-dl" value="1000" min="0" step="50"></label>
+          <label class="f">Riesgo por operación (USD)<input class="n" type="number" id="c-r" value="200" min="10" step="10"></label>
+          <label class="f">Objetivo (USD)<input class="n" type="number" id="c-obj" value="3000" min="100" step="100"></label>
+        </div>
+        <div class="res" id="c-res"></div>
+        <h3 style="margin-top:22px">A la hora de operar</h3>
+        <ul class="consejos">
+          <li><b>Arriesgá sobre el drawdown, no sobre el saldo</b><span>En una 50K no tenés 50.000 USD: tenés 2.000 de margen. Medí tu riesgo contra eso.</span></li>
+          <li><b>Tu stop diario, a la mitad del de la firma</b><span>Si la firma corta en 1.000 USD, cortá vos en 500. Nunca llegues al límite de ellos.</span></li>
+          <li><b>Con trailing intradía, tomá parciales</b><span>Una ganancia sin cerrar sube el piso aunque después se dé vuelta.</span></li>
+          <li><b>Fuera 2 minutos antes del dato fuerte</b><span>En la cuenta fondeada casi todas lo exigen. La <a href="../cabina/">Cabina</a> te avisa.</span></li>
+          <li><b>Pasar no es el objetivo: cobrar sí</b><span>Operá la fondeada igual que la evaluación. Las reglas de pago son las que más cuentas cierran.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer><p>Contenido educativo. No es asesoramiento financiero ni una recomendación de ninguna firma. Operar implica riesgo de pérdida. Las prop firms cambian sus reglas seguido: confirmá siempre en su web oficial antes de pagar.</p><p>Cada dato tiene su enlace a la fuente oficial. Si un campo dice "no figura", la web oficial no lo aclaraba cuando la leímos.</p><p data-medir></p></footer>
+</div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),F=window.FONDEO;
+function el(t,p,...k){const n=document.createElement(t);for(const a in p||{}){const v=p[a];if(v==null||v===false)continue;if(a==='class')n.className=v;else if(a==='text')n.textContent=v;else if(a.startsWith('on'))n.addEventListener(a.slice(2),v);else n.setAttribute(a,v);}for(const c of k.flat())if(c!=null&&c!==false)n.append(c);return n;}
+const SVG='http://www.w3.org/2000/svg';function sv(t,a,...k){const n=document.createElementNS(SVG,t);for(const x in a||{})n.setAttribute(x,a[x]);for(const c of k)if(c!=null)n.append(c);return n;}
+const usd=x=>Math.round(x).toLocaleString('es-AR')+' USD';
+const fecha=s=>s.split('-').reverse().join('/');
+$('sello').textContent='✓ Verificado en las webs oficiales el '+fecha(F.VERIFICADO);
+
+/* ---------- simulador de drawdown ---------- */
+/* Un camino de saldo de dos días (minuto a minuto, simplificado). Cierre del día 1 en el punto 48. */
+const P=[50000,50150,50320,50260,50480,50700,50640,50900,51120,51050,51300,51560,51480,51700,51900,51820,52050,52240,52400,52300,52100,51950,51800,51700,51620,51500,51450,51380,51300,51350,51280,51200,51250,51180,51220,51160,51200,51240,51200,51180,51210,51190,51200,51230,51210,51190,51200,51200,51200,
+  51050,50900,50980,50760,50600,50700,50480,50300,50420,50200,50050,50150,49900,49800,49920,49700,49600,49680,49450,49300,49150,49300,49380];
+const CIERRE=48,DD=2000,INI=50000;
+const TIPOS={estatico:['Fijo','var(--mint)'],eod:['Al cierre','var(--amber)'],intradia:['Intradía','var(--red)']};
+let tipoSim='intradia';
+function piso(tipo){const out=[];let pico=INI,mejorCierre=INI;for(let i=0;i<P.length;i++){let f;
+  if(tipo==='estatico')f=INI-DD;else if(tipo==='intradia'){pico=Math.max(pico,P[i]);f=Math.min(INI+100,pico-DD);}else{f=Math.min(INI+100,mejorCierre-DD);if(i===CIERRE)mejorCierre=Math.max(mejorCierre,P[i]);}
+  out.push(f);}return out;}
+function simular(){
+  const W=Math.max(320,Math.min(640,$('sim-svg').clientWidth||640)),H=W<500?250:300,pl=W<500?40:58,pr=12,pt=16,pb=30,min=47600,max=52800,x=i=>pl+i/(P.length-1)*(W-pl-pr),y=v=>pt+(max-v)/(max-min)*(H-pt-pb);
+  const f=piso(tipoSim),rota=P.findIndex((v,i)=>v<=f[i]),fin=rota<0?P.length-1:rota;
+  const g=sv('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Saldo y piso del drawdown '+TIPOS[tipoSim][0]});
+  for(const v of [48000,49000,50000,51000,52000]){g.append(sv('line',{x1:pl,x2:W-pr,y1:y(v),y2:y(v),stroke:'rgba(210,240,226,.07)'}),sv('text',{x:pl-8,y:y(v)+4,'text-anchor':'end','font-size':11,fill:'#94A69E','font-family':'Geist Mono,monospace'},(v/1000).toLocaleString('es-AR')+'K'));}
+  g.append(sv('line',{x1:x(CIERRE),x2:x(CIERRE),y1:pt,y2:H-pb,stroke:'rgba(210,240,226,.25)','stroke-dasharray':'4 4'}),
+    sv('text',{x:x(CIERRE)-6,y:H-10,'text-anchor':'end','font-size':11.5,fill:'#94A69E','font-family':'Geist,sans-serif'},'Cierre del día 1'),
+    sv('text',{x:x(CIERRE)+6,y:H-10,'font-size':11.5,fill:'#94A69E','font-family':'Geist,sans-serif'},'Día 2'));
+  const camino=a=>a.map((v,i)=>(i?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1)).join(' ');
+  g.append(sv('path',{d:camino(f),fill:'none',stroke:'#F07B6B','stroke-width':2,'stroke-dasharray':tipoSim==='estatico'?'0':'0'}));
+  g.append(sv('path',{d:camino(P.slice(0,fin+1)),fill:'none',stroke:'#F1F6F3','stroke-width':2.2,'stroke-linejoin':'round'}));
+  if(rota>=0){g.append(sv('path',{d:camino(P).split(' ').length?P.slice(fin).map((v,i)=>(i?'L':'M')+x(fin+i).toFixed(1)+' '+y(v).toFixed(1)).join(' '):'',fill:'none',stroke:'rgba(241,246,243,.2)','stroke-width':1.6,'stroke-dasharray':'3 4'}));
+    g.append(sv('circle',{cx:x(rota),cy:y(P[rota]),r:7,fill:'none',stroke:'#F07B6B','stroke-width':2}),sv('text',{x:x(rota)>W-90?x(rota)+8:x(rota),y:y(P[rota])-14,'text-anchor':x(rota)>W-90?'end':'middle','font-size':12,'font-weight':600,fill:'#F07B6B','font-family':'Geist,sans-serif'},'Cuenta perdida'));}
+  else g.append(sv('circle',{cx:x(P.length-1),cy:y(P[P.length-1]),r:5,fill:'#5FD0A0'}));
+  $('sim-svg').replaceChildren(g);
+  const t={estatico:['Sigue viva','ok','El piso quedó en 48.000 USD todo el tiempo. En el peor momento, con 49.150 USD, todavía tenías 1.150 USD de margen.'],
+    eod:['Perdida en el día 2','mal','El día 1 cerró en 51.200 USD, así que el piso subió a 49.200. El día 2 bajó a '+usd(P[rota>=0?rota:0])+' y lo tocó.'],
+    intradia:['Perdida en el día 2','mal','El pico sin cerrar de 52.400 USD subió el piso a 50.100 (se congela en el saldo inicial + 100). El día 2 lo tocó apenas empezó a bajar.']}[tipoSim];
+  $('sim-est').textContent=t[0];$('sim-est').className='est '+t[1];$('sim-txt').textContent=t[2];
+  [...$('sim-tipos').children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.t===tipoSim)));
+}
+$('sim-tipos').append(...Object.entries(TIPOS).map(([k,v])=>el('button',{type:'button','data-t':k,onclick:()=>{tipoSim=k;simular();}},v[0])));
+simular();let rz=0;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(simular,150);});
+
+/* ---------- comparador ---------- */
+const MERC={futuros:'Futuros',forex:'Forex y CFD',cripto:'Cripto'};
+const TDD={estatico:'Fijo',eod:'Al cierre',intradia:'Intradía',mixto:'Según el plan'},TDL={pausa:'Pausa el día',falla:'Funde la cuenta',no:'No tiene'};
+let merc=(location.hash.match(/^#(futuros|forex|cripto)$/)||[])[1]||'futuros';
+const nd=()=>el('span',{class:'nd',text:'No figura en la web oficial'});
+const fila=(k,...v)=>el('div',{},el('dt',{text:k}),el('dd',{},...(v.filter(x=>x!=null&&x!=='').length?v:[nd()])));
+function tarjeta(p){
+  return el('article',{class:'firma'},
+    el('header',{},el('div',{},el('h3',{text:p.f}),el('div',{class:'plan',text:p.plan+(p.cuenta?' · '+p.cuenta:'')}))),
+    el('p',{class:'pierde'},el('b',{text:'Se pierde si: '}),p.pierde),
+    el('dl',{class:'kv'},
+      fila('Objetivo',p.objetivo),
+      fila('Drawdown',p.dd.tipo?el('span',{class:'tag '+p.dd.tipo,text:TDD[p.dd.tipo]}):el('span',{class:'tag x',text:'Sin aclarar'}),p.dd.monto?el('b',{class:'num',text:p.dd.monto+' '}):null,el('span',{class:'muted',text:p.dd.txt})),
+      fila('Pérdida diaria',el('span',{class:'tag '+p.diaria.tipo,text:TDL[p.diaria.tipo]}),el('span',{class:'muted',text:p.diaria.txt})),
+      fila('Consistencia',p.consistencia)),
+    el('details',{class:'todas'},el('summary',{text:'Ver todas las reglas'}),el('dl',{class:'kv'},
+      fila('Días mínimos',p.dias),
+      p.m==='futuros'?fila('Contratos',p.contratos):null,
+      fila('Noticias',p.noticias),
+      fila('Overnight',p.overnight),
+      fila('Reparto',p.split),
+      fila('Retiros',p.retiro),
+      p.precio?fila('Precio',p.precio):null,
+      p.extra?fila('Además',p.extra):null)),
+    el('p',{class:'fuentes'},'Fuente oficial: ',p.fuentes.map((u,i)=>el('a',{href:u,target:'_blank',rel:'noopener nofollow',text:new URL(u).hostname.replace('www.','')+(p.fuentes.length>1?' ('+(i+1)+')':'')}))));
+}
+function comparador(){
+  const xs=F.PLANES.filter(p=>p.m===merc),n=new Set(xs.map(p=>p.f)).size;
+  $('comp-sub').textContent=n+' firmas y '+xs.length+' planes de '+MERC[merc].toLowerCase()+', leídos de su web oficial el '+fecha(F.VERIFICADO)+'.';
+  $('firmas').replaceChildren(...xs.map(tarjeta));
+  [...$('mercados').children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===merc)));
+  $('sinv').replaceChildren(...F.SIN_VERIFICAR.map(s=>el('li',{},el('span',{},el('b',{text:s.f}),el('span',{class:'muted',text:' · '+MERC[s.m]})),el('a',{href:s.url,target:'_blank',rel:'noopener nofollow',text:'Ver su web oficial'}))));
+}
+$('mercados').append(...Object.entries(MERC).map(([k,v])=>el('button',{type:'button','data-m':k,onclick:()=>{merc=k;history.replaceState(null,'','#'+k);comparador();}},v+' · '+F.PLANES.filter(p=>p.m===k).length)));
+comparador();
+if(/^#(futuros|forex|cripto)$/.test(location.hash))$('comparador').scrollIntoView();
+
+/* ---------- colchón ---------- */
+function colchon(){
+  const dd=+$('c-dd').value||0,dl=+$('c-dl').value||0,r=+$('c-r').value||1,obj=+$('c-obj').value||0;
+  const fallos=Math.floor(dd/r),dia=dl?Math.floor(dl/r):null,pct=dd?r/dd*100:0,ganar=obj?Math.ceil(obj/(r*2)):0;
+  const nivel=pct<=5?['Conservador','var(--mint)']:pct<=10?['Razonable','var(--amber)']:['Agresivo','var(--red)'];
+  $('c-res').replaceChildren(
+    el('div',{},el('span',{text:'Operaciones perdidas seguidas hasta fundir'}),el('b',{text:String(fallos)})),
+    dia!=null?el('div',{},el('span',{text:'Perdidas seguidas hasta el límite diario'}),el('b',{text:String(dia)})):null,
+    el('div',{},el('span',{text:'Tu riesgo sobre el drawdown'}),el('b',{style:'color:'+nivel[1],text:pct.toLocaleString('es-AR',{maximumFractionDigits:1})+' % · '+nivel[0]})),
+    obj?el('div',{},el('span',{text:'Ganadoras 1:2 necesarias para el objetivo'}),el('b',{text:String(ganar)})):null,
+    el('p',{class:'muted small',text:'Tu stop diario propio sugerido: '+usd((dl||dd/2)/2)+' (la mitad del límite de la firma).'}));
+}
+['c-dd','c-dl','c-r','c-obj'].forEach(id=>$(id).addEventListener('input',colchon));colchon();
+</script>
+</body>
+</html>
