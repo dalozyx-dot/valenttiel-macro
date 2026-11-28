@@ -20,13 +20,13 @@
 <link rel="icon" type="image/png" href="img/icono.png">
 <link rel="apple-touch-icon" href="img/icono.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#070A12">
+<meta name="theme-color" content="#131722">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
 <style>
 /* Layout: luz difusa que se mueve detrás, todo lo demás quieto y con aire. La pieza propia es la curva de cada activo alrededor del minuto del dato. */
 :root{
-  --bg:#070A12;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.1);--glass:rgba(17,26,22,.55);--glass2:rgba(28,41,35,.6);
+  --bg:#131722;--ink:#F1F6F3;--muted:#94A69E;--line:rgba(210,240,226,.1);--glass:rgba(17,26,22,.55);--glass2:rgba(28,41,35,.6);
   --mint:#5FD0A0;--aqua:#5CC6D6;--amber:#EBB24A;--up:#5FD0A0;--down:#F08A7B;
   --f:'Geist',ui-sans-serif,system-ui,-apple-system,sans-serif;--m:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark;
@@ -672,7 +672,9 @@ const KM='valenttiel-minuto';
 let MN={dias:{},obj:''};try{const x=JSON.parse(localStorage.getItem(KM));if(x)MN={dias:x.dias||{},obj:x.obj||''};}catch(e){}
 const guardarMN=()=>{try{const ks=Object.keys(MN.dias).sort();while(ks.length>60)delete MN.dias[ks.shift()];localStorage.setItem(KM,JSON.stringify(MN));}catch(e){}};
 const semilla=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;};
-function racha(){let n=0;const d=new Date();if(!(MN.dias[isoDia(d)]||{}).ok)d.setDate(d.getDate()-1);while((MN.dias[isoDia(d)]||{}).ok){n++;d.setDate(d.getDate()-1);}return n;}
+/* Como Duolingo: la racha se mantiene con una sola acción por día; completar los 3 pasos es la meta aparte. */
+const activo=x=>!!x&&(x.ok||x.lec||(x.r||[]).some(v=>v!=null));
+function racha(){let n=0;const d=new Date();if(!activo(MN.dias[isoDia(d)]))d.setDate(d.getDate()-1);while(activo(MN.dias[isoDia(d)])){n++;d.setDate(d.getDate()-1);}return n;}
 function preguntasDeHoy(d){
   const f=isoDia(new Date()),A=window.ACADEMIA,s=semilla(f);
   const fund=A?A.L.flatMap(l=>(l.q||[]).map(q=>[...q,l.id])):[];
@@ -713,7 +715,7 @@ function minutoBox(d){
           el('a',{class:'btn'+(hoyM.lec?'':' main'),href:'academia/#'+lec.id,onclick:()=>{hoyM.lec=true;guardarMN();},text:hoyM.lec?'Verla de nuevo':'Ver la lección'}))),
       hechos===total?el('div',{class:'mfin'},el('p',{},r>1?'Llevás '+r+' días seguidos. ':'Primer día completo. ','Cada día hay una pregunta nueva: el que aprende un poco todos los días le gana al que estudia una vez por mes.'),
         el('button',{class:'btn',type:'button',onclick:recordatorio,text:'Recordármelo todos los días'})):
-      el('p',{class:'muted small',text:'Son 3 pasos, menos de un minuto. Lo que respondés queda solo en este dispositivo.'}));
+      el('p',{class:'muted small',text:'Con una respuesta por día mantenés tu racha. Lo que respondés queda solo en este dispositivo.'}));
   };
   pinta();return caja;
 }
@@ -740,24 +742,10 @@ function agendaBox(d){
   const pon=()=>{us.hidden=vistaAg!=='us';mu.hidden=vistaAg!=='mundo';bs.forEach((b,i)=>b.setAttribute('aria-pressed',String(['us','mundo'][i]===vistaAg)));};
   caja.append(el('div',{class:'regcab'},el('h2',{text:'Fundamentales'}),el('div',{class:'regs',role:'group','aria-label':'Región'},bs)),us,mu);pon();return caja;
 }
-/* La línea de la sesión: un trazo dorado que se dibuja una vez detrás del título (decorativo, no es un precio). */
-function trazo(semi){
-  const NS='http://www.w3.org/2000/svg',W=720,H=300,n=46;let h=2166136261;for(const c of String(semi))h=Math.imul(h^c.charCodeAt(0),16777619);
-  const rnd=()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);return((h^=h>>>16)>>>0)/4294967296;};
-  let y=200,ys=[];for(let i=0;i<n;i++){y+=(rnd()-.47)*26-(i>n*.6?5:0);y=Math.max(40,Math.min(250,y));ys.push(y);}
-  const pts=ys.map((v,i)=>[i/(n-1)*W,v]);let dd='M'+pts[0][0]+' '+pts[0][1];
-  for(let i=1;i<pts.length;i++){const[x0,y0]=pts[i-1],[x1,y1]=pts[i],cx=(x0+x1)/2;dd+=` C${cx} ${y0} ${cx} ${y1} ${x1} ${y1}`;}
-  const s=(t,a,...k)=>{const e=document.createElementNS(NS,t);for(const x in a)e.setAttribute(x,a[x]);k.forEach(c=>e.append(c));return e;};
-  const [lx,ly]=pts[pts.length-1];
-  return s('svg',{class:'trazo',viewBox:`0 0 ${W} ${H}`,'aria-hidden':'true'},
-    s('defs',{},s('linearGradient',{id:'trazoG',x1:'0',x2:'1'},s('stop',{offset:'0','stop-color':'#D8B260','stop-opacity':'0'}),s('stop',{offset:'.55','stop-color':'#D8B260','stop-opacity':'.55'}),s('stop',{offset:'1','stop-color':'#F2D894'})),
-      s('linearGradient',{id:'trazoA',x1:'0',x2:'0',y1:'0',y2:'1'},s('stop',{offset:'0','stop-color':'#D8B260','stop-opacity':'.16'}),s('stop',{offset:'1','stop-color':'#D8B260','stop-opacity':'0'}))),
-    s('path',{class:'ar',d:dd+` L${W} ${H} L0 ${H} Z`}),s('path',{class:'ln',d:dd}),s('circle',{class:'halo',cx:lx-4,cy:ly,r:5}),s('circle',{class:'pt',cx:lx-4,cy:ly,r:4.5}));
-}
 function pintar(d,box,archivo,anima){
   const pend=archivo?[]:sinResumir(d),esHoy=d.fecha===isoDia(new Date()),top=medidas(d).sort((a,b)=>Math.abs(veces(b))-Math.abs(veces(a))).slice(0,6);
   box.classList.toggle('in',!!anima);
-  const hero=el('div',{class:'hero'},archivo?null:trazo(d.fecha),
+  const hero=el('div',{class:'hero'},
     el('p',{class:'stamp'},diaLargo(d.fecha)+', resumen de las '+hora(new Date(d.actualizado)),archivo?null:el('span',{id:'hace'})),
     el('h1',{class:'grad',text:d.titular}),el('p',{class:'lead',text:partir(d.bajada,2)[0]}),partir(d.bajada,2)[1]&&mas('Seguir leyendo',el('p',{class:'lead',text:partir(d.bajada,2)[1]})),
     !archivo&&!esHoy&&el('p',{class:'warn',text:'Este es el último resumen disponible. Todavía no hay uno de hoy; los datos en vivo están en la pestaña En vivo.'}),

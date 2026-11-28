@@ -1,91 +1,86 @@
-/* Tema Valenttiel: "Nueva York de noche".
-   Se carga al final de cada página y unifica colores y tipografía de todas.
-   Noche (fondo), Oro Valenttiel (marca), verde y rojo de vela (datos que suben y bajan), Hielo (información). */
-@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&display=swap');
-
+/* Tema Valenttiel: el idioma visual que los traders ya conocen.
+   Basado en lo que usan las plataformas que funcionan: terminal oscura neutra estilo TradingView,
+   un solo azul de acción, velas verde y rojo, e impacto con los colores de Forex Factory (rojo, naranja, amarillo).
+   Se carga al final de cada página y unifica todas. */
 :root{
-  --bg:#070A12;
-  --ink:#EEF1F6;
-  --muted:#8C97AA;
-  --line:rgba(190,205,230,.1);
-  --glass:rgba(13,19,31,.72);
-  --glass2:rgba(21,29,46,.72);
-  --field:rgba(5,8,15,.65);
-  --oro:#D8B260;--oro2:#F2D894;
-  --mint:#D8B260;--aqua:#F2D894;   /* el acento de toda la web pasa a ser el oro */
-  --amber:#F0A04B;                 /* atención e impacto: naranja cálido, distinto del oro */
-  --up:#26A69A;--down:#EF5350;--red:#EF5350;
-  --hielo:#7FB4F0;
-  --on:#171104;
-  --a:#D8B260;--b:#F2D894;
-  --d:'Schibsted Grotesk',ui-sans-serif,system-ui,-apple-system,sans-serif;
+  --bg:#131722;          /* fondo de terminal */
+  --panel:#1E222D;       /* paneles */
+  --panel2:#2A2E39;      /* paneles elevados y bordes fuertes */
+  --ink:#D1D4DC;         /* texto */
+  --ink-fuerte:#F0F3FA;  /* títulos */
+  --muted:#868993;       /* texto secundario */
+  --line:#2A2E39;
+  --glass:#1E222D;--glass2:#1E222D;--field:#131722;
+  --azul:#2962FF;--azul2:#5B8CFF;
+  --mint:#2962FF;--aqua:#5B8CFF;   /* el acento de toda la web: un solo azul */
+  --amber:#FF9800;                 /* impacto medio y atención */
+  --up:#26A69A;--down:#EF5350;--red:#F23645;
+  --imp3:#F23645;--imp2:#FF9800;--imp1:#FFD600;
+  --on:#FFFFFF;
+  --a:#2962FF;--b:#5B8CFF;
   color-scheme:dark;
 }
-html,body{background:var(--bg)}
+html,body{background:var(--bg);color:var(--ink)}
 html{overflow-x:clip}
-h1,h2,h3,.brand{font-family:var(--d)}
-h1{font-weight:800;letter-spacing:-.035em}
-h2{font-weight:700;letter-spacing:-.025em}
-h3{font-weight:600;letter-spacing:-.012em}
-::selection{background:rgba(216,178,96,.35);color:#fff}
-:focus-visible{outline-color:var(--oro)}
+h1,h2,h3{color:var(--ink-fuerte);letter-spacing:-.02em}
+h1{font-weight:700;letter-spacing:-.03em}
+::selection{background:rgba(41,98,255,.4);color:#fff}
+:focus-visible{outline-color:var(--azul)}
+a{color:var(--azul2)}
 
-/* fondo: luz de la ciudad de noche */
-.aura{background:radial-gradient(60vw 46vw at -6% -14%,rgba(216,178,96,.13),transparent 70%),radial-gradient(58vw 50vw at 106% 4%,rgba(70,110,210,.2),transparent 70%),radial-gradient(70vw 40vw at 50% 118%,rgba(38,166,154,.09),transparent 70%),var(--bg)}
-.aura i:nth-child(1){background:radial-gradient(closest-side,rgba(216,178,96,.2),transparent)}
-.aura i:nth-child(2){background:radial-gradient(closest-side,rgba(70,110,210,.26),transparent)}
-.aura i:nth-child(3){background:radial-gradient(closest-side,rgba(38,166,154,.12),transparent)}
-
-/* títulos en tinta pura: el oro queda para la línea de la sesión y las acciones */
-.grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink)}
+/* sin luces de colores: fondo liso de terminal */
+.aura,.aura.rojo,.aura.ambar{background:var(--bg)!important}
+.aura i{display:none}
+.grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink-fuerte)}
+.trazo{display:none}
 
 /* barra superior y menú */
-.top{background:rgba(7,10,18,.66)}
-.pill{background:linear-gradient(120deg,rgba(216,178,96,.22),rgba(216,178,96,.1));box-shadow:inset 0 0 0 1px rgba(216,178,96,.38)}
-.brand span{color:var(--oro)}
-.join,.btn.main,.btn.g{color:var(--on);background:linear-gradient(110deg,var(--oro),var(--oro2));box-shadow:0 6px 22px -10px rgba(216,178,96,.7)}
-.btn.main:hover,.join:hover{filter:brightness(1.06)}
+.top{background:rgba(19,23,34,.94);-webkit-backdrop-filter:none;backdrop-filter:none;border-bottom-color:var(--line)}
+.pill{background:var(--panel2);box-shadow:none}
+.brand span{color:var(--azul2)}
+.join,.btn.main{color:#fff;background:var(--azul);box-shadow:none}
+.join:hover,.btn.main:hover{background:#1E53E5;transform:none}
+.btn{background:var(--panel2);box-shadow:none}
+.btn:hover{background:#363A45}
 
-/* etiquetas en minúscula normal: más calmo y legible */
+/* paneles planos, sin vidrio ni brillo */
+.glass,.card,.firma,.regla,.puerta,.mpaso,.fund,.dicho,.marcador div,.res,.res div,.mrach{background:var(--panel);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--line)}
+.glass .fund,.glass .mpaso,.card .res div,.firma .pierde{background:#171B26}
+.fund{border-radius:8px}.glass,.card,.firma{border-radius:12px}
+
+/* etiquetas en minúscula normal */
 .k,.mk,.k-cab,.stamp,.tag,.fund .k,.sem .k{text-transform:none;letter-spacing:0}
+.mk{color:var(--muted)}
 
-/* lo que es "bien" o "sube" sigue en verde de vela */
-.chip.ok{color:#5ED1C3;box-shadow:inset 0 0 0 1px rgba(38,166,154,.55)}
-.mops button.bien{background:rgba(38,166,154,.16);box-shadow:inset 0 0 0 1px rgba(38,166,154,.65)}
-.mpaso.hecho{box-shadow:inset 0 0 0 1px rgba(38,166,154,.4)}.mpaso.hecho .mk{color:#5ED1C3}
-.mfin{background:rgba(38,166,154,.08);box-shadow:inset 0 0 0 1px rgba(38,166,154,.32)}
-.sem.verde{--c:#2BC4B0}
-.btn.g{color:#04110F;background:linear-gradient(110deg,#26A69A,#4FD1C0);box-shadow:none}
-.hist .w{color:#5ED1C3}
-.check input:checked{background:var(--oro);border-color:var(--oro)}
-.tag.estatico,.tag.no{color:#5ED1C3;background:rgba(38,166,154,.14)}
-.sello{color:var(--oro2);background:rgba(216,178,96,.08);box-shadow:inset 0 0 0 1px rgba(216,178,96,.35)}
+/* impacto con los colores de Forex Factory */
+.stars.s3 b{color:var(--imp3)}.stars.s2 b{color:var(--imp2)}.stars.s1 b{color:var(--imp1)}
+.stars i{color:#363A45}
+.fund.n3{background:linear-gradient(90deg,rgba(242,54,69,.09),var(--panel) 40%);box-shadow:inset 3px 0 0 var(--imp3);border-color:rgba(242,54,69,.3)}
+.fund.n3 .hr{color:var(--ink-fuerte)}
 
-/* botones presionados y filtros, con oro */
-.regs button[aria-pressed=true],.paises button[aria-pressed=true],.seg button[aria-pressed=true]{background:rgba(216,178,96,.16);box-shadow:inset 0 0 0 1px rgba(216,178,96,.55);color:var(--ink)}
-.fseg button[aria-pressed=true]{color:var(--on);background:linear-gradient(110deg,var(--oro),var(--oro2));box-shadow:none}
-.dias button[aria-pressed=true]{background:rgba(240,160,75,.13);box-shadow:inset 0 0 0 1px rgba(240,160,75,.55)}
+/* lo que está bien o sube: verde de vela */
+.chip.ok{color:#26A69A;box-shadow:inset 0 0 0 1px rgba(38,166,154,.55)}
+.mops button.bien{background:rgba(38,166,154,.16);box-shadow:inset 0 0 0 1px rgba(38,166,154,.65);color:var(--ink-fuerte)}
+.mops button.mal{background:rgba(239,83,80,.12);box-shadow:inset 0 0 0 1px rgba(239,83,80,.5)}
+.mpaso.hecho{border-color:rgba(38,166,154,.45)}.mpaso.hecho .mk{color:#26A69A}
+.mbarra i.on{background:var(--azul)}
+.mfin{background:rgba(38,166,154,.08);box-shadow:none;border:1px solid rgba(38,166,154,.35)}
+.mrach b{color:var(--ink-fuerte)}
+.sem.verde{--c:#26A69A}.sem.ambar{--c:#FF9800}.sem.rojo{--c:#F23645}
+.btn.g{color:#fff;background:#26A69A}.btn.p{color:#fff;background:#EF5350}
+.hist .w{color:#26A69A}
+.check input:checked{background:var(--azul);border-color:var(--azul)}
+.tag.estatico,.tag.no{color:#26A69A;background:rgba(38,166,154,.14)}
+.tag.eod,.tag.pausa{color:#FF9800;background:rgba(255,152,0,.13)}
+.tag.intradia,.tag.falla{color:#F23645;background:rgba(242,54,69,.13)}
+.sello{color:var(--azul2);background:rgba(41,98,255,.1);box-shadow:inset 0 0 0 1px rgba(41,98,255,.4)}
+.minuto,.promos,.door.cab{border-color:var(--line)}
+.k-cab{color:var(--azul2)}
 
-/* tarjetas: panel sólido y borde fino, sin brillo de más */
-.glass,.card{background:linear-gradient(170deg,var(--glass2),var(--glass));border-color:var(--line)}
-
-/* impacto alto: naranja cálido */
-.fund.n3{background:linear-gradient(90deg,rgba(240,160,75,.11),rgba(190,205,230,.03) 45%);box-shadow:inset 3px 0 0 var(--amber),inset 0 0 0 1px rgba(240,160,75,.28)}
-
-/* ---------- el momento de la portada: la línea de la sesión ---------- */
-.hero{position:relative;isolation:isolate}
-.trazo{position:absolute;z-index:-1;left:46%;top:6px;width:min(60vw,760px);height:auto;pointer-events:none;opacity:.95;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
-.trazo .ln{fill:none;stroke:url(#trazoG);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.trazo .ar{fill:url(#trazoA)}
-.trazo .pt{fill:var(--oro2)}
-.trazo .halo{fill:none;stroke:var(--oro);stroke-width:1.5;opacity:0}
-@media(prefers-reduced-motion:no-preference){
-  .trazo .ln{stroke-dasharray:1600;stroke-dashoffset:1600;animation:trazar 2.2s cubic-bezier(.65,0,.25,1) .15s forwards}
-  .trazo .ar{opacity:0;animation:aparece 1.2s ease 1.6s forwards}
-  .trazo .pt{opacity:0;animation:aparece .3s ease 2.2s forwards}
-  .trazo .halo{animation:latido 2.4s ease-out 2.3s 3}
-  @keyframes trazar{to{stroke-dashoffset:0}}
-  @keyframes aparece{to{opacity:1}}
-  @keyframes latido{0%{opacity:.8;r:5}100%{opacity:0;r:26}}
-}
-@media(max-width:760px){.trazo{left:auto;right:0;width:100%;top:-30px;opacity:.5}}
+/* botones presionados y filtros: azul */
+.regs button[aria-pressed=true],.paises button[aria-pressed=true],.seg button[aria-pressed=true],.dias button[aria-pressed=true]{background:rgba(41,98,255,.16);box-shadow:inset 0 0 0 1px rgba(41,98,255,.7);color:var(--ink-fuerte)}
+.fseg button[aria-pressed=true],.materia button[aria-pressed=true]{color:#fff;background:var(--azul);box-shadow:none}
+.puerta.tuya{border-color:rgba(41,98,255,.7);background:rgba(41,98,255,.08)}
+.puerta .ir{color:var(--azul2)}
+.promo-l{background:rgba(255,152,0,.08);box-shadow:inset 0 0 0 1px rgba(255,152,0,.35)}.promo-l b{color:#FF9800}
+.tag.promo{color:#131722;background:#FF9800}
