@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-11-29",
+   "actualizado": "2026-11-29T00:20:00-03:00",
+   "titular": "Domingo sin datos: la semana arranca con el ISM y cierra con el empleo del viernes",
+   "novedades": [
+    {
+     "cuando": "2026-11-29T00:20:00-03:00",
+     "texto": "Primer resumen del día: Domingo sin datos: la semana arranca con el ISM y cierra con el empleo del viernes"
+    }
+   ]
+  },
+  {
    "fecha": "2026-11-28",
    "actualizado": "2026-11-28T00:15:00-03:00",
    "titular": "Sábado sin datos: la semana que viene trae ISM, ADP y el empleo del viernes",
