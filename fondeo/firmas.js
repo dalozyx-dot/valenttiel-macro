@@ -1,8 +1,8 @@
 /* Reglas de prop firms leídas de sus páginas oficiales.
    Cada plan tiene sus fuentes. Si una regla no figura en la web oficial, se deja vacía (no se completa de memoria).
-   Verificado: 28/11/2026. Para actualizar: volver a leer cada fuente y cambiar VERIFICADO. */
+   Verificado: 30/11/2026. Para actualizar: volver a leer cada fuente y cambiar VERIFICADO. */
 window.FONDEO={
-VERIFICADO:'2026-11-28',
+VERIFICADO:'2026-11-30',
 PLANES:[
 /* ---------- FUTUROS ---------- */
 {f:'Topstep',m:'futuros',plan:'Trading Combine 50K',cuenta:'50.000 USD',
@@ -54,7 +54,7 @@ PLANES:[
  noticias:'En la cuenta fondeada no se puede operar 2 minutos antes ni después de FOMC, empleo e IPC.',
  overnight:'No. Todo cerrado antes del cierre de la sesión.',
  split:'90/10',retiro:'Diario. Mínimo 500 USD y colchón de 2.100 USD.',
- precio:'',promo:'La web muestra "desde 125 USD" con la promoción actual (precio de lista 209 USD).',
+ precio:'',promo:'La web muestra "desde 125 USD" con la promoción actual (precio de lista 209 USD). El banner de la web dice "Save 40% On Any Plan With Code CLUB".',
  extra:'Sin tarifa de activación.',
  pierde:'Tocás el piso de 2.000 USD por debajo de tu máximo, incluso con ganancias sin cerrar.',
  fuentes:['https://myfundedfutures.com/plans/rapid','https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy']},
@@ -67,7 +67,7 @@ PLANES:[
  dias:'1',contratos:'4 minis / 40 micros',
  noticias:'Permitido.',overnight:'',
  split:'80/20',retiro:'Cada 48 horas. Entre 500 y 2.000 USD por ciclo, con colchón de 2.100 USD.',
- precio:'',promo:'La web muestra "desde 92 USD" con la promoción actual (precio de lista 153 USD).',
+ precio:'',promo:'La web muestra "desde 92 USD" con la promoción actual (precio de lista 153 USD). El banner de la web dice "Save 40% On Any Plan With Code CLUB".',
  extra:'Sin tarifa de activación. Inactividad: 7 días corridos.',
  pierde:'Cerrás un día con el saldo por debajo del piso.',
  fuentes:['https://myfundedfutures.com/plans/builder']},
@@ -77,10 +77,10 @@ PLANES:[
  dd:{monto:'2.000 USD',tipo:'eod',txt:'Al cierre del día. Después del primer pago aprobado queda fijo en el saldo inicial + 100 USD.'},
  diaria:{tipo:'no',txt:'No tiene.'},
  consistencia:'50 %, solo en la evaluación.',
- dias:'2',contratos:'La web muestra 3 minis / 30 micros',
+ dias:'2',contratos:'La web muestra 3 minis / 30 micros (la tabla de la cuenta fondeada dice 3 / 3)',
  noticias:'En la cuenta fondeada no se pueden operar las noticias de nivel 1 (2 minutos antes y después).',overnight:'',
  split:'80/20',retiro:'14 días desde el primer trade y con el colchón cubierto. Mínimo 1.000 USD.',
- precio:'',promo:'La web muestra "desde 159 USD" con la promoción actual (precio de lista 265 USD).',
+ precio:'',promo:'La web muestra "desde 159 USD" con la promoción actual (precio de lista 265 USD). El banner de la web dice "Save 40% On Any Plan With Code CLUB".',
  extra:'Sin tarifa de activación. Un trade cada 7 días para seguir activa.',
  pierde:'Cerrás un día con el saldo por debajo del piso.',
  fuentes:['https://myfundedfutures.com/plans/pro','https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy']},
@@ -93,8 +93,8 @@ PLANES:[
  dias:'3',contratos:'',
  noticias:'Libre en el Test. Con regla en PRO y PRO+.',overnight:'',
  split:'PRO 80/20 · PRO+ 90/10',retiro:'Diario, sin tope de retiro y desde el día 0.',
- precio:'',promo:'La web muestra el código NOFEE40: "sin tarifa de activación en ningún plan".',
- extra:'Activación de PRO: 130 USD por única vez (el banner de la web promociona "sin tarifa de activación" y un código de 40 % de descuento).',
+ precio:'',promo:'El banner de la web dice: "Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40".',
+ extra:'Activación de PRO: 130 USD por única vez (la tabla comparativa de la web lo muestra así, aunque el banner promociona "sin tarifa de activación").',
  pierde:'Depende del plan: revisá el tipo de drawdown antes de comprar.',
  fuentes:['https://takeprofittrader.com/']},
 
@@ -108,7 +108,7 @@ PLANES:[
  noticias:'Libre en Challenge y Verificación. En la cuenta fondeada estándar: nada 2 minutos antes ni después de noticias seleccionadas.',
  overnight:'En Challenge y Verificación se puede mantener el fin de semana. En la cuenta fondeada estándar no se pueden mantener posiciones en cortes de mercado de más de 2 horas.',
  split:'80 % (90 % con el plan de escalado)',retiro:'Desde el día 14 después del primer trade. La cuota se devuelve con el primer pago.',
- precio:'',
+ precio:'',promo:'La web muestra el banner "Cyber Monday: Up to 30% Off".',
  pierde:'Tu equity baja del límite diario o de 90.000 USD.',
  fuentes:['https://ftmo.com/en/trading-objectives/','https://ftmo.com/en/faq/can-i-trade-news/','https://ftmo.com/en/faq/can-i-hold-positions-overnight-or-over-the-weekend/','https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/','https://ftmo.com/en/faq/is-the-entry-fee-refunded/']},
 
@@ -121,7 +121,7 @@ PLANES:[
  noticias:'Libre en la evaluación.',
  overnight:'En la evaluación se puede mantener el fin de semana. En la cuenta fondeada estándar no se pueden mantener posiciones en cortes de mercado de más de 2 horas.',
  split:'90 %',retiro:'Desde el día 14 después del primer trade. Cuota no reembolsable.',
- precio:'',
+ precio:'',promo:'La web muestra el banner "Cyber Monday: Up to 30% Off".',
  pierde:'Perdés más del 3 % en un día o caés 10 % debajo de tu mejor saldo de cierre.',
  fuentes:['https://ftmo.com/en/trading-objectives/','https://ftmo.com/en/faq/can-i-hold-positions-overnight-or-over-the-weekend/','https://ftmo.com/en/faq/is-the-entry-fee-refunded/']},
 
@@ -133,14 +133,14 @@ PLANES:[
  dias:'5 por fase',contratos:'',
  noticias:'Permitido. En la cuenta fondeada, lo ganado 5 minutos antes o después de una noticia de alto impacto cuenta solo el 40 %.',
  overnight:'Se puede mantener el fin de semana.',
- split:'80 % (90 % con escalado)',retiro:'Primer ciclo a los 21 días, después cada 14. La cuota se devuelve con el primer pago.',
+ split:'80 % (90 % con escalado)',retiro:'Con el ciclo estándar: primer ciclo a los 21 días, después cada 14. Al comprar se elige entre tres opciones de cobro (21 días, 3 días rentables u on-demand). La cuota se devuelve con el primer pago.',
  precio:'549,99 USD',
  extra:'En cuentas de 50.000 USD o más no se permiten EAs. Copy trading solo entre tus propias cuentas de challenge.',
  pierde:'Perdés 5.000 USD en un día o bajás de 90.000 USD.',
  fuentes:['https://fundednext.com/cfds/stellar-2-step','https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge']},
 
 {f:'The5ers',m:'forex',plan:'High Stakes 100K',cuenta:'100.000 USD',
- objetivo:'10 % en el paso 1 y 5 % en el paso 2',
+ objetivo:'10 % en el paso 1 y 5 % en el paso 2 (un artículo de la misma web muestra 8 % en el paso 1 en una tabla)',
  dd:{monto:'10 %',tipo:'',txt:'La web no aclara si es fijo o trailing.'},
  diaria:{tipo:'falla',txt:'5 %: alcanzarlo termina la cuenta.'},
  consistencia:'',
@@ -157,13 +157,13 @@ PLANES:[
 {f:'HyroTrader',m:'cripto',plan:'Two-Step',cuenta:'Hasta 200.000 USD',
  objetivo:'10 % + 5 %',
  dd:{monto:'10 %',tipo:'',txt:'La web no aclara si el máximo es fijo o trailing.'},
- diaria:{tipo:'falla',txt:'5 % del saldo inicial, medido desde tu equity a las 00:00 UTC. El piso no sube cuando ganás.'},
+ diaria:{tipo:'falla',txt:'5 % del saldo inicial, medido desde tu equity a las 00:00 UTC.'},
  consistencia:'Ningún día puede superar el 40 % del objetivo en la evaluación.',
  dias:'4 + 4',contratos:'',
  noticias:'',overnight:'No hace falta cerrar: se puede mantener de noche y el fin de semana.',
  split:'80 % al empezar, hasta 90 %',retiro:'Desde 25 USD de ganancia después del reparto, en USDT o USDC, normalmente en 24 horas.',
  precio:'Desde 59 USD (depósito reembolsable)',
- extra:'Perpetuos USDT en Bybit y BloFin. Posiciones en monedas de menos de 100 millones de USD de capitalización: menos del 5 % del saldo inicial, apalancamiento incluido. Prohibida la martingala.',
+ extra:'Perpetuos USDT en Bybit y BloFin, o en la plataforma propia de Hyro. Posiciones en monedas de menos de 100 millones de USD de capitalización: menos del 5 % del saldo inicial, apalancamiento incluido. Prohibida la martingala.',
  pierde:'Tu equity cae 5 % del saldo inicial en un día o 10 % en total.',
  fuentes:['https://www.hyrotrader.com/','https://www.hyrotrader.com/faq/rules/how-is-the-5-daily-drawdown-calculated/','https://www.hyrotrader.com/faq/rules/what-are-the-risk-management-conditions-at-hyrotrader/','https://www.hyrotrader.com/faq/rules/do-i-have-to-close-my-positions-overnight/']},
 
