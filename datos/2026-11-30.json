@@ -1,0 +1,191 @@
+{
+ "fecha": "2026-11-30",
+ "actualizado": "2026-11-30T00:10:00-03:00",
+ "titular": "Lunes tranquilo: solo el PMI de Chicago y la Fed de Dallas; el ISM llega el martes",
+ "bajada": "Hoy hay pocos datos de EE.UU.: el PMI de Chicago (11:45) y el índice manufacturero de la Fed de Dallas (12:30), ambos de impacto bajo. La semana se define el martes con el ISM manufacturero y JOLTS, y el viernes 4/12 con el empleo (NFP previsto en 90K, desempleo 4,1%). La Fed decide el 9/12.",
+ "termometro": [
+  {
+   "factor": "Comercio",
+   "dato": "Déficit 149,5B",
+   "posicion": 60,
+   "texto": "El déficit de bienes creció 14.400 millones en un mes porque las importaciones subieron más que las exportaciones. Es un dato adelantado, que se revisa."
+  },
+  {
+   "factor": "Crecimiento",
+   "dato": "PIB 4,3% (3T)",
+   "posicion": 82,
+   "texto": "Dato del 25/11: muy por encima de lo previsto, aunque cubre de julio a septiembre."
+  },
+  {
+   "factor": "Empleo",
+   "dato": "Subsidios 189K",
+   "posicion": 78,
+   "texto": "Dato del 25/11: menos pedidos de los esperados, hay pocos despidos. El informe de empleo sale el 4/12."
+  },
+  {
+   "factor": "Inflación",
+   "dato": "PCE subyacente 3,3%",
+   "posicion": 76,
+   "texto": "Dato del 25/11: apenas arriba de lo previsto y lejos del objetivo de 2%."
+  }
+ ],
+ "ideas": [
+  {
+   "titulo": "Pocos datos, poco ruido",
+   "texto": "El PMI de Chicago (previsto 54,2; anterior 55,3) y el índice de Dallas (previsto 10,2; anterior 13,4) son datos regionales de la industria. Sirven de pista para el ISM del martes, pero suelen mover poco."
+  },
+  {
+   "titulo": "Martes: ISM manufacturero y JOLTS",
+   "texto": "El ISM se prevé en 55,2 contra 55,5 anterior, y las vacantes JOLTS en 7,49M contra 7,52M. Los dos salen a las 12:00 de Argentina y miden si la actividad y el empleo se enfrían."
+  },
+  {
+   "titulo": "El viernes, el empleo",
+   "texto": "El informe de noviembre sale el 4/12 a las 10:30. Se prevé NFP de 90K (anterior 165K) y desempleo de 4,1%. Es el último gran dato antes de la decisión de la Fed del 9/12."
+  }
+ ],
+ "datos": [],
+ "fed": "Hoy no hay decisión ni minutas de la Fed. La próxima decisión es el 9 de diciembre. Antes queda el empleo del 4/12. El martes 1/12 habla Michelle Bowman, miembro de la Fed (12:00 de Argentina).",
+ "mercado": [
+  "La sesión todavía no empezó: hoy es lunes y la bolsa de EE.UU. abre más tarde. No publico números de mercado sin una fuente leída hoy."
+ ],
+ "leccion": "Una cifra sola dice poco: conviene compararla con el previsto y con el dato anterior. Por eso, antes de cada publicación, anotá las tres: previsto, anterior y lo que salió. La sorpresa es la diferencia, no el número.",
+ "agenda": [
+  {
+   "cuando": "2026-11-30T11:45:00-03:00",
+   "evento": "PMI de Chicago (noviembre)",
+   "previsto": "54,2",
+   "anterior": "55,3",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-11-30T12:30:00-03:00",
+   "evento": "Índice manufacturero de la Fed de Dallas (noviembre)",
+   "previsto": "10,2",
+   "anterior": "13,4",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-01T11:45:00-03:00",
+   "evento": "PMI manufacturero final de S&P Global (noviembre)",
+   "previsto": "54,5",
+   "anterior": "54,5",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-01T12:00:00-03:00",
+   "evento": "ISM manufacturero (noviembre)",
+   "previsto": "55,2",
+   "anterior": "55,5",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-01T12:00:00-03:00",
+   "evento": "Vacantes JOLTS (octubre)",
+   "previsto": "7,49M",
+   "anterior": "7,52M",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-01T12:00:00-03:00",
+   "evento": "Precios pagados del ISM manufacturero (noviembre)",
+   "previsto": "71,1",
+   "anterior": "75,2",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-01T12:00:00-03:00",
+   "evento": "Gasto en construcción (octubre)",
+   "previsto": "0,8%",
+   "anterior": "-1,9%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-01T12:00:00-03:00",
+   "evento": "Habla Michelle Bowman, de la Fed",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-02T10:15:00-03:00",
+   "evento": "Empleo privado ADP (noviembre)",
+   "previsto": "80K",
+   "anterior": "86K",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-03T07:30:00-03:00",
+   "evento": "Despidos Challenger (noviembre)",
+   "anterior": "-71,3% a/a",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-03T10:30:00-03:00",
+   "evento": "Subsidios por desempleo",
+   "previsto": "188K",
+   "anterior": "189K",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-03T11:45:00-03:00",
+   "evento": "PMI de servicios final de S&P Global (noviembre)",
+   "previsto": "54,7",
+   "anterior": "54,7",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-03T12:00:00-03:00",
+   "evento": "ISM de servicios (noviembre)",
+   "previsto": "54,6",
+   "anterior": "54,5",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-03T12:00:00-03:00",
+   "evento": "Órdenes de fábrica (octubre)",
+   "previsto": "0,4%",
+   "anterior": "1,8%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-04T10:30:00-03:00",
+   "evento": "Empleo: NFP y desempleo (noviembre)",
+   "previsto": "NFP 90K, desempleo 4,1%",
+   "anterior": "NFP 165K, desempleo 4,1%",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-04T10:30:00-03:00",
+   "evento": "Salario por hora (noviembre)",
+   "previsto": "m/m 0,3%, a/a 3,0%",
+   "anterior": "m/m 0,4%, a/a 3,1%",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-04T12:00:00-03:00",
+   "evento": "Confianza de Michigan (preliminar de diciembre)",
+   "previsto": "53,1",
+   "anterior": "51,0",
+   "impacto": "medio"
+  }
+ ],
+ "mensaje": "📊 *PREVIA EE.UU. | lunes 30/11*\n\n*Lunes de pocos datos; el ISM llega mañana y el empleo el viernes.*\n\n📅 *Hoy (hora de Argentina):*\n• 11:45: PMI de Chicago ⭐ (prev. 54,2; ant. 55,3)\n• 12:30: Fed de Dallas manufacturero ⭐ (prev. 10,2; ant. 13,4)\n\n👀 *Lo que viene:*\n• Mar 1/12 12:00: ISM manufacturero ⭐⭐⭐ (prev. 55,2; ant. 55,5)\n• Mar 1/12 12:00: JOLTS ⭐⭐ (prev. 7,49M)\n• Mié 2/12 10:15: ADP ⭐⭐ (prev. 80K)\n• Jue 3/12 12:00: ISM de servicios ⭐⭐⭐ (prev. 54,6)\n• Vie 4/12 10:30: empleo NFP ⭐⭐⭐ (prev. 90K; desempleo 4,1%)\n\n🏦 Fed: decisión el 9/12.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Forex Factory (calendario semanal)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
+  },
+  {
+   "nombre": "Investing.com (calendario económico)",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "Newsquawk (semana del 30/11 al 4/12)",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-11-30T00:10:00-03:00",
+   "texto": "Primer resumen del día: Lunes tranquilo: solo el PMI de Chicago y la Fed de Dallas; el ISM llega el martes"
+  }
+ ]
+}

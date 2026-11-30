@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-11-30",
+   "actualizado": "2026-11-30T00:10:00-03:00",
+   "titular": "Lunes tranquilo: solo el PMI de Chicago y la Fed de Dallas; el ISM llega el martes",
+   "novedades": [
+    {
+     "cuando": "2026-11-30T00:10:00-03:00",
+     "texto": "Primer resumen del día: Lunes tranquilo: solo el PMI de Chicago y la Fed de Dallas; el ISM llega el martes"
+    }
+   ]
+  },
+  {
    "fecha": "2026-11-29",
    "actualizado": "2026-11-29T00:20:00-03:00",
    "titular": "Domingo sin datos: la semana arranca con el ISM y cierra con el empleo del viernes",
