@@ -106,7 +106,7 @@ footer{padding-block:10px 40px;color:var(--muted);font-size:13px;display:grid;ga
 
     <section class="card linea"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h2>Tu día en una línea</h2><span class="muted small" id="lin-sub">Horario de Argentina</span></div>
       <div id="lin" style="margin-top:12px"></div>
-      <div class="ley"><span><i style="background:rgba(92,198,214,.45)"></i>Asia · acumulación</span><span><i style="background:rgba(165,140,230,.5)"></i>Londres · manipulación</span><span><i style="background:rgba(95,208,160,.5)"></i>Nueva York · distribución</span><span><i style="background:var(--amber)"></i>Ventana del método</span><span><i style="background:var(--red);width:3px;height:12px"></i>Dato ★★★</span></div>
+      <div class="ley"><span><i style="background:rgba(92,198,214,.45)"></i>Asia · acumulación</span><span><i style="background:rgba(165,140,230,.5)"></i>Londres · manipulación</span><span><i style="background:rgba(38,166,154,.5)"></i>Nueva York · distribución</span><span><i style="background:rgba(134,137,147,.5)"></i>Cierre de Londres · gestión</span><span><i style="background:#FF9800"></i>Tu ventana</span><span><i style="background:var(--muted);width:2px;height:12px"></i>Apertura 00:00 NY · caro arriba, barato abajo</span><span><i style="background:var(--red);width:3px;height:12px"></i>Dato ★★★</span></div>
     </section>
 
     <div class="grid">
@@ -119,7 +119,8 @@ footer{padding-block:10px 40px;color:var(--muted);font-size:13px;display:grid;ga
           <label class="f">Máx. operaciones<input class="n" type="number" min="1" max="10" id="c-ops"></label>
           <label class="f">Pérdida máx. (R)<input class="n" type="number" min="0.5" max="10" step="0.5" id="c-per"></label>
           <label class="f">Ganada promedio (R)<input class="n" type="number" min="0.5" max="10" step="0.5" id="c-gan"></label>
-        </div><p class="muted small" style="margin-top:8px">R es lo que arriesgás en una operación. Las reglas son tuyas: definilas con tu mentor.</p></details>
+          <label class="f" style="grid-column:1/-1">Tu ventana de 2 horas (empieza, hora Argentina)<input class="n" type="time" step="900" id="c-vent"></label>
+        </div><p class="muted small" style="margin-top:8px">R es lo que arriesgás en una operación. La ventana del método son 2 horas dentro de Nueva York que elegís según tu rutina; el ejemplo de la clase es de 10:30 a 12:30. Las reglas son tuyas: definilas con tu mentor.</p></details>
       </section>
 
       <section class="card"><h2>Antes de entrar</h2><p class="muted small">El checklist del Método Valenttiel. Si falta uno, no hay trade.</p><ol class="check" id="chk"></ol>
@@ -160,12 +161,14 @@ const dur=ms=>{const s=Math.max(0,Math.round(ms/1000)),d=Math.floor(s/86400),h=M
 const cuandoLargo=t=>{const w=fmt(t,{weekday:'long'});return(diaAR(t)===diaAR(new Date())?'hoy':diaAR(t)===diaAR(new Date(Date.now()+864e5))?'mañana':'el '+w)+' a las '+hora(t);};
 
 /* ---------- sesiones del método (definidas en hora de Nueva York) ---------- */
-const SES=[{id:'asia',n:'Asia',d:-1,a:[20,0],b:[24,0],c:'rgba(92,198,214,.42)'},{id:'londres',n:'Londres',d:0,a:[2,0],b:[5,0],c:'rgba(165,140,230,.48)'},{id:'ny',n:'Nueva York',d:0,a:[7,0],b:[10,0],c:'rgba(95,208,160,.48)'},{id:'ventana',n:'Ventana del método',d:0,a:[8,30],b:[10,30],c:'#EBB24A'}];
+/* Killzones oficiales del método (Clase 2, hora de Nueva York) y la ventana de 2 horas que elige cada uno (Clase 6). */
+const SES0=[{id:'asia',n:'Asia',a:[20,0],b:[24,0],c:'rgba(92,198,214,.42)'},{id:'londres',n:'Londres',a:[2,0],b:[5,0],c:'rgba(165,140,230,.48)'},{id:'ny',n:'Nueva York',a:[7,0],b:[10,0],c:'rgba(38,166,154,.5)'},{id:'cierre',n:'Cierre de Londres',a:[10,0],b:[12,0],c:'rgba(134,137,147,.4)'}];
+const sesDef=()=>{const v=(ST&&ST.cfg&&Number.isFinite(ST.cfg.vent))?ST.cfg.vent:510;return[...SES0,{id:'ventana',n:'Tu ventana',a:[Math.floor(v/60),v%60],b:[Math.floor((v+120)/60),(v+120)%60],c:'#FF9800'}];};
 /* Intervalos reales de las sesiones que tocan el día de Argentina */
 function sesionesDe(ini,fin){
   const out=[],vistos=new Set();
   for(let t=+ini-864e5;t<=+fin+864e5;t+=864e5){const p=partes(new Date(t),NY),y=+p.year,mo=+p.month,dd=+p.day,wd=p.weekday;
-    for(const s of SES){
+    for(const s of sesDef()){
       /* Asia arranca la noche anterior al día hábil (domingo a jueves); el resto, de lunes a viernes */
       if(s.id==='asia'?['Fri','Sat'].includes(wd):['Sat','Sun'].includes(wd))continue;
       const a=enNY(y,mo,dd,s.a[0],s.a[1]),b=s.b[0]===24?new Date(+enNY(y,mo,dd,0,0)+864e5):enNY(y,mo,dd,s.b[0],s.b[1]),k=s.id+(+a);
@@ -207,7 +210,7 @@ async function cargar(){
 }
 
 /* ---------- estado guardado en el dispositivo ---------- */
-const KEY='valenttiel-cabina';let ST={cfg:{ops:2,per:2,gan:2,avisos:false},tam:{cta:50000,rie:0.5,stop:20,con:'2'},dias:{}};
+const KEY='valenttiel-cabina';let ST={cfg:{ops:2,per:2,gan:2,avisos:false,vent:510},tam:{cta:50000,rie:0.5,stop:20,con:'2'},dias:{}};
 try{const x=JSON.parse(localStorage.getItem(KEY));if(x)ST={...ST,...x,cfg:{...ST.cfg,...x.cfg},tam:{...ST.tam,...x.tam},dias:x.dias||{}};}catch(e){}
 const guardar=()=>{try{const hoy=diaAR(new Date());for(const k in ST.dias)if(k<hoy&&Object.keys(ST.dias).length>30)delete ST.dias[k];localStorage.setItem(KEY,JSON.stringify(ST));}catch(e){}};
 const hoyST=()=>{const k=diaAR(new Date());return ST.dias[k]||(ST.dias[k]={ops:[],chk:[]});};
@@ -217,8 +220,8 @@ function estado(now){
   const p=partes(now,NY),wd=p.weekday,hNY=+p.hour+ +p.minute/60,d=hoyST(),suma=d.ops.reduce((a,b)=>a+b,0);
   const cerrado=wd==='Sat'||(wd==='Sun'&&hNY<18)||(wd==='Fri'&&hNY>=17);
   const ses=sesionesDe(new Date(+now-864e5),new Date(+now+4*864e5)),en=id=>ses.find(s=>s.id===id&&s.ini<=now&&now<s.fin),prox=id=>ses.filter(s=>s.id===id&&s.ini>now).sort((a,b)=>a.ini-b.ini)[0];
-  const fuerte=EV.find(e=>e.imp===3&&e.pais==='USD'&&e.t-now<=15*6e4&&now-e.t<=15*6e4),medio=EV.find(e=>e.imp===2&&e.pais==='USD'&&e.t-now<=10*6e4&&now-e.t<=5*6e4);
-  const vent=en('ventana'),nyk=en('ny'),pv=prox('ventana'),faltan=CHK.filter((c,i)=>!c.auto&&!d.chk[i]).length;
+  const prio=e=>/NFP|Nóminas|Empleo|IPC|Fed|PCE|PIB|Decisión|Powell/i.test(e.n)?1:0,fuerte=EV.filter(e=>e.imp===3&&e.pais==='USD'&&e.t-now<=15*6e4&&now-e.t<=10*6e4).sort((a,b)=>prio(b)-prio(a))[0],medio=EV.find(e=>e.imp===2&&e.pais==='USD'&&e.t-now<=10*6e4&&now-e.t<=5*6e4);
+  const vent=en('ventana'),nyk=en('ny'),cie=en('cierre'),pv=prox('ventana'),hoyV=ses.find(s=>s.id==='ventana'&&diaAR(s.ini)===diaAR(now)),faltan=CHK.filter((c,i)=>!c.auto&&!d.chk[i]).length;
   if(cerrado)return{c:'gris',k:'Mercado cerrado',t:'Fin de semana',p:'Los futuros vuelven el domingo a las '+hora(enNY(+p.year,+p.month,+p.day+(wd==='Sat'?1:wd==='Fri'?2:0),18,0))+'.',n:'Buen momento para repasar tus operaciones de la semana.'};
   if(suma<=-ST.cfg.per)return{c:'rojo',k:'Protocolo',t:'Pérdida máxima',p:'Llegaste a '+suma+' R. Cerrá la plataforma por hoy.',n:'El día malo se corta acá para que no se convierta en semana mala.'};
   if(d.ops.length>=ST.cfg.ops)return{c:'rojo',k:'Protocolo',t:'Cerraste el día',p:'Hiciste '+d.ops.length+' de '+ST.cfg.ops+' operaciones. Hoy ya no se opera.',n:'Cumplir el límite también es ganar. Anotalo en la Liga.'};
@@ -227,7 +230,8 @@ function estado(now){
   if(vent){if(medio)return{c:'ambar',k:'Ventana abierta',t:'Esperá el dato',p:medio.n+' ('+'★★) '+(medio.t>now?'sale en '+dur(medio.t-now):'acaba de salir')+'.',n:'Dejá que el precio lo digiera antes de ejecutar.'};
     if(faltan)return{c:'ambar',k:'Ventana abierta · cierra en '+dur(vent.fin-now),t:'Buscá tu setup',p:'Te faltan '+faltan+' punto'+(faltan>1?'s':'')+' del checklist para tener un trade.',n:'Sin checklist completo no hay entrada.'};
     return{c:'verde',k:'Ventana abierta · cierra en '+dur(vent.fin-now),t:'Checklist completo',p:'Tu setup cumple el método. Ejecutá con el tamaño calculado y el stop puesto.',n:'Es tu protocolo, no una señal de compra o venta.'};}
-  if(nyk)return{c:'ambar',k:'Killzone de Nueva York',t:'Mirá, no ejecutes',p:'La ventana del método abre en '+dur(pv.ini-now)+', a las '+hora(pv.ini)+'.',n:'Marcá la liquidez de Asia y Londres y esperá el sweep.'};
+  if(nyk&&hoyV&&hoyV.ini>now)return{c:'ambar',k:'Killzone de Nueva York',t:'Mirá, no ejecutes',p:'Tu ventana abre en '+dur(hoyV.ini-now)+', a las '+hora(hoyV.ini)+'.',n:'Marcá la liquidez de Asia y Londres y esperá el sweep.'};
+  if(nyk||cie)return{c:'gris',k:cie?'Cierre de Londres':'Killzone de Nueva York',t:hoyV&&hoyV.fin<=now?'Tu ventana de hoy ya cerró':'Gestioná, no inicies',p:cie?'Toma de ganancias y retrocesos: ideal para gestionar, no para iniciar.':'Fuera de tu ventana.',n:'No opero todo el día. Opero mi ventana.'};
   const l=en('londres');
   return{c:'gris',k:l?'Killzone de Londres':en('asia')?'Sesión de Asia':'Fuera de la ventana',t:pv?(pv.ini-now<12*36e5?'Ventana en '+dur(pv.ini-now):'Próxima ventana '+cuandoLargo(pv.ini)):'Sin ventana',p:pv?'De '+hora(pv.ini)+' a '+hora(pv.fin)+' de Argentina'+(pv.ini-now<12*36e5?'.':', en '+dur(pv.ini-now)+'.'):'',n:l?'Londres suele manipular: anotá a dónde fue a buscar liquidez.':'Prepará tu análisis en H1 mientras tanto.'};
 }
@@ -240,11 +244,13 @@ function linea(){
   for(const s of sesionesDe(ini,fin)){const a=x(s.ini),b=x(s.fin);if(b-a<1)continue;
     if(s.id==='ventana'){g.append(sv('rect',{x:a,y:40,width:b-a,height:42,rx:6,fill:'none',stroke:'#EBB24A','stroke-width':2}));g.append(sv('text',{x:(a+b)/2,y:100,'text-anchor':'middle','font-size':13,fill:'#EBB24A','font-family':'Geist,sans-serif','font-weight':600},hora(s.ini)+'–'+hora(s.fin)));}
     else{g.append(sv('rect',{x:a,y:44,width:b-a,height:34,rx:6,fill:s.c}));if(b-a>60)g.append(sv('text',{x:a+8,y:65,'font-size':12.5,fill:'#F1F6F3','font-family':'Geist,sans-serif'},s.n));}}
+  /* apertura de medianoche de Nueva York: la referencia del día (Clase 2) */
+  for(let k=-1;k<=1;k++){const b=new Date(+ini+k*864e5+12*36e5),q=partes(b,NY),m=enNY(+q.year,+q.month,+q.day,0,0);if(m>=ini&&m<fin){const xm=x(m);g.append(sv('line',{x1:xm,x2:xm,y1:36,y2:84,stroke:'#868993','stroke-width':1.5,'stroke-dasharray':'3 4'}),sv('text',{x:xm+5,y:34,'font-size':11.5,fill:'#868993','font-family':'Geist Mono,monospace'},'00:00 NY'));}}
   for(let h=0;h<=24;h+=paso){const xx=h/24*W;g.append(sv('line',{x1:xx,x2:xx,y1:80,y2:86,stroke:'rgba(210,240,226,.25)'}));if(h<24)g.append(sv('text',{x:xx+(h?0:2),y:116,'text-anchor':h?'middle':'start','font-size':11.5,fill:'#94A69E','font-family':'Geist Mono,monospace'},String(h).padStart(2,'0')+':00'));}
   for(const e of EV.filter(e=>e.t>=ini&&e.t<fin&&(e.imp===3||e.pais==='USD'))){const xx=x(e.t),c=e.imp===3?'#F07B6B':'rgba(235,178,74,.7)';g.append(sv('line',{x1:xx,x2:xx,y1:22,y2:80,stroke:c,'stroke-width':e.imp===3?2:1.2}),sv('circle',{cx:xx,cy:18,r:e.imp===3?5:3.5,fill:c},sv('title',{},hora(e.t)+' · '+e.pais+' · '+e.n)));}
   const xn=x(now);g.append(sv('line',{x1:xn,x2:xn,y1:17,y2:86,stroke:'#F1F6F3','stroke-width':2}),sv('text',{x:Math.min(W-30,Math.max(30,xn)),y:2,'text-anchor':'middle','font-size':11.5,fill:'#F1F6F3','font-family':'Geist Mono,monospace','dominant-baseline':'hanging'},'ahora'));
   $('lin').replaceChildren(g);
-  const v=sesionesDe(ini,fin).find(s=>s.id==='ventana');$('lin-sub').textContent=v?'Horario de Argentina · ventana del método '+hora(v.ini)+' a '+hora(v.fin):'Horario de Argentina';
+  const v=sesionesDe(ini,fin).find(s=>s.id==='ventana');$('lin-sub').textContent=v?'Horario de Argentina · tu ventana '+hora(v.ini)+' a '+hora(v.fin):'Horario de Argentina';
 }
 
 /* ---------- lo que viene ---------- */
@@ -281,6 +287,9 @@ function protocolo(){
 const anotar=r=>{hoyST().ops.push(r);hoyST().chk=[];guardar();protocolo();checklist();tick();};
 $('b-gan').onclick=()=>anotar(ST.cfg.gan);$('b-per').onclick=()=>anotar(-1);$('b-be').onclick=()=>anotar(0);
 $('b-des').onclick=()=>{hoyST().ops.pop();guardar();protocolo();tick();};
+/* La ventana se guarda en hora de Nueva York para que siga bien cuando cambia el horario de verano. */
+(function(){const i=$('c-vent'),dif=()=>(-180)-offNY(new Date()),aAR=v=>{const m=((v+dif())%1440+1440)%1440;return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');};
+  i.value=aAR(ST.cfg.vent);i.onchange=()=>{const[h,m]=(i.value||'').split(':').map(Number);if(!Number.isFinite(h))return;ST.cfg.vent=((h*60+m-dif())%1440+1440)%1440;guardar();linea();tick();};})();
 [['c-ops','ops',1,10],['c-per','per',.5,10],['c-gan','gan',.5,10]].forEach(([id,k,mn,mx])=>{const i=$(id);i.value=ST.cfg[k];i.onchange=()=>{const v=Math.min(mx,Math.max(mn,Number(i.value)||ST.cfg[k]));ST.cfg[k]=v;i.value=v;guardar();protocolo();tick();};});
 
 /* ---------- tamaño ---------- */

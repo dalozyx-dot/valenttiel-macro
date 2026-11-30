@@ -752,18 +752,18 @@ lecM({id:'sesiones',n:'Killzones y Power of 3',corto:'Killzones',sub:'Acumulaci�
   'En la killzone de Londres llega la manipulación: un movimiento mentiroso que cae debajo de la apertura y barre el mínimo de Asia.',
   'El primer movimiento fuerte del día muchas veces es la mentira. Después del sweep, el precio se da vuelta.',
   'En Nueva York llega la distribución: el movimiento real y expansivo hacia la liquidez objetivo del día.',
-  'En Argentina, con horario de invierno en Estados Unidos: Londres de cuatro a siete y Nueva York de nueve a doce. La ventana del método es de diez y media a doce y media.'],
+  'En Argentina: Asia de 22 a 2, Londres de 4 a 7, Nueva York de 9 a 12 y cierre de Londres de 12 a 14. Tu ventana son dos horas dentro de Nueva York.'],
  sc:[{h:[0,15],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:.05},{t:'niv',p:106,x0:0,txt:'Máximo de Asia',c:LQ,en:.5},{t:'niv',p:104.1,x0:0,txt:'Mínimo de Asia',c:LQ,abajo:true,en:.6}]},
   {h:[15,15],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'niv',p:105,x0:0,txt:'Apertura 00:00 NY',c:NV,en:.1},{t:'top',txt:'Arriba caro · abajo barato',c:NV,en:.4}]},
   {h:[15,19],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'ses',i0:16,i1:24,txt:'Londres · M',c:NV,en:.05},{t:'niv',p:104.1,x0:0,c:LQ,en:0},{t:'niv',p:105,x0:0,c:NV,en:0},{t:'anillo',i:18,p:103.4,txt:'Sweep del mínimo de Asia',c:NV,vi:18}]},
   {h:[19,24],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'ses',i0:16,i1:24,txt:'Londres · M',c:NV,en:0},{t:'niv',p:105,x0:0,c:NV,en:0},{t:'flecha',i0:19,p0:103.8,i1:23,p1:106.8,c:UP,en:.3}]},
   {h:[24,38],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'ses',i0:16,i1:24,txt:'Londres · M',c:NV,en:0},{t:'ses',i0:25,i1:38,txt:'Nueva York · D',c:UP,en:.05}]},
-  {h:[38,38],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'ses',i0:16,i1:24,txt:'Londres · M',c:NV,en:0},{t:'ses',i0:25,i1:38,txt:'Nueva York · D',c:UP,en:0},{t:'lista',items:['Asia: 22 a 2 h','Londres: 4 a 7 h','Nueva York: 9 a 12 h','Ventana: 10:30 a 12:30'],cs:[LQ,NV,UP,AM],izq:true,en:.15}]}],
- claves:['Power of 3: acumulación (Asia), manipulación (Londres) y distribución (Nueva York).','La apertura de medianoche de NY separa caro de barato en el día.','Horas de Argentina con invierno en EE. UU.; de marzo a noviembre, restá una hora. Para otros países, convertí desde la hora de Nueva York.'],
+  {h:[38,38],an:[{t:'ses',i0:0,i1:15,txt:'Asia · A',c:LQ,en:0},{t:'ses',i0:16,i1:24,txt:'Londres · M',c:NV,en:0},{t:'ses',i0:25,i1:38,txt:'Nueva York · D',c:UP,en:0},{t:'lista',items:['Asia: 22 a 2 h','Londres: 4 a 7 h','Nueva York: 9 a 12 h','Cierre de Londres: 12 a 14 h','Tu ventana: 2 h (ej. 10:30 a 12:30)'],cs:[LQ,NV,UP,'#868993',AM],izq:true,en:.15}]}],
+ claves:['Power of 3: acumulación (Asia), manipulación (Londres) y distribución (Nueva York).','La apertura de medianoche de NY separa caro de barato en el día.','Horas de Argentina con invierno en EE. UU.; de marzo a noviembre, restá una hora. Para otros países, convertí desde la hora de Nueva York.','El cierre de Londres (12 a 14 h) es para gestionar, no para iniciar.'],
  trampa:'Operar todo el día. Fuera de la killzone hay menos volumen y más rangos falsos: no opero todo el día, opero mi ventana.',practica:['ruptura','nivel'],
  q:[['¿Qué suele pasar en Asia?',['Acumulación: se arma el rango','Distribución','Nada nunca'],0,'Sus extremos son la liquidez a barrer.'],
   ['Narrativa alcista. En Londres el precio rompe con fuerza el mínimo de Asia. ¿Vendo?',['Sí','No: probablemente es la manipulación','Vendo el doble'],1,'Se espera sweep y CHoCH alcista.'],
-  ['¿Cuál es la ventana operativa del método en Argentina?',['De 10:30 a 12:30','De 15 a 18','Todo el día'],0,'Dos horas dentro de Nueva York.']]})
+  ['¿Cuál es la ventana operativa del método?',['Dos horas que elegís dentro de Nueva York (ej. 10:30 a 12:30)','De 15 a 18','Todo el día'],0,'La elegís según tu rutina, siempre dentro de la killzone de Nueva York. Al terminar la ventana, se cierra.']]})
 ];
 /* La Secuencia de la Liquidez usa las mismas seis escenas que los setups. */
 METODO.push({id:'modelo',tec:1,cat:'metodo',n:'La secuencia de la liquidez',corto:'La secuencia',sub:'Cinco fases: si falta una, no hay setup',mini:4,esc:SET,
