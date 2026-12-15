@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
- "actualizado": "2026-12-15T13:10:00-03:00",
+ "actualizado": "2026-12-15T15:10:00-03:00",
  "titular": "IPP de noviembre en -0,1%, como se esperaba, y el Empire State sorprendió: 15,9 contra 10,4 previsto",
- "bajada": "El IPP bajó 0,1% mensual (previsto -0,1%) y subió 5,7% anual (previsto 5,9%). Sin alimentos, energía ni comercio, subió 0,4%. El Empire State de diciembre dio 15,9 (previsto 10,4; anterior 7,8). Siguen Bowman (12:00) y Williams (15:15). Mañana, ventas minoristas.",
+ "bajada": "El IPP bajó 0,1% mensual (previsto -0,1%) y subió 5,7% anual (previsto 5,9%). Sin alimentos, energía ni comercio, subió 0,4%. El Empire State de diciembre dio 15,9 (previsto 10,4; anterior 7,8). Siguen Bowman (12:00) y Williams (15:15). El Tesoro colocó letras a 6 semanas a 4,135%, con cobertura de 2,88 veces (2,78 la vez anterior). Mañana, ventas minoristas.",
  "termometro": [
   {
    "factor": "Comercio",
@@ -39,8 +39,8 @@
    "texto": "Dio 15,9 contra 10,4 previsto y 7,8 anterior. Es una sola región: se confirma o no con el Philly Fed del jueves."
   },
   {
-   "titulo": "Sigue la Fed hablando",
-   "texto": "Bowman habló a las 9:00 y vuelve a las 12:00; Williams, a las 15:15. No hay cifras: hay que leer el tono."
+   "titulo": "Subasta de letras a 6 semanas",
+   "texto": "El Tesoro colocó USD 90.000 millones a una tasa de corte de 4,135% (4,130% en la subasta del 8/12). Se pidieron 2,88 veces lo ofrecido, contra 2,78 la vez anterior. Williams (Fed) habla a las 15:15: hay que leer el tono."
   }
  ],
  "datos": [
@@ -75,6 +75,14 @@
    "anterior": "7,8",
    "sorpresa": "mayor",
    "nota": "Fuente oficial: Fed de Nueva York. Subió 8 puntos."
+  },
+  {
+   "nombre": "Subasta de letras del Tesoro a 6 semanas (USD 90.000 M)",
+   "salio": "4,135% (tasa de corte)",
+   "previsto": "s/d",
+   "anterior": "4,130% (subasta del 8/12)",
+   "sorpresa": "sd",
+   "nota": "Fuente oficial: TreasuryDirect. Cobertura de ofertas: 2,88 veces, contra 2,78 en la subasta anterior del 8/12. Se adjudicó el 62,48% de lo ofertado a la tasa de corte."
   }
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Hoy no hay decisión: hablan Michelle Bowman (9:00 y 12:00 de Argentina) y John Williams (15:15).",
@@ -169,7 +177,7 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *RESUMEN EE.UU. | martes 15/12 (mediodía)*\n\n*IPP en línea con lo previsto; el Empire State sorprendió arriba.*\n\n✅ *Datos (BLS y Fed de NY):*\n• IPP mensual: -0,1% (prev. -0,1%; ant. 0,1%)\n• IPP anual: 5,7% (prev. 5,9%)\n• IPP sin alimentos, energía ni comercio: 0,4% mensual\n• Empire State: 15,9 (prev. 10,4; ant. 7,8)\n\n📅 *Hoy:* 15:15 Williams (Fed)\n👀 *Mañana 16/12 10:30:* ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *RESUMEN EE.UU. | martes 15/12 (15:10)*\n\n*IPP en línea con lo previsto; el Empire State sorprendió arriba.*\n\n✅ *Datos (BLS y Fed de NY):*\n• IPP mensual: -0,1% (prev. -0,1%; ant. 0,1%)\n• IPP anual: 5,7% (prev. 5,9%)\n• IPP sin alimentos, energía ni comercio: 0,4% mensual\n• Empire State: 15,9 (prev. 10,4; ant. 7,8)\n\n🏛️ *Subasta (TreasuryDirect):* letras a 6 semanas, USD 90.000 M, tasa de corte 4,135% (ant. 4,130%); cobertura 2,88x (ant. 2,78x)\n\n📅 *Hoy:* 15:15 Williams (Fed)\n👀 *Mañana 16/12 10:30:* ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "BLS (IPP de noviembre)",
@@ -190,6 +198,10 @@
   {
    "nombre": "Reserva Federal (comunicado del 9/12)",
    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "TreasuryDirect (resultado subasta de letras a 6 semanas, 15/12)",
+   "url": "https://www.treasurydirect.gov/auctions/auction-query/"
   }
  ],
  "novedades": [
@@ -204,6 +216,10 @@
   {
    "cuando": "2026-12-15T13:10:00-03:00",
    "texto": "Datos nuevos: IPP mensual (noviembre) -0,1%; IPP anual (noviembre) 5,7%; IPP sin alimentos, energía ni comercio, mensual 0,4%; Índice Empire State (diciembre) 15,9. Se midió cómo se movieron 3 activos tras IPP y Empire State."
+  },
+  {
+   "cuando": "2026-12-15T15:10:00-03:00",
+   "texto": "Datos nuevos: Subasta de letras del Tesoro a 6 semanas (USD 90.000 M) 4,135% (tasa de corte)."
   }
  ],
  "mundo": [

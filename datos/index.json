@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-15",
-   "actualizado": "2026-12-15T13:10:00-03:00",
+   "actualizado": "2026-12-15T15:10:00-03:00",
    "titular": "IPP de noviembre en -0,1%, como se esperaba, y el Empire State sorprendió: 15,9 contra 10,4 previsto",
    "novedades": [
     {
@@ -16,6 +16,10 @@
     {
      "cuando": "2026-12-15T13:10:00-03:00",
      "texto": "Datos nuevos: IPP mensual (noviembre) -0,1%; IPP anual (noviembre) 5,7%; IPP sin alimentos, energía ni comercio, mensual 0,4%; Índice Empire State (diciembre) 15,9. Se midió cómo se movieron 3 activos tras IPP y Empire State."
+    },
+    {
+     "cuando": "2026-12-15T15:10:00-03:00",
+     "texto": "Datos nuevos: Subasta de letras del Tesoro a 6 semanas (USD 90.000 M) 4,135% (tasa de corte)."
     }
    ]
   },
