@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
- "actualizado": "2026-12-15T08:15:00-03:00",
- "titular": "Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed",
- "bajada": "Hoy sale el IPP de noviembre (previsto -0,2% m/m; anterior 0,3%) y el índice Empire State (previsto 10,3; anterior 7,8), los dos a las 10:30 de Argentina. Hablan Bowman (9:00 y 12:00) y Williams (15:15). Mañana, ventas minoristas; el jueves, Philly Fed y subsidios; el viernes, Michigan.",
+ "actualizado": "2026-12-15T13:10:00-03:00",
+ "titular": "IPP de noviembre en -0,1%, como se esperaba, y el Empire State sorprendió: 15,9 contra 10,4 previsto",
+ "bajada": "El IPP bajó 0,1% mensual (previsto -0,1%) y subió 5,7% anual (previsto 5,9%). Sin alimentos, energía ni comercio, subió 0,4%. El Empire State de diciembre dio 15,9 (previsto 10,4; anterior 7,8). Siguen Bowman (12:00) y Williams (15:15). Mañana, ventas minoristas.",
  "termometro": [
   {
    "factor": "Comercio",
@@ -31,62 +31,72 @@
  ],
  "ideas": [
   {
-   "titulo": "IPP: precios al productor",
-   "texto": "Se prevé una baja de 0,2% mensual (anterior 0,3%) y 5,9% anual (anterior 6,5%). Mide los precios antes de llegar al consumidor; una cifra distinta de la prevista puede mover las expectativas de tasas."
+   "titulo": "IPP: sin sorpresa en el total",
+   "texto": "El IPP total bajó 0,1% mensual, igual que lo previsto, y el anual (5,7%) quedó debajo del 5,9% esperado. Sin alimentos, energía ni comercio subió 0,4%, el mismo ritmo del mes anterior."
   },
   {
-   "titulo": "Empire State y Redbook",
-   "texto": "El Empire State (previsto 10,3; anterior 7,8) es la primera pista regional de la industria en diciembre. Se lee junto con el Philly Fed del jueves."
+   "titulo": "Empire State arriba de lo previsto",
+   "texto": "Dio 15,9 contra 10,4 previsto y 7,8 anterior. Es una sola región: se confirma o no con el Philly Fed del jueves."
   },
   {
-   "titulo": "Fed hablando después de la suba",
-   "texto": "Bowman (9:00 y 12:00) y Williams (15:15) hablan días después de que la Fed subiera la tasa. Sirven para entender cómo ven los próximos pasos; no hay cifras, hay que leer el tono."
+   "titulo": "Sigue la Fed hablando",
+   "texto": "Bowman habló a las 9:00 y vuelve a las 12:00; Williams, a las 15:15. No hay cifras: hay que leer el tono."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "IPP mensual (noviembre)",
+   "salio": "-0,1%",
+   "previsto": "-0,1%",
+   "anterior": "0,1%",
+   "sorpresa": "igual",
+   "nota": "Fuente oficial: BLS. Anterior según la tabla del BLS."
+  },
+  {
+   "nombre": "IPP anual (noviembre)",
+   "salio": "5,7%",
+   "previsto": "5,9%",
+   "anterior": "s/d",
+   "sorpresa": "menor",
+   "nota": "Fuente oficial: BLS. El previsto es del calendario de Investing."
+  },
+  {
+   "nombre": "IPP sin alimentos, energía ni comercio, mensual",
+   "salio": "0,4%",
+   "previsto": "s/d",
+   "anterior": "0,4%",
+   "sorpresa": "sd",
+   "nota": "Fuente oficial: BLS. Anual: 4,9%."
+  },
+  {
+   "nombre": "Índice Empire State (diciembre)",
+   "salio": "15,9",
+   "previsto": "10,4",
+   "anterior": "7,8",
+   "sorpresa": "mayor",
+   "nota": "Fuente oficial: Fed de Nueva York. Subió 8 puntos."
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Hoy no hay decisión: hablan Michelle Bowman (9:00 y 12:00 de Argentina) y John Williams (15:15).",
  "mercado": [
-  "La sesión todavía no empezó: hoy es martes y la bolsa de EE.UU. abre más tarde. No publico números de mercado sin una fuente leída hoy."
+  "No publico números de mercado: no hay una fuente de bolsa o un medio reconocido leído hoy para citar. Mirá la reacción medida más abajo, si está disponible."
  ],
  "leccion": "El IPP mide los precios que cobran los productores. Suele adelantar lo que después ven los consumidores en el IPC. Comparalo siempre con el previsto: lo que mueve es la sorpresa, no la cifra sola.",
  "agenda": [
   {
-   "cuando": "2026-12-15T09:00:00-03:00",
-   "evento": "Habla Michelle Bowman, de la Fed",
-   "impacto": "bajo"
-  },
-  {
-   "cuando": "2026-12-15T10:15:00-03:00",
-   "evento": "Empleo semanal ADP",
-   "anterior": "9K",
-   "impacto": "medio"
-  },
-  {
    "cuando": "2026-12-15T10:30:00-03:00",
    "evento": "IPP mensual (noviembre)",
-   "previsto": "-0,2%",
-   "anterior": "0,3%",
-   "impacto": "medio"
-  },
-  {
-   "cuando": "2026-12-15T10:30:00-03:00",
-   "evento": "IPP subyacente mensual (noviembre)",
-   "previsto": "0,2%",
-   "anterior": "0,3%",
-   "impacto": "medio"
-  },
-  {
-   "cuando": "2026-12-15T10:30:00-03:00",
-   "evento": "IPP anual (noviembre)",
-   "previsto": "5,9%",
-   "anterior": "6,5%",
+   "previsto": "-0,1%",
+   "anterior": "0,1%",
+   "salio": "-0,1%",
    "impacto": "medio"
   },
   {
    "cuando": "2026-12-15T10:30:00-03:00",
    "evento": "Índice Empire State (diciembre)",
-   "previsto": "10,3",
+   "previsto": "10,4",
    "anterior": "7,8",
+   "salio": "15,9",
    "impacto": "bajo"
   },
   {
@@ -159,8 +169,16 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *PREVIA EE.UU. | martes 15/12*\n\n*Hoy sale el IPP y hablan Bowman y Williams, de la Fed.*\n\n📅 *Hoy (hora de Argentina):*\n• 09:00: Bowman (Fed) ⭐\n• 10:15: ADP semanal ⭐⭐ (ant. 9K)\n• 10:30: IPP mensual ⭐⭐ (prev. -0,2%; ant. 0,3%)\n• 10:30: Empire State ⭐ (prev. 10,3; ant. 7,8)\n• 12:00: Bowman (Fed) ⭐\n• 15:15: Williams (Fed) ⭐\n\n👀 *Lo que viene:*\n• Mié 16/12 10:30: ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n• Mié 16/12 11:45: PMI de S&P Global ⭐⭐\n• Jue 17/12 10:30: subsidios ⭐⭐ (ant. 193K)\n• Vie 18/12 12:00: Michigan ⭐⭐ (prev. 55,8)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *RESUMEN EE.UU. | martes 15/12 (mediodía)*\n\n*IPP en línea con lo previsto; el Empire State sorprendió arriba.*\n\n✅ *Datos (BLS y Fed de NY):*\n• IPP mensual: -0,1% (prev. -0,1%; ant. 0,1%)\n• IPP anual: 5,7% (prev. 5,9%)\n• IPP sin alimentos, energía ni comercio: 0,4% mensual\n• Empire State: 15,9 (prev. 10,4; ant. 7,8)\n\n📅 *Hoy:* 15:15 Williams (Fed)\n👀 *Mañana 16/12 10:30:* ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "BLS (IPP de noviembre)",
+   "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+  },
+  {
+   "nombre": "Fed de Nueva York (Empire State)",
+   "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview"
+  },
   {
    "nombre": "Investing.com (calendario económico)",
    "url": "https://es.investing.com/economic-calendar"
@@ -168,10 +186,6 @@
   {
    "nombre": "Forex Factory (calendario semanal)",
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
-  },
-  {
-   "nombre": "Finviz (calendario económico)",
-   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-15"
   },
   {
    "nombre": "Reserva Federal (comunicado del 9/12)",
@@ -186,6 +200,10 @@
   {
    "cuando": "2026-12-15T08:15:00-03:00",
    "texto": "Se actualizó la lectura del mercado."
+  },
+  {
+   "cuando": "2026-12-15T13:10:00-03:00",
+   "texto": "Datos nuevos: IPP mensual (noviembre) -0,1%; IPP anual (noviembre) 5,7%; IPP sin alimentos, energía ni comercio, mensual 0,4%; Índice Empire State (diciembre) 15,9. Se midió cómo se movieron 3 activos tras IPP y Empire State."
   }
  ],
  "mundo": [
@@ -198,6 +216,577 @@
     "nombre": "ONS, Labour market overview, UK: December 2026",
     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
    }
+  },
+  {
+   "cuando": "2026-12-15T10:30:00-03:00",
+   "pais": "USD",
+   "evento": "PPI m/m",
+   "salio": "-0.1%",
+   "fuente": {
+    "nombre": "BLS, Producer Price Index November 2026",
+    "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+   }
   }
- ]
+ ],
+ "tasa10": {
+  "fecha": "2026-12-14",
+  "valor": 4.86,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "IPP y Empire State",
+  "cuando": "2026-12-15T10:30:00-03:00",
+  "medido": "2026-12-15T13:06:22-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": 0.411,
+    "r30": -0.874,
+    "normal30": 0.214,
+    "serie": [
+     [
+      -120,
+      -0.409
+     ],
+     [
+      -115,
+      -0.383
+     ],
+     [
+      -110,
+      -0.381
+     ],
+     [
+      -105,
+      -0.409
+     ],
+     [
+      -100,
+      -0.335
+     ],
+     [
+      -95,
+      -0.361
+     ],
+     [
+      -90,
+      -0.306
+     ],
+     [
+      -85,
+      -0.336
+     ],
+     [
+      -80,
+      -0.302
+     ],
+     [
+      -75,
+      -0.319
+     ],
+     [
+      -70,
+      -0.249
+     ],
+     [
+      -65,
+      -0.243
+     ],
+     [
+      -60,
+      -0.205
+     ],
+     [
+      -55,
+      -0.051
+     ],
+     [
+      -50,
+      -0.099
+     ],
+     [
+      -45,
+      -0.088
+     ],
+     [
+      -40,
+      -0.012
+     ],
+     [
+      -35,
+      -0.041
+     ],
+     [
+      -30,
+      -0.062
+     ],
+     [
+      -25,
+      -0.14
+     ],
+     [
+      -20,
+      -0.037
+     ],
+     [
+      -15,
+      -0.008
+     ],
+     [
+      -10,
+      0.047
+     ],
+     [
+      -5,
+      0.012
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.2
+     ],
+     [
+      10,
+      -0.412
+     ],
+     [
+      15,
+      -0.46
+     ],
+     [
+      20,
+      -0.571
+     ],
+     [
+      25,
+      -0.585
+     ],
+     [
+      30,
+      -0.902
+     ],
+     [
+      35,
+      -0.837
+     ],
+     [
+      40,
+      -0.7
+     ],
+     [
+      45,
+      -0.733
+     ],
+     [
+      50,
+      -0.729
+     ],
+     [
+      55,
+      -0.668
+     ],
+     [
+      60,
+      -0.748
+     ],
+     [
+      65,
+      -0.657
+     ],
+     [
+      70,
+      -0.533
+     ],
+     [
+      75,
+      -0.688
+     ],
+     [
+      80,
+      -0.405
+     ],
+     [
+      85,
+      -0.258
+     ],
+     [
+      90,
+      -0.419
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": 0.904,
+    "r30": -0.01,
+    "normal30": 0.547,
+    "serie": [
+     [
+      -120,
+      -0.896
+     ],
+     [
+      -115,
+      -0.625
+     ],
+     [
+      -110,
+      -0.896
+     ],
+     [
+      -105,
+      -0.91
+     ],
+     [
+      -100,
+      -0.967
+     ],
+     [
+      -95,
+      -1.051
+     ],
+     [
+      -90,
+      -1.04
+     ],
+     [
+      -85,
+      -0.753
+     ],
+     [
+      -80,
+      -0.65
+     ],
+     [
+      -75,
+      -0.677
+     ],
+     [
+      -70,
+      -0.806
+     ],
+     [
+      -65,
+      -0.766
+     ],
+     [
+      -60,
+      -0.396
+     ],
+     [
+      -55,
+      0.228
+     ],
+     [
+      -50,
+      -0.151
+     ],
+     [
+      -45,
+      0.085
+     ],
+     [
+      -40,
+      0.086
+     ],
+     [
+      -35,
+      0.086
+     ],
+     [
+      -30,
+      0.109
+     ],
+     [
+      -25,
+      0.213
+     ],
+     [
+      -20,
+      0.002
+     ],
+     [
+      -15,
+      0.037
+     ],
+     [
+      -10,
+      -0.046
+     ],
+     [
+      -5,
+      -0.083
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.142
+     ],
+     [
+      10,
+      -0.22
+     ],
+     [
+      15,
+      0.103
+     ],
+     [
+      20,
+      0.125
+     ],
+     [
+      25,
+      0.226
+     ],
+     [
+      30,
+      -0.017
+     ],
+     [
+      35,
+      -0.36
+     ],
+     [
+      40,
+      -0.526
+     ],
+     [
+      45,
+      -1.192
+     ],
+     [
+      50,
+      -1.115
+     ],
+     [
+      55,
+      -1.26
+     ],
+     [
+      60,
+      -1.282
+     ],
+     [
+      65,
+      -1.677
+     ],
+     [
+      70,
+      -1.963
+     ],
+     [
+      75,
+      -1.528
+     ],
+     [
+      80,
+      -1.388
+     ],
+     [
+      85,
+      -1.163
+     ],
+     [
+      90,
+      -1.662
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": 1.286,
+    "r30": -0.361,
+    "normal30": 0.561,
+    "serie": [
+     [
+      -120,
+      -1.27
+     ],
+     [
+      -115,
+      -0.958
+     ],
+     [
+      -110,
+      -1.091
+     ],
+     [
+      -105,
+      -1.119
+     ],
+     [
+      -100,
+      -1.242
+     ],
+     [
+      -95,
+      -1.222
+     ],
+     [
+      -90,
+      -1.18
+     ],
+     [
+      -85,
+      -0.929
+     ],
+     [
+      -80,
+      -0.791
+     ],
+     [
+      -75,
+      -0.853
+     ],
+     [
+      -70,
+      -0.951
+     ],
+     [
+      -65,
+      -0.931
+     ],
+     [
+      -60,
+      -0.609
+     ],
+     [
+      -55,
+      0.185
+     ],
+     [
+      -50,
+      -0.262
+     ],
+     [
+      -45,
+      -0.056
+     ],
+     [
+      -40,
+      -0.028
+     ],
+     [
+      -35,
+      0.076
+     ],
+     [
+      -30,
+      -0.071
+     ],
+     [
+      -25,
+      -0.009
+     ],
+     [
+      -20,
+      -0.15
+     ],
+     [
+      -15,
+      0.016
+     ],
+     [
+      -10,
+      -0.039
+     ],
+     [
+      -5,
+      -0.104
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.366
+     ],
+     [
+      10,
+      -0.599
+     ],
+     [
+      15,
+      -0.327
+     ],
+     [
+      20,
+      -0.378
+     ],
+     [
+      25,
+      -0.22
+     ],
+     [
+      30,
+      -0.354
+     ],
+     [
+      35,
+      -0.641
+     ],
+     [
+      40,
+      -0.661
+     ],
+     [
+      45,
+      -1.164
+     ],
+     [
+      50,
+      -0.83
+     ],
+     [
+      55,
+      -0.981
+     ],
+     [
+      60,
+      -0.897
+     ],
+     [
+      65,
+      -1.173
+     ],
+     [
+      70,
+      -1.338
+     ],
+     [
+      75,
+      -0.948
+     ],
+     [
+      80,
+      -0.937
+     ],
+     [
+      85,
+      -0.424
+     ],
+     [
+      90,
+      -0.929
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ }
 }
