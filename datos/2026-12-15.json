@@ -1,0 +1,187 @@
+{
+ "fecha": "2026-12-15",
+ "actualizado": "2026-12-15T00:20:00-03:00",
+ "titular": "Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed",
+ "bajada": "Hoy sale el IPP de noviembre (previsto -0,2% m/m; anterior 0,3%) y el índice Empire State (previsto 10,3; anterior 7,8), los dos a las 10:30 de Argentina. Hablan Bowman (9:00 y 12:00) y Williams (15:15). Mañana, ventas minoristas; el jueves, Philly Fed y subsidios; el viernes, Michigan.",
+ "termometro": [
+  {
+   "factor": "Comercio",
+   "dato": "Déficit 149,5B",
+   "posicion": 60,
+   "texto": "El déficit de bienes creció 14.400 millones en un mes porque las importaciones subieron más que las exportaciones. Es un dato adelantado, que se revisa."
+  },
+  {
+   "factor": "Crecimiento",
+   "dato": "PIB 4,3% (3T)",
+   "posicion": 82,
+   "texto": "Dato del 25/11: muy por encima de lo previsto, aunque cubre de julio a septiembre."
+  },
+  {
+   "factor": "Empleo",
+   "dato": "Subsidios 189K",
+   "posicion": 78,
+   "texto": "Dato del 25/11: menos pedidos de los esperados, hay pocos despidos. El informe de empleo sale el 4/12."
+  },
+  {
+   "factor": "Inflación",
+   "dato": "PCE subyacente 3,3%",
+   "posicion": 76,
+   "texto": "Dato del 25/11: apenas arriba de lo previsto y lejos del objetivo de 2%."
+  }
+ ],
+ "ideas": [
+  {
+   "titulo": "IPP: precios al productor",
+   "texto": "Se prevé una baja de 0,2% mensual (anterior 0,3%) y 5,9% anual (anterior 6,5%). Mide los precios antes de llegar al consumidor; una cifra distinta de la prevista puede mover las expectativas de tasas."
+  },
+  {
+   "titulo": "Empire State y Redbook",
+   "texto": "El Empire State (previsto 10,3; anterior 7,8) es la primera pista regional de la industria en diciembre. Se lee junto con el Philly Fed del jueves."
+  },
+  {
+   "titulo": "Fed hablando después de la suba",
+   "texto": "Bowman (9:00 y 12:00) y Williams (15:15) hablan días después de que la Fed subiera la tasa. Sirven para entender cómo ven los próximos pasos; no hay cifras, hay que leer el tono."
+  }
+ ],
+ "datos": [],
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Hoy no hay decisión: hablan Michelle Bowman (9:00 y 12:00 de Argentina) y John Williams (15:15).",
+ "mercado": [
+  "La sesión todavía no empezó: hoy es martes y la bolsa de EE.UU. abre más tarde. No publico números de mercado sin una fuente leída hoy."
+ ],
+ "leccion": "El IPP mide los precios que cobran los productores. Suele adelantar lo que después ven los consumidores en el IPC. Comparalo siempre con el previsto: lo que mueve es la sorpresa, no la cifra sola.",
+ "agenda": [
+  {
+   "cuando": "2026-12-15T09:00:00-03:00",
+   "evento": "Habla Michelle Bowman, de la Fed",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-15T10:15:00-03:00",
+   "evento": "Empleo semanal ADP",
+   "anterior": "9K",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-15T10:30:00-03:00",
+   "evento": "IPP mensual (noviembre)",
+   "previsto": "-0,2%",
+   "anterior": "0,3%",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-15T10:30:00-03:00",
+   "evento": "IPP subyacente mensual (noviembre)",
+   "previsto": "0,2%",
+   "anterior": "0,3%",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-15T10:30:00-03:00",
+   "evento": "IPP anual (noviembre)",
+   "previsto": "5,9%",
+   "anterior": "6,5%",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-15T10:30:00-03:00",
+   "evento": "Índice Empire State (diciembre)",
+   "previsto": "10,3",
+   "anterior": "7,8",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-15T12:00:00-03:00",
+   "evento": "Habla Michelle Bowman, de la Fed",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-15T15:15:00-03:00",
+   "evento": "Habla John Williams, de la Fed",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-16T10:30:00-03:00",
+   "evento": "Ventas minoristas (noviembre)",
+   "previsto": "0,0%",
+   "anterior": "0,2%",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-16T11:15:00-03:00",
+   "evento": "Producción industrial (noviembre)",
+   "previsto": "0,1%",
+   "anterior": "-0,4%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-16T11:45:00-03:00",
+   "evento": "PMI manufacturero preliminar de S&P Global (diciembre)",
+   "previsto": "54,0",
+   "anterior": "54,5",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-16T11:45:00-03:00",
+   "evento": "PMI de servicios preliminar de S&P Global (diciembre)",
+   "previsto": "54,4",
+   "anterior": "54,7",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-16T12:00:00-03:00",
+   "evento": "Índice NAHB de vivienda (diciembre)",
+   "previsto": "26",
+   "anterior": "25",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Subsidios por desempleo",
+   "anterior": "193K",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Índice Philly Fed (diciembre)",
+   "anterior": "6,3",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Inicios de viviendas (noviembre)",
+   "anterior": "1,31M",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-18T12:00:00-03:00",
+   "evento": "Confianza de Michigan (final de diciembre)",
+   "previsto": "55,8",
+   "impacto": "medio"
+  }
+ ],
+ "mensaje": "📊 *PREVIA EE.UU. | martes 15/12*\n\n*Hoy sale el IPP y hablan Bowman y Williams, de la Fed.*\n\n📅 *Hoy (hora de Argentina):*\n• 09:00: Bowman (Fed) ⭐\n• 10:15: ADP semanal ⭐⭐ (ant. 9K)\n• 10:30: IPP mensual ⭐⭐ (prev. -0,2%; ant. 0,3%)\n• 10:30: Empire State ⭐ (prev. 10,3; ant. 7,8)\n• 12:00: Bowman (Fed) ⭐\n• 15:15: Williams (Fed) ⭐\n\n👀 *Lo que viene:*\n• Mié 16/12 10:30: ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n• Mié 16/12 11:45: PMI de S&P Global ⭐⭐\n• Jue 17/12 10:30: subsidios ⭐⭐ (ant. 193K)\n• Vie 18/12 12:00: Michigan ⭐⭐ (prev. 55,8)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Investing.com (calendario económico)",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "Forex Factory (calendario semanal)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
+  },
+  {
+   "nombre": "Finviz (calendario económico)",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-15"
+  },
+  {
+   "nombre": "Reserva Federal (comunicado del 9/12)",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-12-15T00:20:00-03:00",
+   "texto": "Primer resumen del día: Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed"
+  }
+ ]
+}
