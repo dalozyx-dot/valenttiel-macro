@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-15",
-   "actualizado": "2026-12-15T15:10:00-03:00",
-   "titular": "IPP de noviembre en -0,1%, como se esperaba, y el Empire State sorprendió: 15,9 contra 10,4 previsto",
+   "actualizado": "2026-12-15T17:10:00-03:00",
+   "titular": "Williams, de la Fed, ve probable más suba de tasas en 2027; el IPP salió en línea y el Empire State sorprendió",
    "novedades": [
     {
      "cuando": "2026-12-15T00:20:00-03:00",
@@ -20,6 +20,10 @@
     {
      "cuando": "2026-12-15T15:10:00-03:00",
      "texto": "Datos nuevos: Subasta de letras del Tesoro a 6 semanas (USD 90.000 M) 4,135% (tasa de corte)."
+    },
+    {
+     "cuando": "2026-12-15T17:10:00-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },

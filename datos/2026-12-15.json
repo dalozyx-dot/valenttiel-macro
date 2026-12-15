@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
- "actualizado": "2026-12-15T15:10:00-03:00",
- "titular": "IPP de noviembre en -0,1%, como se esperaba, y el Empire State sorprendió: 15,9 contra 10,4 previsto",
- "bajada": "El IPP bajó 0,1% mensual (previsto -0,1%) y subió 5,7% anual (previsto 5,9%). Sin alimentos, energía ni comercio, subió 0,4%. El Empire State de diciembre dio 15,9 (previsto 10,4; anterior 7,8). Siguen Bowman (12:00) y Williams (15:15). El Tesoro colocó letras a 6 semanas a 4,135%, con cobertura de 2,88 veces (2,78 la vez anterior). Mañana, ventas minoristas.",
+ "actualizado": "2026-12-15T17:10:00-03:00",
+ "titular": "Williams, de la Fed, ve probable más suba de tasas en 2027; el IPP salió en línea y el Empire State sorprendió",
+ "bajada": "John Williams dijo que \"some further tightening\" será probablemente apropiado el año próximo (según CNBC). Antes habían salido el IPP (-0,1% mensual, como se esperaba) y el Empire State (15,9 vs 10,4 previsto). Mañana, ventas minoristas.",
  "termometro": [
   {
    "factor": "Comercio",
@@ -39,8 +39,8 @@
    "texto": "Dio 15,9 contra 10,4 previsto y 7,8 anterior. Es una sola región: se confirma o no con el Philly Fed del jueves."
   },
   {
-   "titulo": "Subasta de letras a 6 semanas",
-   "texto": "El Tesoro colocó USD 90.000 millones a una tasa de corte de 4,135% (4,130% en la subasta del 8/12). Se pidieron 2,88 veces lo ofrecido, contra 2,78 la vez anterior. Williams (Fed) habla a las 15:15: hay que leer el tono."
+   "titulo": "Williams: más ajuste probable",
+   "texto": "El presidente de la Fed de Nueva York dijo que probablemente haga falta algo más de ajuste el año próximo, sin precisar cuándo. Según CNBC, el mercado asigna alta probabilidad a otra suba de 0,25 en la reunión del 26-27 de enero. Subasta de letras a 6 semanas: 4,135%, cobertura 2,88x (2,78x antes)."
   }
  ],
  "datos": [
@@ -85,7 +85,7 @@
    "nota": "Fuente oficial: TreasuryDirect. Cobertura de ofertas: 2,88 veces, contra 2,78 en la subasta anterior del 8/12. Se adjudicó el 62,48% de lo ofertado a la tasa de corte."
   }
  ],
- "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Hoy no hay decisión: hablan Michelle Bowman (9:00 y 12:00 de Argentina) y John Williams (15:15).",
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Hoy Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
   "No publico números de mercado: no hay una fuente de bolsa o un medio reconocido leído hoy para citar. Mirá la reacción medida más abajo, si está disponible."
  ],
@@ -114,7 +114,7 @@
   },
   {
    "cuando": "2026-12-15T15:15:00-03:00",
-   "evento": "Habla John Williams, de la Fed",
+   "evento": "Habló John Williams, de la Fed",
    "impacto": "bajo"
   },
   {
@@ -177,7 +177,7 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *RESUMEN EE.UU. | martes 15/12 (15:10)*\n\n*IPP en línea con lo previsto; el Empire State sorprendió arriba.*\n\n✅ *Datos (BLS y Fed de NY):*\n• IPP mensual: -0,1% (prev. -0,1%; ant. 0,1%)\n• IPP anual: 5,7% (prev. 5,9%)\n• IPP sin alimentos, energía ni comercio: 0,4% mensual\n• Empire State: 15,9 (prev. 10,4; ant. 7,8)\n\n🏛️ *Subasta (TreasuryDirect):* letras a 6 semanas, USD 90.000 M, tasa de corte 4,135% (ant. 4,130%); cobertura 2,88x (ant. 2,78x)\n\n📅 *Hoy:* 15:15 Williams (Fed)\n👀 *Mañana 16/12 10:30:* ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n\n🏦 Fed: el 9/12 subió la tasa a 4%-4,25%.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *RESUMEN EE.UU. | martes 15/12 (17:10)*\n\n*Williams (Fed) ve probable más ajuste de tasas el año próximo.*\n\n🎙️ *Williams (15:15, según CNBC):* \"some further tightening of the stance of policy will likely be appropriate next year\". Inflación \"muy alta\"; la ve en 2% hacia 2029.\n\n✅ *Datos de hoy (BLS y Fed de NY):*\n• IPP mensual: -0,1% (prev. -0,1%; ant. 0,1%)\n• IPP anual: 5,7% (prev. 5,9%)\n• Empire State: 15,9 (prev. 10,4; ant. 7,8)\n\n🏛️ *Subasta (TreasuryDirect):* letras a 6 semanas, tasa de corte 4,135% (ant. 4,130%); cobertura 2,88x (ant. 2,78x)\n\n👀 *Mañana 16/12 10:30:* ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "BLS (IPP de noviembre)",
@@ -202,6 +202,10 @@
   {
    "nombre": "TreasuryDirect (resultado subasta de letras a 6 semanas, 15/12)",
    "url": "https://www.treasurydirect.gov/auctions/auction-query/"
+  },
+  {
+   "nombre": "CNBC (Williams, 15/12)",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
   }
  ],
  "novedades": [
@@ -220,6 +224,10 @@
   {
    "cuando": "2026-12-15T15:10:00-03:00",
    "texto": "Datos nuevos: Subasta de letras del Tesoro a 6 semanas (USD 90.000 M) 4,135% (tasa de corte)."
+  },
+  {
+   "cuando": "2026-12-15T17:10:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
   }
  ],
  "mundo": [
@@ -804,5 +812,21 @@
     "fuentes": 2
    }
   ]
- }
+ },
+ "dichos": [
+  {
+   "quien": "John Williams",
+   "cargo": "Presidente de la Fed de Nueva York",
+   "cuando": "2026-12-15T15:15:00-03:00",
+   "dijo": "Dijo que probablemente haga falta algo más de ajuste de la política monetaria el año próximo y que la inflación está muy alta. Describió una economía de \"dos velocidades\", con el boom de la IA empujando el gasto, y proyectó una inflación de vuelta al 2% hacia 2029. No precisó cuándo ni cuánto.",
+   "cita": "some further tightening of the stance of policy will likely be appropriate next year",
+   "tema": "Tasas",
+   "porque": "Marca el tono de la Fed después de la suba del 9/12; la próxima reunión es el 26-27 de enero.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+   }
+  }
+ ]
 }
