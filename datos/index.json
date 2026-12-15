@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-15",
-   "actualizado": "2026-12-15T00:20:00-03:00",
+   "actualizado": "2026-12-15T08:15:00-03:00",
    "titular": "Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed",
    "novedades": [
     {
      "cuando": "2026-12-15T00:20:00-03:00",
      "texto": "Primer resumen del día: Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed"
+    },
+    {
+     "cuando": "2026-12-15T08:15:00-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },

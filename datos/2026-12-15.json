@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-15",
- "actualizado": "2026-12-15T00:20:00-03:00",
+ "actualizado": "2026-12-15T08:15:00-03:00",
  "titular": "Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed",
  "bajada": "Hoy sale el IPP de noviembre (previsto -0,2% m/m; anterior 0,3%) y el índice Empire State (previsto 10,3; anterior 7,8), los dos a las 10:30 de Argentina. Hablan Bowman (9:00 y 12:00) y Williams (15:15). Mañana, ventas minoristas; el jueves, Philly Fed y subsidios; el viernes, Michigan.",
  "termometro": [
@@ -182,6 +182,22 @@
   {
    "cuando": "2026-12-15T00:20:00-03:00",
    "texto": "Primer resumen del día: Martes de inflación mayorista: IPP y Empire State a las 10:30, con Bowman y Williams de la Fed"
+  },
+  {
+   "cuando": "2026-12-15T08:15:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-15T04:00:00-03:00",
+   "pais": "GBP",
+   "evento": "Unemployment Rate",
+   "salio": "4.7%",
+   "fuente": {
+    "nombre": "ONS, Labour market overview, UK: December 2026",
+    "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+   }
   }
  ]
 }
