@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T13:10:00-03:00",
+ "actualizado": "2026-12-16T15:10:00-03:00",
  "titular": "Tras las ventas minoristas sin cambios: la actividad industrial cayó 0,1% y los PMI y la confianza de constructores quedaron flojos",
  "bajada": "Producción industrial de noviembre: -0,1% (anterior -0,4%). El PMI compuesto preliminar de S&P Global bajó a 51,3 desde 53,7 y el de manufactura (52,2) y el de servicios (51,7) quedaron debajo de lo previsto. El índice NAHB de constructores cayó a 24 desde 25. Antes, las ventas minoristas de noviembre dieron 0,0%, igual a lo previsto. Mañana, subsidios, Philly Fed e inicios de viviendas. Durante la noche, la inflación de Reino Unido fue 3,6% anual, debajo del 3,7% que esperaban analistas encuestados por Reuters.",
  "termometro": [
@@ -100,6 +100,14 @@
    "anterior": "25",
    "sorpresa": "menor",
    "nota": "Previsto según Newsquawk/StockAnalysis; la NAHB informa 24 y que cayó un punto."
+  },
+  {
+   "nombre": "Subasta de letras del Tesoro a 17 semanas (cobertura de la demanda)",
+   "nota": "Según TreasuryDirect: se ofrecieron USD 75.000 millones, con liquidación el 22/12. Cobertura 3,14 veces, contra 2,83 de la subasta anterior (liquidada el 15/12). El rendimiento todavía no figura en la base consultada.",
+   "salio": "3,14",
+   "previsto": "s/d",
+   "anterior": "2,83",
+   "sorpresa": "sd"
   }
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
@@ -160,6 +168,13 @@
    "impacto": "medio",
    "salio": "24",
    "previsto": "25"
+  },
+  {
+   "cuando": "2026-12-16T13:30:00-03:00",
+   "evento": "Subasta de letras a 17 semanas",
+   "anterior": "2,83",
+   "salio": "3,14",
+   "impacto": "bajo"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
@@ -256,6 +271,10 @@
   {
    "nombre": "Newsquawk (PMI de servicios)",
    "url": "https://www.newsquawk.com/headlines/us-sp-global-services-pmi-flash-dec-517-vs-exp-545-prev-538"
+  },
+  {
+   "nombre": "TreasuryDirect (resultados de subastas)",
+   "url": "https://www.treasurydirect.gov/auctions/auction-query/"
   }
  ],
  "novedades": [
@@ -274,6 +293,10 @@
   {
    "cuando": "2026-12-16T13:10:00-03:00",
    "texto": "Datos nuevos: Producción industrial (noviembre, mensual) -0,1%; PMI manufacturero preliminar S&P Global (diciembre) 52,2; PMI de servicios preliminar S&P Global (diciembre) 51,7; Índice NAHB de vivienda (diciembre) 24 y 2 más."
+  },
+  {
+   "cuando": "2026-12-16T15:10:00-03:00",
+   "texto": "Datos nuevos: Subasta de letras del Tesoro a 17 semanas (cobertura de la demanda) 3,14; Subasta de letras a 17 semanas: 3,14."
   }
  ],
  "mundo": [
