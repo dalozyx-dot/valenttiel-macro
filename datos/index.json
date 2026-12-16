@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-16",
-   "actualizado": "2026-12-16T13:10:00-03:00",
+   "actualizado": "2026-12-16T15:10:00-03:00",
    "titular": "Tras las ventas minoristas sin cambios: la actividad industrial cayó 0,1% y los PMI y la confianza de constructores quedaron flojos",
    "novedades": [
     {
@@ -20,6 +20,10 @@
     {
      "cuando": "2026-12-16T13:10:00-03:00",
      "texto": "Datos nuevos: Producción industrial (noviembre, mensual) -0,1%; PMI manufacturero preliminar S&P Global (diciembre) 52,2; PMI de servicios preliminar S&P Global (diciembre) 51,7; Índice NAHB de vivienda (diciembre) 24 y 2 más."
+    },
+    {
+     "cuando": "2026-12-16T15:10:00-03:00",
+     "texto": "Datos nuevos: Subasta de letras del Tesoro a 17 semanas (cobertura de la demanda) 3,14; Subasta de letras a 17 semanas: 3,14."
     }
    ]
   },
