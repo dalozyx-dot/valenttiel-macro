@@ -1,9 +1,15 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T08:10:00-03:00",
- "titular": "Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana",
- "bajada": "Hoy a las 10:30 salen las ventas minoristas de noviembre (previsto 0,0%; anterior 0,2%). Más tarde, producción industrial, PMI de S&P Global y vivienda NAHB, con Bowman de la Fed a las 11:00. Mañana, subsidios y Philly Fed. Durante la noche, la inflación de Reino Unido de noviembre fue 3,6% anual, igual que en octubre y debajo del 3,7% que esperaban analistas encuestados por Reuters.",
+ "actualizado": "2026-12-16T11:10:00-03:00",
+ "titular": "Ventas minoristas de noviembre: 0,0%, sin cambios en el mes y por encima de lo previsto sin autos",
+ "bajada": "Las ventas minoristas de noviembre quedaron sin cambios (0,0%) contra el mes anterior, igual que lo previsto (0,0%); sin autos también 0,0%, por encima del -0,1% previsto. El mes anterior se revisó de 0,2% a 0,3%. Más tarde: producción industrial, PMI de S&P Global y vivienda NAHB. Mañana, subsidios y Philly Fed. Durante la noche, la inflación de Reino Unido de noviembre fue 3,6% anual, igual que en octubre y debajo del 3,7% que esperaban analistas encuestados por Reuters.",
  "termometro": [
+  {
+   "factor": "Consumo",
+   "dato": "Ventas 0,0% (nov)",
+   "posicion": 50,
+   "texto": "Gasto sin cambios en el mes, en línea con lo previsto. Anual sube 6,2%, pero sin descontar inflación."
+  },
   {
    "factor": "Comercio",
    "dato": "Déficit 149,5B",
@@ -31,8 +37,8 @@
  ],
  "ideas": [
   {
-   "titulo": "Ventas minoristas, 10:30",
-   "texto": "Es el dato de mayor impacto del día. Se espera 0,0% mensual (0,2% anterior) y -0,1% sin autos (0,6% anterior). Mide cuánto consumen los hogares, que es gran parte de la economía de EE.UU."
+   "titulo": "Ventas minoristas: sin cambios en noviembre",
+   "texto": "Salió 0,0% mensual (previsto 0,0%; anterior revisado 0,3%) y 0,0% sin autos (previsto -0,1%; anterior 0,6%). Census aclara que la variación no se distingue de cero. Son valores nominales, sin descontar precios."
   },
   {
    "titulo": "PMI de S&P Global, 11:45",
@@ -43,10 +49,26 @@
    "texto": "Habla Michelle Bowman, de la Fed. Tras la suba del 9/12 y los dichos de Williams ayer, se mira si repite que puede hacer falta más ajuste."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Ventas minoristas (noviembre, mensual)",
+   "nota": "Dato adelantado de Census: según el organismo, el intervalo de confianza incluye cero, o sea que no hay evidencia suficiente de que el cambio sea distinto de cero. Anual: +6,2%.",
+   "salio": "0,0%",
+   "previsto": "0,0%",
+   "anterior": "0,3%",
+   "sorpresa": "igual"
+  },
+  {
+   "nombre": "Ventas minoristas sin autos (noviembre, mensual)",
+   "salio": "0,0%",
+   "previsto": "-0,1%",
+   "anterior": "0,6%",
+   "sorpresa": "mayor"
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC). Hoy habla Bowman a las 11:00.",
  "mercado": [
-  "La sesión de EE.UU. todavía no empezó: no hay números de mercado para citar con fuente."
+  "La reacción de activos se mide con reaccion.py (bolsas de cripto y EUR/USD); para el resto no hay números con fuente citable."
  ],
  "leccion": "Las ventas minoristas miden lo que gastan los consumidores en tiendas, autos y online. Mirá el total y el dato sin autos: el segundo muestra el gasto más de fondo. Lo que mueve es la distancia contra el previsto, no la cifra sola.",
  "agenda": [
@@ -54,15 +76,17 @@
    "cuando": "2026-12-16T10:30:00-03:00",
    "evento": "Ventas minoristas (noviembre)",
    "previsto": "0,0%",
-   "anterior": "0,2%",
-   "impacto": "alto"
+   "anterior": "0,3%",
+   "impacto": "alto",
+   "salio": "0,0%"
   },
   {
    "cuando": "2026-12-16T10:30:00-03:00",
    "evento": "Ventas minoristas sin autos (noviembre)",
    "previsto": "-0,1%",
    "anterior": "0,6%",
-   "impacto": "alto"
+   "impacto": "alto",
+   "salio": "0,0%"
   },
   {
    "cuando": "2026-12-16T11:00:00-03:00",
@@ -139,8 +163,12 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *PREVIA EE.UU. | miércoles 16/12*\n\n*Hoy: ventas minoristas a las 10:30.*\n\n🗓️ *Agenda de hoy (hora Argentina):*\n• 10:30 Ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n• 10:30 Ventas sin autos ⭐⭐⭐ (prev. -0,1%; ant. 0,6%)\n• 11:00 Habla Bowman (Fed) ⭐\n• 11:15 Producción industrial ⭐ (prev. 0,1%; ant. -0,4%)\n• 11:45 PMI manufacturero y de servicios S&P Global ⭐⭐ (manuf. prev. 54,0)\n• 12:00 Índice NAHB de vivienda ⭐⭐ (ant. 25)\n\n👀 *Mañana 17/12 10:30:* subsidios por desempleo ⭐⭐ (prev. 195K; ant. 193K), Philly Fed ⭐, inicios de viviendas ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | miércoles 16/12 — Ventas minoristas*\n\n*Noviembre: 0,0% mensual* (previsto 0,0%; anterior 0,3% revisado).\n*Sin autos: 0,0%* (previsto -0,1%; anterior 0,6%).\nCensus aclara que el cambio no se distingue estadísticamente de cero. Anual: +6,2% (sin descontar precios).\n\n🗓️ *Hoy (hora Argentina):*\n• 11:15 Producción industrial ⭐ (prev. 0,1%; ant. -0,4%)\n• 11:45 PMI manufacturero y de servicios S&P Global ⭐⭐ (manuf. prev. 54,0)\n• 12:00 Índice NAHB de vivienda ⭐⭐ (ant. 25)\n\n👀 *Mañana 17/12 10:30:* subsidios por desempleo ⭐⭐ (prev. 195K; ant. 193K), Philly Fed ⭐, inicios de viviendas ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "Census Bureau (ventas minoristas, noviembre 2026)",
+   "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+  },
   {
    "nombre": "Investing.com (calendario económico)",
    "url": "https://es.investing.com/economic-calendar"
@@ -174,6 +202,10 @@
   {
    "cuando": "2026-12-16T08:10:00-03:00",
    "texto": "Se actualizó la lectura del mercado."
+  },
+  {
+   "cuando": "2026-12-16T11:10:00-03:00",
+   "texto": "Datos nuevos: Ventas minoristas (noviembre, mensual) 0,0%; Ventas minoristas sin autos (noviembre, mensual) 0,0%. Se midió cómo se movieron 3 activos tras Ventas minoristas."
   }
  ],
  "mundo": [
@@ -197,5 +229,434 @@
     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
    }
   }
- ]
+ ],
+ "tasa10": {
+  "fecha": "2026-12-15",
+  "valor": 4.84,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "Ventas minoristas",
+  "cuando": "2026-12-16T10:30:00-03:00",
+  "medido": "2026-12-16T11:06:18-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": -0.316,
+    "r30": 0.017,
+    "normal30": 0.222,
+    "serie": [
+     [
+      -120,
+      0.317
+     ],
+     [
+      -115,
+      0.383
+     ],
+     [
+      -110,
+      0.467
+     ],
+     [
+      -105,
+      0.54
+     ],
+     [
+      -100,
+      0.425
+     ],
+     [
+      -95,
+      0.419
+     ],
+     [
+      -90,
+      0.398
+     ],
+     [
+      -85,
+      0.364
+     ],
+     [
+      -80,
+      0.344
+     ],
+     [
+      -75,
+      0.459
+     ],
+     [
+      -70,
+      0.364
+     ],
+     [
+      -65,
+      0.377
+     ],
+     [
+      -60,
+      0.383
+     ],
+     [
+      -55,
+      0.416
+     ],
+     [
+      -50,
+      0.512
+     ],
+     [
+      -45,
+      0.429
+     ],
+     [
+      -40,
+      0.486
+     ],
+     [
+      -35,
+      0.446
+     ],
+     [
+      -30,
+      0.476
+     ],
+     [
+      -25,
+      0.324
+     ],
+     [
+      -20,
+      0.164
+     ],
+     [
+      -15,
+      -0.152
+     ],
+     [
+      -10,
+      -0.018
+     ],
+     [
+      -5,
+      -0.11
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.26
+     ],
+     [
+      10,
+      -0.367
+     ],
+     [
+      15,
+      -0.172
+     ],
+     [
+      20,
+      -0.022
+     ],
+     [
+      25,
+      0.017
+     ],
+     [
+      30,
+      0.034
+     ],
+     [
+      35,
+      -0.031
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": -0.227,
+    "r30": -0.299,
+    "normal30": 0.554,
+    "serie": [
+     [
+      -120,
+      0.228
+     ],
+     [
+      -115,
+      0.01
+     ],
+     [
+      -110,
+      0.169
+     ],
+     [
+      -105,
+      0.008
+     ],
+     [
+      -100,
+      0.04
+     ],
+     [
+      -95,
+      0.163
+     ],
+     [
+      -90,
+      0.106
+     ],
+     [
+      -85,
+      0.244
+     ],
+     [
+      -80,
+      0.218
+     ],
+     [
+      -75,
+      0.331
+     ],
+     [
+      -70,
+      0.137
+     ],
+     [
+      -65,
+      0.322
+     ],
+     [
+      -60,
+      0.67
+     ],
+     [
+      -55,
+      0.714
+     ],
+     [
+      -50,
+      0.748
+     ],
+     [
+      -45,
+      0.665
+     ],
+     [
+      -40,
+      0.625
+     ],
+     [
+      -35,
+      0.567
+     ],
+     [
+      -30,
+      0.369
+     ],
+     [
+      -25,
+      0.362
+     ],
+     [
+      -20,
+      0.195
+     ],
+     [
+      -15,
+      0.054
+     ],
+     [
+      -10,
+      0.013
+     ],
+     [
+      -5,
+      -0.07
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.133
+     ],
+     [
+      10,
+      -0.173
+     ],
+     [
+      15,
+      -0.258
+     ],
+     [
+      20,
+      -0.167
+     ],
+     [
+      25,
+      -0.297
+     ],
+     [
+      30,
+      -0.293
+     ],
+     [
+      35,
+      -0.329
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": -0.448,
+    "r30": -0.227,
+    "normal30": 0.553,
+    "serie": [
+     [
+      -120,
+      0.45
+     ],
+     [
+      -115,
+      0.195
+     ],
+     [
+      -110,
+      0.29
+     ],
+     [
+      -105,
+      0.186
+     ],
+     [
+      -100,
+      0.143
+     ],
+     [
+      -95,
+      0.214
+     ],
+     [
+      -90,
+      0.215
+     ],
+     [
+      -85,
+      0.177
+     ],
+     [
+      -80,
+      0.041
+     ],
+     [
+      -75,
+      0.078
+     ],
+     [
+      -70,
+      -0.217
+     ],
+     [
+      -65,
+      0.01
+     ],
+     [
+      -60,
+      0.181
+     ],
+     [
+      -55,
+      0.202
+     ],
+     [
+      -50,
+      0.281
+     ],
+     [
+      -45,
+      0.179
+     ],
+     [
+      -40,
+      0.311
+     ],
+     [
+      -35,
+      0.28
+     ],
+     [
+      -30,
+      0.268
+     ],
+     [
+      -25,
+      0.218
+     ],
+     [
+      -20,
+      0.123
+     ],
+     [
+      -15,
+      0.0
+     ],
+     [
+      -10,
+      0.175
+     ],
+     [
+      -5,
+      0.096
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.085
+     ],
+     [
+      10,
+      -0.212
+     ],
+     [
+      15,
+      -0.433
+     ],
+     [
+      20,
+      -0.222
+     ],
+     [
+      25,
+      -0.249
+     ],
+     [
+      30,
+      -0.195
+     ],
+     [
+      35,
+      -0.295
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ }
 }
