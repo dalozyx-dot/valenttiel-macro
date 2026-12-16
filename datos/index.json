@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-16",
+   "actualizado": "2026-12-16T00:25:00-03:00",
+   "titular": "Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana",
+   "novedades": [
+    {
+     "cuando": "2026-12-16T00:25:00-03:00",
+     "texto": "Primer resumen del día: Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-15",
    "actualizado": "2026-12-15T17:10:00-03:00",
    "titular": "Williams, de la Fed, ve probable más suba de tasas en 2027; el IPP salió en línea y el Empire State sorprendió",

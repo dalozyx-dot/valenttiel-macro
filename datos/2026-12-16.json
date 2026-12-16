@@ -1,0 +1,171 @@
+{
+ "fecha": "2026-12-16",
+ "actualizado": "2026-12-16T00:25:00-03:00",
+ "titular": "Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana",
+ "bajada": "Hoy a las 10:30 salen las ventas minoristas de noviembre (previsto 0,0%; anterior 0,2%). Más tarde, producción industrial, PMI de S&P Global y vivienda NAHB, con Bowman de la Fed a las 11:00. Mañana, subsidios y Philly Fed.",
+ "termometro": [
+  {
+   "factor": "Comercio",
+   "dato": "Déficit 149,5B",
+   "posicion": 60,
+   "texto": "El déficit de bienes creció 14.400 millones en un mes porque las importaciones subieron más que las exportaciones. Es un dato adelantado, que se revisa."
+  },
+  {
+   "factor": "Crecimiento",
+   "dato": "PIB 4,3% (3T)",
+   "posicion": 82,
+   "texto": "Dato del 25/11: muy por encima de lo previsto, aunque cubre de julio a septiembre."
+  },
+  {
+   "factor": "Empleo",
+   "dato": "Subsidios 189K",
+   "posicion": 78,
+   "texto": "Dato del 25/11: menos pedidos de los esperados, hay pocos despidos. El informe de empleo sale el 4/12."
+  },
+  {
+   "factor": "Inflación",
+   "dato": "PCE subyacente 3,3%",
+   "posicion": 76,
+   "texto": "Dato del 25/11: apenas arriba de lo previsto y lejos del objetivo de 2%."
+  }
+ ],
+ "ideas": [
+  {
+   "titulo": "Ventas minoristas, 10:30",
+   "texto": "Es el dato de mayor impacto del día. Se espera 0,0% mensual (0,2% anterior) y -0,1% sin autos (0,6% anterior). Mide cuánto consumen los hogares, que es gran parte de la economía de EE.UU."
+  },
+  {
+   "titulo": "PMI de S&P Global, 11:45",
+   "texto": "Los PMI preliminares de diciembre miden cómo ven su actividad las empresas. Para manufactura se espera 54,0. Arriba de 50 indica expansión."
+  },
+  {
+   "titulo": "Bowman y el tono de la Fed, 11:00",
+   "texto": "Habla Michelle Bowman, de la Fed. Tras la suba del 9/12 y los dichos de Williams ayer, se mira si repite que puede hacer falta más ajuste."
+  }
+ ],
+ "datos": [],
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC). Hoy habla Bowman a las 11:00.",
+ "mercado": [
+  "La sesión de EE.UU. todavía no empezó: no hay números de mercado para citar con fuente."
+ ],
+ "leccion": "Las ventas minoristas miden lo que gastan los consumidores en tiendas, autos y online. Mirá el total y el dato sin autos: el segundo muestra el gasto más de fondo. Lo que mueve es la distancia contra el previsto, no la cifra sola.",
+ "agenda": [
+  {
+   "cuando": "2026-12-16T10:30:00-03:00",
+   "evento": "Ventas minoristas (noviembre)",
+   "previsto": "0,0%",
+   "anterior": "0,2%",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-16T10:30:00-03:00",
+   "evento": "Ventas minoristas sin autos (noviembre)",
+   "previsto": "-0,1%",
+   "anterior": "0,6%",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-16T11:00:00-03:00",
+   "evento": "Habla Michelle Bowman, de la Fed",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-16T11:15:00-03:00",
+   "evento": "Producción industrial (noviembre)",
+   "previsto": "0,1%",
+   "anterior": "-0,4%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-16T11:45:00-03:00",
+   "evento": "PMI manufacturero preliminar de S&P Global (diciembre)",
+   "previsto": "54,0",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-16T11:45:00-03:00",
+   "evento": "PMI de servicios preliminar de S&P Global (diciembre)",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-16T12:00:00-03:00",
+   "evento": "Índice NAHB de vivienda (diciembre)",
+   "anterior": "25",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Subsidios por desempleo",
+   "previsto": "195K",
+   "anterior": "193K",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Índice Philly Fed (diciembre)",
+   "previsto": "12,3",
+   "anterior": "6,3",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Inicios de viviendas (noviembre)",
+   "previsto": "1,26M",
+   "anterior": "1,31M",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "evento": "Precios de importación (noviembre)",
+   "previsto": "-0,4%",
+   "anterior": "1,1%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-18T12:00:00-03:00",
+   "evento": "Confianza de Michigan (final de diciembre)",
+   "previsto": "55,8",
+   "anterior": "55,7",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "Ingresos y gastos personales / PCE (noviembre)",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "PIB del 3T, tercera estimación",
+   "impacto": "bajo"
+  }
+ ],
+ "mensaje": "📊 *PREVIA EE.UU. | miércoles 16/12*\n\n*Hoy: ventas minoristas a las 10:30.*\n\n🗓️ *Agenda de hoy (hora Argentina):*\n• 10:30 Ventas minoristas ⭐⭐⭐ (prev. 0,0%; ant. 0,2%)\n• 10:30 Ventas sin autos ⭐⭐⭐ (prev. -0,1%; ant. 0,6%)\n• 11:00 Habla Bowman (Fed) ⭐\n• 11:15 Producción industrial ⭐ (prev. 0,1%; ant. -0,4%)\n• 11:45 PMI manufacturero y de servicios S&P Global ⭐⭐ (manuf. prev. 54,0)\n• 12:00 Índice NAHB de vivienda ⭐⭐ (ant. 25)\n\n👀 *Mañana 17/12 10:30:* subsidios por desempleo ⭐⭐ (prev. 195K; ant. 193K), Philly Fed ⭐, inicios de viviendas ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Investing.com (calendario económico)",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "Forex Factory (calendario semanal)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
+  },
+  {
+   "nombre": "BEA (calendario de publicaciones)",
+   "url": "https://www.bea.gov/news/schedule"
+  },
+  {
+   "nombre": "Reserva Federal (comunicado del 9/12)",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "CNBC (Williams, 15/12)",
+   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-12-16T00:25:00-03:00",
+   "texto": "Primer resumen del día: Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana"
+  }
+ ]
+}
