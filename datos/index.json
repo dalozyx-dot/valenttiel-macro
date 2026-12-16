@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-16",
-   "actualizado": "2026-12-16T00:25:00-03:00",
+   "actualizado": "2026-12-16T08:10:00-03:00",
    "titular": "Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana",
    "novedades": [
     {
      "cuando": "2026-12-16T00:25:00-03:00",
      "texto": "Primer resumen del día: Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana"
+    },
+    {
+     "cuando": "2026-12-16T08:10:00-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },

@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T00:25:00-03:00",
+ "actualizado": "2026-12-16T08:10:00-03:00",
  "titular": "Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana",
- "bajada": "Hoy a las 10:30 salen las ventas minoristas de noviembre (previsto 0,0%; anterior 0,2%). Más tarde, producción industrial, PMI de S&P Global y vivienda NAHB, con Bowman de la Fed a las 11:00. Mañana, subsidios y Philly Fed.",
+ "bajada": "Hoy a las 10:30 salen las ventas minoristas de noviembre (previsto 0,0%; anterior 0,2%). Más tarde, producción industrial, PMI de S&P Global y vivienda NAHB, con Bowman de la Fed a las 11:00. Mañana, subsidios y Philly Fed. Durante la noche, la inflación de Reino Unido de noviembre fue 3,6% anual, igual que en octubre y debajo del 3,7% que esperaban analistas encuestados por Reuters.",
  "termometro": [
   {
    "factor": "Comercio",
@@ -160,12 +160,42 @@
   {
    "nombre": "CNBC (Williams, 15/12)",
    "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+  },
+  {
+   "nombre": "ONS (Reino Unido)",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
   }
  ],
  "novedades": [
   {
    "cuando": "2026-12-16T00:25:00-03:00",
    "texto": "Primer resumen del día: Miércoles de ventas minoristas: a las 10:30 sale el dato más fuerte de la semana"
+  },
+  {
+   "cuando": "2026-12-16T08:10:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-16T04:00:00-03:00",
+   "pais": "GBP",
+   "evento": "CPI y/y",
+   "salio": "3.6%",
+   "fuente": {
+    "nombre": "ONS (Reino Unido)",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+   }
+  },
+  {
+   "cuando": "2026-12-16T04:00:00-03:00",
+   "pais": "GBP",
+   "evento": "Core CPI y/y",
+   "salio": "2.8%",
+   "fuente": {
+    "nombre": "ONS (Reino Unido)",
+    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+   }
   }
  ]
 }
