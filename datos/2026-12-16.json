@@ -1,14 +1,26 @@
 {
  "fecha": "2026-12-16",
- "actualizado": "2026-12-16T11:10:00-03:00",
- "titular": "Ventas minoristas de noviembre: 0,0%, sin cambios en el mes y por encima de lo previsto sin autos",
- "bajada": "Las ventas minoristas de noviembre quedaron sin cambios (0,0%) contra el mes anterior, igual que lo previsto (0,0%); sin autos también 0,0%, por encima del -0,1% previsto. El mes anterior se revisó de 0,2% a 0,3%. Más tarde: producción industrial, PMI de S&P Global y vivienda NAHB. Mañana, subsidios y Philly Fed. Durante la noche, la inflación de Reino Unido de noviembre fue 3,6% anual, igual que en octubre y debajo del 3,7% que esperaban analistas encuestados por Reuters.",
+ "actualizado": "2026-12-16T13:10:00-03:00",
+ "titular": "Tras las ventas minoristas sin cambios: la actividad industrial cayó 0,1% y los PMI y la confianza de constructores quedaron flojos",
+ "bajada": "Producción industrial de noviembre: -0,1% (anterior -0,4%). El PMI compuesto preliminar de S&P Global bajó a 51,3 desde 53,7 y el de manufactura (52,2) y el de servicios (51,7) quedaron debajo de lo previsto. El índice NAHB de constructores cayó a 24 desde 25. Antes, las ventas minoristas de noviembre dieron 0,0%, igual a lo previsto. Mañana, subsidios, Philly Fed e inicios de viviendas. Durante la noche, la inflación de Reino Unido fue 3,6% anual, debajo del 3,7% que esperaban analistas encuestados por Reuters.",
  "termometro": [
   {
    "factor": "Consumo",
    "dato": "Ventas 0,0% (nov)",
    "posicion": 50,
    "texto": "Gasto sin cambios en el mes, en línea con lo previsto. Anual sube 6,2%, pero sin descontar inflación."
+  },
+  {
+   "factor": "Industria",
+   "dato": "Producción -0,1% (nov)",
+   "posicion": 40,
+   "texto": "La producción industrial bajó 0,1% tras caer 0,4% en octubre; manufactura -0,2%. Utilización de capacidad: 76,7%."
+  },
+  {
+   "factor": "Actividad (PMI)",
+   "dato": "PMI compuesto 51,3",
+   "posicion": 35,
+   "texto": "Según S&P Global, es el nivel más bajo en nueve meses (venía de 53,7). Sigue arriba de 50, o sea, expansión más lenta."
   },
   {
    "factor": "Comercio",
@@ -27,26 +39,20 @@
    "dato": "Subsidios 189K",
    "posicion": 78,
    "texto": "Dato del 25/11: menos pedidos de los esperados, hay pocos despidos. El informe de empleo sale el 4/12."
-  },
-  {
-   "factor": "Inflación",
-   "dato": "PCE subyacente 3,3%",
-   "posicion": 76,
-   "texto": "Dato del 25/11: apenas arriba de lo previsto y lejos del objetivo de 2%."
   }
  ],
  "ideas": [
   {
-   "titulo": "Ventas minoristas: sin cambios en noviembre",
-   "texto": "Salió 0,0% mensual (previsto 0,0%; anterior revisado 0,3%) y 0,0% sin autos (previsto -0,1%; anterior 0,6%). Census aclara que la variación no se distingue de cero. Son valores nominales, sin descontar precios."
+   "titulo": "PMI de S&P Global: se enfría la actividad",
+   "texto": "Compuesto preliminar de diciembre 51,3 (anterior 53,7). Manufactura 52,2 (previsto 54,0; anterior 53,8) y servicios 51,7 (previsto 54,5; anterior 53,8). Arriba de 50 indica expansión, pero más lenta."
   },
   {
-   "titulo": "PMI de S&P Global, 11:45",
-   "texto": "Los PMI preliminares de diciembre miden cómo ven su actividad las empresas. Para manufactura se espera 54,0. Arriba de 50 indica expansión."
+   "titulo": "Producción industrial -0,1% y vivienda en mínimos",
+   "texto": "La producción industrial cayó 0,1% en noviembre (octubre: -0,4%). El NAHB bajó a 24 (anterior 25; previsto 25), su nivel más bajo desde 2011-2012 según medios que citan el dato."
   },
   {
-   "titulo": "Bowman y el tono de la Fed, 11:00",
-   "texto": "Habla Michelle Bowman, de la Fed. Tras la suba del 9/12 y los dichos de Williams ayer, se mira si repite que puede hacer falta más ajuste."
+   "titulo": "Bowman: la política 'no está en un rumbo fijo'",
+   "texto": "Bowman respaldó la suba del 9/12, dijo que bajar la inflación sigue siendo su prioridad y que está dispuesta a ajustar su visión según las condiciones. Mirará los datos de empleo e inflación antes de la reunión de enero."
   }
  ],
  "datos": [
@@ -64,11 +70,41 @@
    "previsto": "-0,1%",
    "anterior": "0,6%",
    "sorpresa": "mayor"
+  },
+  {
+   "nombre": "Producción industrial (noviembre, mensual)",
+   "salio": "-0,1%",
+   "previsto": "0,1%",
+   "anterior": "-0,4%",
+   "sorpresa": "menor",
+   "nota": "Dato de la Fed. Manufactura -0,2%; utilización de capacidad 76,7%. El previsto sale de nuestro calendario."
+  },
+  {
+   "nombre": "PMI manufacturero preliminar S&P Global (diciembre)",
+   "salio": "52,2",
+   "previsto": "54,0",
+   "anterior": "53,8",
+   "sorpresa": "menor"
+  },
+  {
+   "nombre": "PMI de servicios preliminar S&P Global (diciembre)",
+   "salio": "51,7",
+   "previsto": "54,5",
+   "anterior": "53,8",
+   "sorpresa": "menor"
+  },
+  {
+   "nombre": "Índice NAHB de vivienda (diciembre)",
+   "salio": "24",
+   "previsto": "25",
+   "anterior": "25",
+   "sorpresa": "menor",
+   "nota": "Previsto según Newsquawk/StockAnalysis; la NAHB informa 24 y que cayó un punto."
   }
  ],
- "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime de 12 a 0. Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC). Hoy habla Bowman a las 11:00.",
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
-  "La reacción de activos se mide con reaccion.py (bolsas de cripto y EUR/USD); para el resto no hay números con fuente citable."
+  "La reacción de activos a las ventas minoristas está medida abajo (bolsas de cripto y oro, vía reaccion.py). Para el resto no hay números con fuente citable."
  ],
  "leccion": "Las ventas minoristas miden lo que gastan los consumidores en tiendas, autos y online. Mirá el total y el dato sin autos: el segundo muestra el gasto más de fondo. Lo que mueve es la distancia contra el previsto, no la cifra sola.",
  "agenda": [
@@ -98,24 +134,32 @@
    "evento": "Producción industrial (noviembre)",
    "previsto": "0,1%",
    "anterior": "-0,4%",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "-0,1%"
   },
   {
    "cuando": "2026-12-16T11:45:00-03:00",
    "evento": "PMI manufacturero preliminar de S&P Global (diciembre)",
    "previsto": "54,0",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "52,2",
+   "anterior": "53,8"
   },
   {
    "cuando": "2026-12-16T11:45:00-03:00",
    "evento": "PMI de servicios preliminar de S&P Global (diciembre)",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "51,7",
+   "previsto": "54,5",
+   "anterior": "53,8"
   },
   {
    "cuando": "2026-12-16T12:00:00-03:00",
    "evento": "Índice NAHB de vivienda (diciembre)",
    "anterior": "25",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "24",
+   "previsto": "25"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
@@ -163,7 +207,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | miércoles 16/12 — Ventas minoristas*\n\n*Noviembre: 0,0% mensual* (previsto 0,0%; anterior 0,3% revisado).\n*Sin autos: 0,0%* (previsto -0,1%; anterior 0,6%).\nCensus aclara que el cambio no se distingue estadísticamente de cero. Anual: +6,2% (sin descontar precios).\n\n🗓️ *Hoy (hora Argentina):*\n• 11:15 Producción industrial ⭐ (prev. 0,1%; ant. -0,4%)\n• 11:45 PMI manufacturero y de servicios S&P Global ⭐⭐ (manuf. prev. 54,0)\n• 12:00 Índice NAHB de vivienda ⭐⭐ (ant. 25)\n\n👀 *Mañana 17/12 10:30:* subsidios por desempleo ⭐⭐ (prev. 195K; ant. 193K), Philly Fed ⭐, inicios de viviendas ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | miércoles 16/12 — Actividad*\n\n*Producción industrial (nov): -0,1%* (anterior -0,4%).\n*PMI compuesto S&P Global (dic, prelim.): 51,3* (anterior 53,7). Manufactura 52,2 (prev. 54,0) y servicios 51,7 (prev. 54,5): ambos debajo de lo previsto, aunque arriba de 50.\n*NAHB vivienda: 24* (anterior 25; prev. 25).\n\n🎤 *Bowman (Fed):* respaldó la suba del 9/12 y dijo que la política \"no está en un rumbo fijo\"; mirará empleo e inflación antes de enero.\n\n👀 *Mañana 17/12 10:30:* subsidios por desempleo ⭐⭐ (prev. 195K; ant. 193K), Philly Fed ⭐, inicios de viviendas ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Census Bureau (ventas minoristas, noviembre 2026)",
@@ -192,6 +236,26 @@
   {
    "nombre": "ONS (Reino Unido)",
    "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+  },
+  {
+   "nombre": "Reserva Federal (producción industrial G.17)",
+   "url": "https://www.federalreserve.gov/releases/g17/current/default.htm"
+  },
+  {
+   "nombre": "Reserva Federal (discurso de Bowman)",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "nombre": "NAHB (Housing Market Index)",
+   "url": "https://www.nahb.org/news-and-economics/housing-economics/indices/housing-market-index"
+  },
+  {
+   "nombre": "StockAnalysis (PMI S&P Global)",
+   "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+  },
+  {
+   "nombre": "Newsquawk (PMI de servicios)",
+   "url": "https://www.newsquawk.com/headlines/us-sp-global-services-pmi-flash-dec-517-vs-exp-545-prev-538"
   }
  ],
  "novedades": [
@@ -206,6 +270,10 @@
   {
    "cuando": "2026-12-16T11:10:00-03:00",
    "texto": "Datos nuevos: Ventas minoristas (noviembre, mensual) 0,0%; Ventas minoristas sin autos (noviembre, mensual) 0,0%. Se midió cómo se movieron 3 activos tras Ventas minoristas."
+  },
+  {
+   "cuando": "2026-12-16T13:10:00-03:00",
+   "texto": "Datos nuevos: Producción industrial (noviembre, mensual) -0,1%; PMI manufacturero preliminar S&P Global (diciembre) 52,2; PMI de servicios preliminar S&P Global (diciembre) 51,7; Índice NAHB de vivienda (diciembre) 24 y 2 más."
   }
  ],
  "mundo": [
@@ -227,6 +295,16 @@
    "fuente": {
     "nombre": "ONS (Reino Unido)",
     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026"
+   }
+  },
+  {
+   "cuando": "2026-12-16T10:30:00-03:00",
+   "pais": "USD",
+   "evento": "Core Retail Sales m/m",
+   "salio": "0.0%",
+   "fuente": {
+    "nombre": "Census Bureau",
+    "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
    }
   }
  ],
@@ -658,5 +736,21 @@
     "fuentes": 2
    }
   ]
- }
+ },
+ "dichos": [
+  {
+   "quien": "Michelle Bowman",
+   "cargo": "Vicepresidenta de Supervisión de la Fed",
+   "cuando": "2026-12-16T11:00:00-03:00",
+   "dijo": "Respaldó la suba de tasas del 9/12 y dijo que bajar la inflación sigue siendo su prioridad. Afirmó que la política monetaria no está en un rumbo preestablecido y que ajustará su visión según las condiciones; estima que la inflación subyacente PCE fue 3,4% en noviembre.",
+   "cita": "It is important to remember that monetary policy is not on a preset course.",
+   "tema": "Tasas",
+   "porque": "Indica que la Fed deja abierta la puerta tanto a más subas como a una pausa, según los datos.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Reserva Federal (discurso de Bowman, Yale CEO Summit)",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+   }
+  }
+ ]
 }
