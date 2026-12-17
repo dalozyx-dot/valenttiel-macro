@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T00:20:00-03:00",
+ "actualizado": "2026-12-17T08:15:00-03:00",
  "titular": "Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan",
- "bajada": "Hoy a las 10:30 salen los subsidios por desempleo (previsto 195K), los inicios de viviendas (1,26M) y el Philly Fed (12,3). Mañana, confianza final de Michigan; el miércoles 23, PCE y PIB del 3T. Ayer, la producción industrial cayó 0,1% y los PMI quedaron debajo de lo previsto.",
+ "bajada": "Hoy a las 10:30 salen los subsidios por desempleo (previsto 195K), los inicios de viviendas (1,26M) y el Philly Fed (12,3). Mañana, confianza final de Michigan; el miércoles 23, PCE y PIB del 3T. Ayer, la producción industrial cayó 0,1% y los PMI quedaron debajo de lo previsto. De la noche: el PIB de Nueva Zelanda creció 0,3% (previsto 0,5%) y en Australia el desempleo bajó a 4,8%.",
  "termometro": [
   {
    "factor": "Consumo",
@@ -135,7 +135,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | jueves 17/12 — Previa*\n\n*Hoy a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: prev. 195K (ant. 193K)\n⭐⭐ Inicios de viviendas (nov): prev. 1,26M (ant. 1,31M)\n⭐⭐ Permisos de construcción (nov): prev. 1,31M (ant. 1,30M)\n⭐ Philly Fed (dic): prev. 12,3 (ant. 6,3)\n⭐ Precios de importación (nov): prev. -0,4% (ant. 1,1%)\n12:00 ⭐⭐ Ventas de viviendas pendientes: prev. 0,2% (ant. -4,7%)\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T (tercera estimación).\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | jueves 17/12 — Previa*\n\n*Hoy a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: prev. 195K (ant. 193K)\n⭐⭐ Inicios de viviendas (nov): prev. 1,26M (ant. 1,31M)\n⭐⭐ Permisos de construcción (nov): prev. 1,31M (ant. 1,30M)\n⭐ Philly Fed (dic): prev. 12,3 (ant. 6,3)\n⭐ Precios de importación (nov): prev. -0,4% (ant. 1,1%)\n12:00 ⭐⭐ Ventas de viviendas pendientes: prev. 0,2% (ant. -4,7%)\n\n🌏 *De la noche:* PIB Nueva Zelanda 3T +0,3% (prev. 0,5%, ant. 0,2%). Australia: empleo +18K (prev. 21,5K, ant. -43,5K), desempleo 4,8% (prev. 4,9%).\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T (tercera estimación).\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Investing.com (calendario económico)",
@@ -152,12 +152,56 @@
   {
    "nombre": "Reserva Federal (comunicado del 9/12)",
    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "Stats NZ vía Xinhua",
+   "url": "https://english.news.cn/asiapacific/20261217/9f7913c023474d82aeea8891c75026f1/c.html"
+  },
+  {
+   "nombre": "ABS (Labour Force, noviembre 2026)",
+   "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
   }
  ],
  "novedades": [
   {
    "cuando": "2026-12-17T00:20:00-03:00",
    "texto": "Primer resumen del día: Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan"
+  },
+  {
+   "cuando": "2026-12-17T08:15:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-16T18:45:00-03:00",
+   "pais": "NZD",
+   "evento": "GDP q/q",
+   "salio": "0.3%",
+   "fuente": {
+    "nombre": "Stats NZ vía Xinhua",
+    "url": "https://english.news.cn/asiapacific/20261217/9f7913c023474d82aeea8891c75026f1/c.html"
+   }
+  },
+  {
+   "cuando": "2026-12-16T21:30:00-03:00",
+   "pais": "AUD",
+   "evento": "Employment Change",
+   "salio": "18K",
+   "fuente": {
+    "nombre": "ABS (Labour Force, noviembre 2026)",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+   }
+  },
+  {
+   "cuando": "2026-12-16T21:30:00-03:00",
+   "pais": "AUD",
+   "evento": "Unemployment Rate",
+   "salio": "4.8%",
+   "fuente": {
+    "nombre": "ABS (Labour Force, noviembre 2026)",
+    "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+   }
   }
  ]
 }

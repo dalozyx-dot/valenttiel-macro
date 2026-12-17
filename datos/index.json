@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-17",
-   "actualizado": "2026-12-17T00:20:00-03:00",
+   "actualizado": "2026-12-17T08:15:00-03:00",
    "titular": "Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan",
    "novedades": [
     {
      "cuando": "2026-12-17T00:20:00-03:00",
      "texto": "Primer resumen del día: Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan"
+    },
+    {
+     "cuando": "2026-12-17T08:15:00-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },
