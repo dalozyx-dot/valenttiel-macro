@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-17",
+   "actualizado": "2026-12-17T00:20:00-03:00",
+   "titular": "Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan",
+   "novedades": [
+    {
+     "cuando": "2026-12-17T00:20:00-03:00",
+     "texto": "Primer resumen del día: Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-16",
    "actualizado": "2026-12-16T15:10:00-03:00",
    "titular": "Tras las ventas minoristas sin cambios: la actividad industrial cayó 0,1% y los PMI y la confianza de constructores quedaron flojos",
