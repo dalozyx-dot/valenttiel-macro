@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T11:20:00-03:00",
- "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y el Philly Fed se desplomó a 2,3; el BCE subió tasas y el BoE las dejó en 4%",
- "bajada": "A las 10:30 salieron los subsidios por desempleo (181K, contra 195K previsto), los inicios de viviendas (1,19M, contra 1,26M previsto) y el Philly Fed (2,3, contra 12,3 previsto). Los permisos de construcción también bajaron a 1,19M (previsto 1,31M). Del exterior: el BCE subió sus tasas 0,25 puntos y el Banco de Inglaterra mantuvo la suya en 4%, con votación 5 a 4. A las 12:00 salen las ventas pendientes de viviendas.",
+ "actualizado": "2026-12-17T13:10:00-03:00",
+ "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y los precios de importación subieron 0,8%; el BCE subió tasas y el BoE las dejó en 4%",
+ "bajada": "A las 10:30 salieron los subsidios por desempleo (181K, contra 195K previsto), los inicios de viviendas (1,19M, contra 1,26M previsto), el Philly Fed (2,3, contra 12,3 previsto) y los precios de importación (+0,8% en noviembre, contra -0,4% previsto). A las 12:00, las ventas pendientes de viviendas bajaron 0,6% (previsto +0,2%). Del exterior: el BCE subió sus tasas 0,25 puntos y el Banco de Inglaterra mantuvo la suya en 4%, con votación 5 a 4.",
  "termometro": [
   {
    "factor": "Consumo",
@@ -60,7 +60,7 @@
   },
   {
    "titulo": "Vivienda en baja",
-   "texto": "Inicios de 1,191M y permisos de 1,191M, contra 1,26M y 1,31M previstos. Los permisos anticipan lo que se va a construir en los próximos meses."
+   "texto": "Inicios de 1,191M y permisos de 1,191M, contra 1,26M y 1,31M previstos. Los permisos anticipan lo que se va a construir en los próximos meses. Las ventas pendientes de noviembre también bajaron 0,6% (previsto +0,2%)."
   },
   {
    "titulo": "Bancos centrales fuera de EE.UU.",
@@ -99,11 +99,27 @@
    "anterior": "6,3",
    "sorpresa": "menor",
    "nota": "Es la cuarta baja seguida del índice de actividad general, pero sigue en terreno positivo. Los nuevos pedidos subieron a 21,5 (Fed de Filadelfia)."
+  },
+  {
+   "nombre": "Precios de importación (noviembre)",
+   "salio": "0,8%",
+   "previsto": "-0,4%",
+   "anterior": "1,1%",
+   "sorpresa": "mayor",
+   "nota": "Sin combustibles ni alimentos subieron 0,9%; los precios de exportación bajaron 0,7% (BLS, reproducido por Reuters). Interanual: 9,7%."
+  },
+  {
+   "nombre": "Ventas de viviendas pendientes (noviembre)",
+   "salio": "-0,6%",
+   "previsto": "0,2%",
+   "anterior": "-4,7%",
+   "sorpresa": "menor",
+   "nota": "Cayeron 18,8% contra un año atrás; el índice quedó en torno a 62,7 (NAR; valor del índice según Investing.com)."
   }
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
-  "Según reaccion.py (Kraken y Coinbase), a los 30 minutos de los datos de las 10:30: bitcoin -0,08% y ether +0,48%, ambos dentro de lo habitual para media hora; el oro (PAXG) bajó 0,37%, algo más que su variación habitual (0,21%). Que un activo se mueva después de un dato no prueba que el dato sea la causa. Para índices, petróleo y dólar no hay fuente autorizada para citar."
+  "Según reaccion.py (Kraken y Coinbase), a los 30 minutos de los datos de las 10:30: bitcoin -0,08% y ether +0,48%, ambos dentro de lo habitual para media hora; el oro (PAXG) bajó 0,37%, algo más que su variación habitual (0,21%). Que un activo se mueva después de un dato no prueba que el dato sea la causa. Para índices, petróleo y dólar no hay fuente autorizada para citar. Los datos de las 12:00 aún no tienen medición."
  ],
  "leccion": "Los subsidios por desempleo cuentan cuánta gente pidió el seguro de desempleo por primera vez en la semana. Sale todos los jueves y es una señal rápida del empleo. Como cambia mucho de una semana a otra, conviene mirar la tendencia de varias semanas y no un solo dato.",
  "agenda": [
@@ -144,14 +160,16 @@
    "evento": "Precios de importación (noviembre)",
    "previsto": "-0,4%",
    "anterior": "1,1%",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "0,8%"
   },
   {
    "cuando": "2026-12-17T12:00:00-03:00",
    "evento": "Ventas de viviendas pendientes (noviembre)",
    "previsto": "0,2%",
    "anterior": "-4,7%",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "-0,6%"
   },
   {
    "cuando": "2026-12-18T10:30:00-03:00",
@@ -184,7 +202,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | jueves 17/12 — Mañana*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n⏳ *12:00:* ventas de viviendas pendientes ⭐⭐ (prev. 0,2%).\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | jueves 17/12 — Mediodía*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n⭐ Precios de importación (nov): +0,8% (prev. -0,4%, ant. 1,1%)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n*Salió a las 12:00:*\n⭐⭐ Ventas de viviendas pendientes (nov): -0,6% (prev. +0,2%, ant. -4,7%)\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Investing.com (calendario económico)",
@@ -229,6 +247,14 @@
   {
    "nombre": "BCE (decisiones de política monetaria)",
    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "nombre": "BLS (precios de importación) vía Reuters",
+   "url": "https://finance.yahoo.com/economy/policy/articles/us-import-prices-unexpectedly-rise-140209673.html"
+  },
+  {
+   "nombre": "NAR (ventas pendientes de viviendas, noviembre)",
+   "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/pending-home-sales"
   }
  ],
  "novedades": [
@@ -243,6 +269,10 @@
   {
    "cuando": "2026-12-17T11:20:00-03:00",
    "texto": "Datos nuevos: Subsidios por desempleo (semana al 12/12) 181K; Inicios de viviendas (noviembre) 1,191M; Permisos de construcción (noviembre) 1,191M; Índice Philly Fed (diciembre) 2,3. Se midió cómo se movieron 3 activos tras Subsidios, vivienda y Philly Fed."
+  },
+  {
+   "cuando": "2026-12-17T13:10:00-03:00",
+   "texto": "Datos nuevos: Precios de importación (noviembre) 0,8%; Ventas de viviendas pendientes (noviembre) -0,6%."
   }
  ],
  "mundo": [
