@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-17",
-   "actualizado": "2026-12-17T13:10:00-03:00",
+   "actualizado": "2026-12-17T15:15:00-03:00",
    "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y los precios de importación subieron 0,8%; el BCE subió tasas y el BoE las dejó en 4%",
    "novedades": [
     {
@@ -20,6 +20,10 @@
     {
      "cuando": "2026-12-17T13:10:00-03:00",
      "texto": "Datos nuevos: Precios de importación (noviembre) 0,8%; Ventas de viviendas pendientes (noviembre) -0,6%."
+    },
+    {
+     "cuando": "2026-12-17T15:15:00-03:00",
+     "texto": "Datos nuevos: Subasta de letras a 4 semanas (relación oferta/adjudicado) 2,94; Subasta de letras a 8 semanas (relación oferta/adjudicado) 2,81."
     }
    ]
   },

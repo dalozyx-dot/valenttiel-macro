@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T13:10:00-03:00",
+ "actualizado": "2026-12-17T15:15:00-03:00",
  "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y los precios de importación subieron 0,8%; el BCE subió tasas y el BoE las dejó en 4%",
  "bajada": "A las 10:30 salieron los subsidios por desempleo (181K, contra 195K previsto), los inicios de viviendas (1,19M, contra 1,26M previsto), el Philly Fed (2,3, contra 12,3 previsto) y los precios de importación (+0,8% en noviembre, contra -0,4% previsto). A las 12:00, las ventas pendientes de viviendas bajaron 0,6% (previsto +0,2%). Del exterior: el BCE subió sus tasas 0,25 puntos y el Banco de Inglaterra mantuvo la suya en 4%, con votación 5 a 4.",
  "termometro": [
@@ -115,6 +115,22 @@
    "anterior": "-4,7%",
    "sorpresa": "menor",
    "nota": "Cayeron 18,8% contra un año atrás; el índice quedó en torno a 62,7 (NAR; valor del índice según Investing.com)."
+  },
+  {
+   "nombre": "Subasta de letras a 4 semanas (relación oferta/adjudicado)",
+   "salio": "2,94",
+   "previsto": "s/d",
+   "anterior": "2,92",
+   "sorpresa": "sd",
+   "nota": "Por cada dólar adjudicado se ofertaron 2,94 dólares, contra 2,92 de la del 8/12 (cobertura 2,92) (TreasuryDirect). Todavía no leímos la tasa de adjudicación en una fuente oficial, por eso no la publicamos."
+  },
+  {
+   "nombre": "Subasta de letras a 8 semanas (relación oferta/adjudicado)",
+   "salio": "2,81",
+   "previsto": "s/d",
+   "anterior": "2,53",
+   "sorpresa": "sd",
+   "nota": "Por cada dólar adjudicado se ofertaron 2,81 dólares, contra 2,53 de la del 8/12 (cobertura 2,53) (TreasuryDirect). Todavía no leímos la tasa de adjudicación en una fuente oficial, por eso no la publicamos."
   }
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
@@ -202,7 +218,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | jueves 17/12 — Mediodía*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n⭐ Precios de importación (nov): +0,8% (prev. -0,4%, ant. 1,1%)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n*Salió a las 12:00:*\n⭐⭐ Ventas de viviendas pendientes (nov): -0,6% (prev. +0,2%, ant. -4,7%)\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | jueves 17/12 — Tarde*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n⭐ Precios de importación (nov): +0,8% (prev. -0,4%, ant. 1,1%)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n*Salió a las 12:00:*\n⭐⭐ Ventas de viviendas pendientes (nov): -0,6% (prev. +0,2%, ant. -4,7%)\n\n🏦 *Subastas de hoy (TreasuryDirect, relación oferta/adjudicado):* letras a 4 semanas 2,94 (anterior 2,92); a 8 semanas 2,81 (anterior 2,53).\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Investing.com (calendario económico)",
@@ -255,6 +271,10 @@
   {
    "nombre": "NAR (ventas pendientes de viviendas, noviembre)",
    "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/pending-home-sales"
+  },
+  {
+   "nombre": "TreasuryDirect (subastas)",
+   "url": "https://www.treasurydirect.gov/auctions/auction-query/"
   }
  ],
  "novedades": [
@@ -273,6 +293,10 @@
   {
    "cuando": "2026-12-17T13:10:00-03:00",
    "texto": "Datos nuevos: Precios de importación (noviembre) 0,8%; Ventas de viviendas pendientes (noviembre) -0,6%."
+  },
+  {
+   "cuando": "2026-12-17T15:15:00-03:00",
+   "texto": "Datos nuevos: Subasta de letras a 4 semanas (relación oferta/adjudicado) 2,94; Subasta de letras a 8 semanas (relación oferta/adjudicado) 2,81."
   }
  ],
  "mundo": [
