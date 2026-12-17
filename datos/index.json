@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-17",
-   "actualizado": "2026-12-17T08:15:00-03:00",
-   "titular": "Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan",
+   "actualizado": "2026-12-17T11:20:00-03:00",
+   "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y el Philly Fed se desplomó a 2,3; el BCE subió tasas y el BoE las dejó en 4%",
    "novedades": [
     {
      "cuando": "2026-12-17T00:20:00-03:00",
@@ -12,6 +12,10 @@
     {
      "cuando": "2026-12-17T08:15:00-03:00",
      "texto": "Se actualizó la lectura del mercado."
+    },
+    {
+     "cuando": "2026-12-17T11:20:00-03:00",
+     "texto": "Datos nuevos: Subsidios por desempleo (semana al 12/12) 181K; Inicios de viviendas (noviembre) 1,191M; Permisos de construcción (noviembre) 1,191M; Índice Philly Fed (diciembre) 2,3. Se midió cómo se movieron 3 activos tras Subsidios, vivienda y Philly Fed."
     }
    ]
   },
