@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T15:15:00-03:00",
+ "actualizado": "2026-12-17T17:20:00-03:00",
  "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y los precios de importación subieron 0,8%; el BCE subió tasas y el BoE las dejó en 4%",
  "bajada": "A las 10:30 salieron los subsidios por desempleo (181K, contra 195K previsto), los inicios de viviendas (1,19M, contra 1,26M previsto), el Philly Fed (2,3, contra 12,3 previsto) y los precios de importación (+0,8% en noviembre, contra -0,4% previsto). A las 12:00, las ventas pendientes de viviendas bajaron 0,6% (previsto +0,2%). Del exterior: el BCE subió sus tasas 0,25 puntos y el Banco de Inglaterra mantuvo la suya en 4%, con votación 5 a 4.",
  "termometro": [
@@ -117,25 +117,26 @@
    "nota": "Cayeron 18,8% contra un año atrás; el índice quedó en torno a 62,7 (NAR; valor del índice según Investing.com)."
   },
   {
-   "nombre": "Subasta de letras a 4 semanas (relación oferta/adjudicado)",
-   "salio": "2,94",
+   "nombre": "Subasta de letras a 4 semanas (tasa de descuento)",
+   "salio": "4,135%",
    "previsto": "s/d",
-   "anterior": "2,92",
+   "anterior": "4,105%",
    "sorpresa": "sd",
-   "nota": "Por cada dólar adjudicado se ofertaron 2,94 dólares, contra 2,92 de la del 8/12 (cobertura 2,92) (TreasuryDirect). Todavía no leímos la tasa de adjudicación en una fuente oficial, por eso no la publicamos."
+   "nota": "Relación oferta/adjudicado: 2,94, contra 2,92 de la subasta del 10/12 (TreasuryDirect)."
   },
   {
-   "nombre": "Subasta de letras a 8 semanas (relación oferta/adjudicado)",
-   "salio": "2,81",
+   "nombre": "Subasta de letras a 8 semanas (tasa de descuento)",
+   "salio": "4,245%",
    "previsto": "s/d",
-   "anterior": "2,53",
+   "anterior": "4,200%",
    "sorpresa": "sd",
-   "nota": "Por cada dólar adjudicado se ofertaron 2,81 dólares, contra 2,53 de la del 8/12 (cobertura 2,53) (TreasuryDirect). Todavía no leímos la tasa de adjudicación en una fuente oficial, por eso no la publicamos."
+   "nota": "Relación oferta/adjudicado: 2,81, contra 2,53 de la subasta del 10/12 (TreasuryDirect)."
   }
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
-  "Según reaccion.py (Kraken y Coinbase), a los 30 minutos de los datos de las 10:30: bitcoin -0,08% y ether +0,48%, ambos dentro de lo habitual para media hora; el oro (PAXG) bajó 0,37%, algo más que su variación habitual (0,21%). Que un activo se mueva después de un dato no prueba que el dato sea la causa. Para índices, petróleo y dólar no hay fuente autorizada para citar. Los datos de las 12:00 aún no tienen medición."
+  "Según reaccion.py (Kraken y Coinbase), a los 30 minutos de los datos de las 10:30: bitcoin -0,08% y ether +0,48%, ambos dentro de lo habitual para media hora; el oro (PAXG) bajó 0,37%, algo más que su variación habitual (0,21%). Que un activo se mueva después de un dato no prueba que el dato sea la causa. Para índices, petróleo y dólar no hay fuente autorizada para citar. Los datos de las 12:00 aún no tienen medición.",
+  "Según Bloomberg (nota publicada la noche del 16/12), las acciones de EE.UU. venían de una caída reciente; la nota no da cifras de índices. Hoy no leímos una fuente reconocida con el estado del mercado de EE.UU., así que no lo describimos."
  ],
  "leccion": "Los subsidios por desempleo cuentan cuánta gente pidió el seguro de desempleo por primera vez en la semana. Sale todos los jueves y es una señal rápida del empleo. Como cambia mucho de una semana a otra, conviene mirar la tendencia de varias semanas y no un solo dato.",
  "agenda": [
@@ -218,7 +219,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | jueves 17/12 — Tarde*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n⭐ Precios de importación (nov): +0,8% (prev. -0,4%, ant. 1,1%)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n*Salió a las 12:00:*\n⭐⭐ Ventas de viviendas pendientes (nov): -0,6% (prev. +0,2%, ant. -4,7%)\n\n🏦 *Subastas de hoy (TreasuryDirect, relación oferta/adjudicado):* letras a 4 semanas 2,94 (anterior 2,92); a 8 semanas 2,81 (anterior 2,53).\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | jueves 17/12 — Tarde*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n⭐ Precios de importación (nov): +0,8% (prev. -0,4%, ant. 1,1%)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n*Salió a las 12:00:*\n⭐⭐ Ventas de viviendas pendientes (nov): -0,6% (prev. +0,2%, ant. -4,7%)\n\n🏦 *Subastas de hoy (TreasuryDirect):* tasa de descuento de letras a 4 semanas 4,135% (anterior 4,105%); a 8 semanas 4,245% (anterior 4,200%).\n\n🗣️ *Bessent (Tesoro), según Bloomberg:* dijo que espera que la Fed no endurezca en exceso y que mira demasiado el pasado.\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Investing.com (calendario económico)",
@@ -275,6 +276,10 @@
   {
    "nombre": "TreasuryDirect (subastas)",
    "url": "https://www.treasurydirect.gov/auctions/auction-query/"
+  },
+  {
+   "nombre": "Bloomberg vía The Spokesman-Review (dichos de Bessent)",
+   "url": "https://www.spokesman.com/stories/2026/dec/16/bessent-says-fed-looking-backwards-signals-its-hit/"
   }
  ],
  "novedades": [
@@ -297,6 +302,10 @@
   {
    "cuando": "2026-12-17T15:15:00-03:00",
    "texto": "Datos nuevos: Subasta de letras a 4 semanas (relación oferta/adjudicado) 2,94; Subasta de letras a 8 semanas (relación oferta/adjudicado) 2,81."
+  },
+  {
+   "cuando": "2026-12-17T17:20:00-03:00",
+   "texto": "Datos nuevos: Subasta de letras a 4 semanas (tasa de descuento) 4,135%; Subasta de letras a 8 semanas (tasa de descuento) 4,245%."
   }
  ],
  "mundo": [
@@ -779,5 +788,21 @@
     "fuentes": 2
    }
   ]
- }
+ },
+ "dichos": [
+  {
+   "quien": "Scott Bessent",
+   "cargo": "Secretario del Tesoro de EE.UU.",
+   "cuando": "2026-12-17T00:45:00-03:00",
+   "dijo": "En un evento en Miami el miércoles 16/12, dijo que espera que la Fed no endurezca en exceso, porque autos, vivienda y otros sectores sensibles a las tasas muestran señales de desaceleración, y que la Fed mira demasiado el pasado. Atribuyó la reciente caída de las acciones en parte al temor a más alzas de tasas y en parte a la victoria demócrata en las elecciones de medio término.",
+   "cita": "I hope the Fed doesn't over-tighten",
+   "tema": "Tasas",
+   "porque": "Son críticas de un funcionario del gobierno a la política de la Fed, que subió tasas el 9/12 y proyecta más alzas en 2027.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Bloomberg vía The Spokesman-Review (16/12, 19:45 hora del Pacífico)",
+    "url": "https://www.spokesman.com/stories/2026/dec/16/bessent-says-fed-looking-backwards-signals-its-hit/"
+   }
+  }
+ ]
 }
