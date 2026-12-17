@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-17",
- "actualizado": "2026-12-17T08:15:00-03:00",
- "titular": "Jueves de subsidios por desempleo, inicios de viviendas y Philly Fed a las 10:30; el viernes, Michigan",
- "bajada": "Hoy a las 10:30 salen los subsidios por desempleo (previsto 195K), los inicios de viviendas (1,26M) y el Philly Fed (12,3). Mañana, confianza final de Michigan; el miércoles 23, PCE y PIB del 3T. Ayer, la producción industrial cayó 0,1% y los PMI quedaron debajo de lo previsto. De la noche: el PIB de Nueva Zelanda creció 0,3% (previsto 0,5%) y en Australia el desempleo bajó a 4,8%.",
+ "actualizado": "2026-12-17T11:20:00-03:00",
+ "titular": "Subsidios por desempleo bajaron a 181K, la vivienda cayó y el Philly Fed se desplomó a 2,3; el BCE subió tasas y el BoE las dejó en 4%",
+ "bajada": "A las 10:30 salieron los subsidios por desempleo (181K, contra 195K previsto), los inicios de viviendas (1,19M, contra 1,26M previsto) y el Philly Fed (2,3, contra 12,3 previsto). Los permisos de construcción también bajaron a 1,19M (previsto 1,31M). Del exterior: el BCE subió sus tasas 0,25 puntos y el Banco de Inglaterra mantuvo la suya en 4%, con votación 5 a 4. A las 12:00 salen las ventas pendientes de viviendas.",
  "termometro": [
   {
    "factor": "Consumo",
@@ -36,29 +36,74 @@
   },
   {
    "factor": "Empleo",
-   "dato": "Subsidios 189K",
-   "posicion": 78,
-   "texto": "Dato del 25/11: menos pedidos de los esperados, hay pocos despidos. El informe de empleo sale el 4/12."
+   "dato": "Subsidios 181K",
+   "posicion": 80,
+   "texto": "Los pedidos de seguro de desempleo bajaron a 181K, con poca gente quedándose sin trabajo. El promedio de cuatro semanas, 187K, es menor al de la semana previa."
+  },
+  {
+   "factor": "Vivienda",
+   "dato": "Inicios 1,19M (nov)",
+   "posicion": 30,
+   "texto": "Los inicios cayeron 7,1% y los permisos 8,2%, ambos por debajo de lo previsto. Muestra una construcción más débil."
+  },
+  {
+   "factor": "Industria regional",
+   "dato": "Philly Fed 2,3",
+   "posicion": 30,
+   "texto": "Cayó de 6,3 a 2,3, muy por debajo de lo previsto. Sigue positivo: más empresas dicen que crece que que baja."
   }
  ],
  "ideas": [
   {
-   "titulo": "Subsidios por desempleo (10:30)",
-   "texto": "Se espera 195K, contra 193K de la semana previa. Es el dato más frecuente sobre despidos: si sube mucho, sugiere un mercado laboral más flojo."
+   "titulo": "Mercado laboral firme, actividad más floja",
+   "texto": "Los subsidios bajaron a 181K (previsto 195K), un nivel bajo de despidos. En cambio vivienda e industria regional vinieron por debajo de lo esperado. Los datos no apuntan todos para el mismo lado."
   },
   {
-   "titulo": "Vivienda: inicios y permisos (10:30)",
-   "texto": "Inicios previstos en 1,26M (anterior 1,31M) y permisos en 1,31M. Ayer el índice NAHB cayó a 24, así que se mira si la construcción sigue débil."
+   "titulo": "Vivienda en baja",
+   "texto": "Inicios de 1,191M y permisos de 1,191M, contra 1,26M y 1,31M previstos. Los permisos anticipan lo que se va a construir en los próximos meses."
   },
   {
-   "titulo": "Philly Fed y viernes de Michigan",
-   "texto": "El Philly Fed se espera en 12,3 (anterior 6,3). Mañana a las 12:00 sale la confianza final de Michigan (previsto 55,8) con expectativas de inflación (anterior 3,5%)."
+   "titulo": "Bancos centrales fuera de EE.UU.",
+   "texto": "El BCE subió las tres tasas clave 0,25 puntos; el Banco de Inglaterra mantuvo 4% con votación 5 a 4 (cuatro votaron por subir). Para los interesados en el dólar, vale mirar cómo se mueven las tasas de otras monedas frente a las de EE.UU."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Subsidios por desempleo (semana al 12/12)",
+   "salio": "181K",
+   "previsto": "195K",
+   "anterior": "195K (revisado)",
+   "sorpresa": "menor",
+   "nota": "El promedio de cuatro semanas fue 187K. La cifra de la semana previa había salido en 193K y se revisó a 195K (DOL)."
+  },
+  {
+   "nombre": "Inicios de viviendas (noviembre)",
+   "salio": "1,191M",
+   "previsto": "1,26M",
+   "anterior": "1,282M (revisado)",
+   "sorpresa": "menor",
+   "nota": "Cayeron 7,1% contra octubre revisado (Census)."
+  },
+  {
+   "nombre": "Permisos de construcción (noviembre)",
+   "salio": "1,191M",
+   "previsto": "1,31M",
+   "anterior": "1,297M (revisado)",
+   "sorpresa": "menor",
+   "nota": "Cayeron 8,2% contra octubre revisado; los permisos de viviendas unifamiliares fueron 743K (Census)."
+  },
+  {
+   "nombre": "Índice Philly Fed (diciembre)",
+   "salio": "2,3",
+   "previsto": "12,3",
+   "anterior": "6,3",
+   "sorpresa": "menor",
+   "nota": "Es la cuarta baja seguida del índice de actividad general, pero sigue en terreno positivo. Los nuevos pedidos subieron a 21,5 (Fed de Filadelfia)."
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
-  "La sesión de EE.UU. todavía no empezó, así que no hay datos de mercado con fuente para citar. Se actualizan durante el día."
+  "Según reaccion.py (Kraken y Coinbase), a los 30 minutos de los datos de las 10:30: bitcoin -0,08% y ether +0,48%, ambos dentro de lo habitual para media hora; el oro (PAXG) bajó 0,37%, algo más que su variación habitual (0,21%). Que un activo se mueva después de un dato no prueba que el dato sea la causa. Para índices, petróleo y dólar no hay fuente autorizada para citar."
  ],
  "leccion": "Los subsidios por desempleo cuentan cuánta gente pidió el seguro de desempleo por primera vez en la semana. Sale todos los jueves y es una señal rápida del empleo. Como cambia mucho de una semana a otra, conviene mirar la tendencia de varias semanas y no un solo dato.",
  "agenda": [
@@ -66,29 +111,33 @@
    "cuando": "2026-12-17T10:30:00-03:00",
    "evento": "Subsidios por desempleo",
    "previsto": "195K",
-   "anterior": "193K",
-   "impacto": "medio"
+   "anterior": "195K (revisado)",
+   "impacto": "medio",
+   "salio": "181K"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
    "evento": "Inicios de viviendas (noviembre)",
    "previsto": "1,26M",
    "anterior": "1,31M",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "1,191M"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
    "evento": "Permisos de construcción (noviembre)",
    "previsto": "1,31M",
    "anterior": "1,30M",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "1,191M"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
    "evento": "Índice Philly Fed (diciembre)",
    "previsto": "12,3",
    "anterior": "6,3",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "2,3"
   },
   {
    "cuando": "2026-12-17T10:30:00-03:00",
@@ -135,7 +184,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | jueves 17/12 — Previa*\n\n*Hoy a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: prev. 195K (ant. 193K)\n⭐⭐ Inicios de viviendas (nov): prev. 1,26M (ant. 1,31M)\n⭐⭐ Permisos de construcción (nov): prev. 1,31M (ant. 1,30M)\n⭐ Philly Fed (dic): prev. 12,3 (ant. 6,3)\n⭐ Precios de importación (nov): prev. -0,4% (ant. 1,1%)\n12:00 ⭐⭐ Ventas de viviendas pendientes: prev. 0,2% (ant. -4,7%)\n\n🌏 *De la noche:* PIB Nueva Zelanda 3T +0,3% (prev. 0,5%, ant. 0,2%). Australia: empleo +18K (prev. 21,5K, ant. -43,5K), desempleo 4,8% (prev. 4,9%).\n\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T (tercera estimación).\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | jueves 17/12 — Mañana*\n\n*Salió a las 10:30 (hora Argentina):*\n⭐⭐ Subsidios por desempleo: 181K (prev. 195K, ant. 195K revisado)\n⭐⭐ Inicios de viviendas (nov): 1,191M (prev. 1,26M, ant. 1,282M)\n⭐⭐ Permisos de construcción (nov): 1,191M (prev. 1,31M, ant. 1,297M)\n⭐ Philly Fed (dic): 2,3 (prev. 12,3, ant. 6,3)\n\n🌍 *Bancos centrales:* el BCE subió las tasas 0,25 puntos; el Banco de Inglaterra mantuvo 4% (votación 5 a 4).\n\n⏳ *12:00:* ventas de viviendas pendientes ⭐⭐ (prev. 0,2%).\n👀 *Viernes 18/12 12:00:* confianza de Michigan ⭐⭐ (prev. 55,8).\n👀 *Miércoles 23/12 10:30:* PCE ⭐⭐⭐ y PIB 3T.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Investing.com (calendario económico)",
@@ -160,6 +209,26 @@
   {
    "nombre": "ABS (Labour Force, noviembre 2026)",
    "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
+  },
+  {
+   "nombre": "DOL (subsidios por desempleo)",
+   "url": "https://www.dol.gov/ui/data.pdf"
+  },
+  {
+   "nombre": "Census (construcción residencial, noviembre)",
+   "url": "https://www.census.gov/construction/nrc/current/index.html"
+  },
+  {
+   "nombre": "Fed de Filadelfia (MBOS, diciembre 2026)",
+   "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
+  },
+  {
+   "nombre": "Banco de Inglaterra (resumen de política monetaria)",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  },
+  {
+   "nombre": "BCE (decisiones de política monetaria)",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
   }
  ],
  "novedades": [
@@ -170,6 +239,10 @@
   {
    "cuando": "2026-12-17T08:15:00-03:00",
    "texto": "Se actualizó la lectura del mercado."
+  },
+  {
+   "cuando": "2026-12-17T11:20:00-03:00",
+   "texto": "Datos nuevos: Subsidios por desempleo (semana al 12/12) 181K; Inicios de viviendas (noviembre) 1,191M; Permisos de construcción (noviembre) 1,191M; Índice Philly Fed (diciembre) 2,3. Se midió cómo se movieron 3 activos tras Subsidios, vivienda y Philly Fed."
   }
  ],
  "mundo": [
@@ -202,6 +275,455 @@
     "nombre": "ABS (Labour Force, noviembre 2026)",
     "url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48"
    }
+  },
+  {
+   "cuando": "2026-12-17T09:00:00-03:00",
+   "pais": "GBP",
+   "evento": "Official Bank Rate",
+   "salio": "4.00%",
+   "fuente": {
+    "nombre": "Banco de Inglaterra",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+   }
+  },
+  {
+   "cuando": "2026-12-17T10:30:00-03:00",
+   "pais": "USD",
+   "evento": "Philly Fed Manufacturing Index",
+   "salio": "2.3",
+   "fuente": {
+    "nombre": "Fed de Filadelfia",
+    "url": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12"
+   }
   }
- ]
+ ],
+ "tasa10": {
+  "fecha": "2026-12-16",
+  "valor": 4.9,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "Subsidios, vivienda y Philly Fed",
+  "cuando": "2026-12-17T10:30:00-03:00",
+  "medido": "2026-12-17T11:06:30-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": 0.426,
+    "r30": -0.369,
+    "normal30": 0.209,
+    "serie": [
+     [
+      -120,
+      -0.424
+     ],
+     [
+      -115,
+      -0.42
+     ],
+     [
+      -110,
+      -0.356
+     ],
+     [
+      -105,
+      -0.396
+     ],
+     [
+      -100,
+      -0.284
+     ],
+     [
+      -95,
+      -0.279
+     ],
+     [
+      -90,
+      -0.328
+     ],
+     [
+      -85,
+      -0.394
+     ],
+     [
+      -80,
+      -0.223
+     ],
+     [
+      -75,
+      -0.261
+     ],
+     [
+      -70,
+      -0.191
+     ],
+     [
+      -65,
+      -0.132
+     ],
+     [
+      -60,
+      -0.132
+     ],
+     [
+      -55,
+      -0.144
+     ],
+     [
+      -50,
+      -0.144
+     ],
+     [
+      -45,
+      -0.154
+     ],
+     [
+      -40,
+      -0.183
+     ],
+     [
+      -35,
+      -0.149
+     ],
+     [
+      -30,
+      0.025
+     ],
+     [
+      -25,
+      0.116
+     ],
+     [
+      -20,
+      0.171
+     ],
+     [
+      -15,
+      -0.013
+     ],
+     [
+      -10,
+      -0.111
+     ],
+     [
+      -5,
+      -0.079
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.186
+     ],
+     [
+      10,
+      -0.232
+     ],
+     [
+      15,
+      -0.219
+     ],
+     [
+      20,
+      -0.36
+     ],
+     [
+      25,
+      -0.423
+     ],
+     [
+      30,
+      -0.386
+     ],
+     [
+      35,
+      -0.542
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": -0.267,
+    "r30": -0.084,
+    "normal30": 0.55,
+    "serie": [
+     [
+      -120,
+      0.267
+     ],
+     [
+      -115,
+      0.219
+     ],
+     [
+      -110,
+      0.323
+     ],
+     [
+      -105,
+      0.203
+     ],
+     [
+      -100,
+      0.313
+     ],
+     [
+      -95,
+      0.4
+     ],
+     [
+      -90,
+      0.348
+     ],
+     [
+      -85,
+      0.269
+     ],
+     [
+      -80,
+      0.249
+     ],
+     [
+      -75,
+      0.311
+     ],
+     [
+      -70,
+      0.308
+     ],
+     [
+      -65,
+      0.357
+     ],
+     [
+      -60,
+      0.448
+     ],
+     [
+      -55,
+      0.578
+     ],
+     [
+      -50,
+      0.389
+     ],
+     [
+      -45,
+      0.121
+     ],
+     [
+      -40,
+      0.138
+     ],
+     [
+      -35,
+      0.143
+     ],
+     [
+      -30,
+      -0.001
+     ],
+     [
+      -25,
+      -0.018
+     ],
+     [
+      -20,
+      -0.003
+     ],
+     [
+      -15,
+      0.008
+     ],
+     [
+      -10,
+      -0.004
+     ],
+     [
+      -5,
+      -0.263
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.249
+     ],
+     [
+      10,
+      -0.234
+     ],
+     [
+      15,
+      -0.266
+     ],
+     [
+      20,
+      -0.189
+     ],
+     [
+      25,
+      -0.076
+     ],
+     [
+      30,
+      -0.088
+     ],
+     [
+      35,
+      -0.428
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": 0.565,
+    "r30": 0.481,
+    "normal30": 0.565,
+    "serie": [
+     [
+      -120,
+      -0.562
+     ],
+     [
+      -115,
+      -0.758
+     ],
+     [
+      -110,
+      -0.606
+     ],
+     [
+      -105,
+      -0.673
+     ],
+     [
+      -100,
+      -0.452
+     ],
+     [
+      -95,
+      -0.432
+     ],
+     [
+      -90,
+      -0.44
+     ],
+     [
+      -85,
+      -0.495
+     ],
+     [
+      -80,
+      -0.328
+     ],
+     [
+      -75,
+      -0.287
+     ],
+     [
+      -70,
+      0.008
+     ],
+     [
+      -65,
+      -0.035
+     ],
+     [
+      -60,
+      0.068
+     ],
+     [
+      -55,
+      0.185
+     ],
+     [
+      -50,
+      0.082
+     ],
+     [
+      -45,
+      -0.072
+     ],
+     [
+      -40,
+      0.05
+     ],
+     [
+      -35,
+      0.046
+     ],
+     [
+      -30,
+      0.04
+     ],
+     [
+      -25,
+      0.069
+     ],
+     [
+      -20,
+      0.074
+     ],
+     [
+      -15,
+      0.106
+     ],
+     [
+      -10,
+      0.286
+     ],
+     [
+      -5,
+      -0.222
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.318
+     ],
+     [
+      10,
+      0.033
+     ],
+     [
+      15,
+      -0.087
+     ],
+     [
+      20,
+      0.037
+     ],
+     [
+      25,
+      0.227
+     ],
+     [
+      30,
+      0.486
+     ],
+     [
+      35,
+      0.233
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ }
 }
