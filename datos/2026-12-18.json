@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-18T08:10:00-03:00",
- "titular": "Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23",
- "bajada": "Durante la noche el Banco de Japón subió la tasa a 1,5% (votación 7-2) y en el Reino Unido las ventas minoristas de noviembre subieron 0,3%. De EE.UU. todavía no salió ningún dato hoy: a las 10:30 sale la cuenta corriente del 3T y a las 12:00, la lectura final de Michigan (confianza prevista 55,8; expectativas de inflación, anterior 3,5%) y el índice adelantado del Conference Board.",
+ "actualizado": "2026-12-18T11:12:00-03:00",
+ "titular": "Cuenta corriente: el déficit del 3T fue de 361,4B, más que lo previsto; a las 12:00 sale Michigan",
+ "bajada": "A las 10:30 la BEA informó que el déficit de cuenta corriente del 3T fue de 361,4 mil millones, contra 328B previstos; el del 2T se revisó a 260,0B. Durante la noche el Banco de Japón subió la tasa a 1,5% (votación 7-2) y en el Reino Unido las ventas minoristas de noviembre subieron 0,3%. A las 12:00 salen la lectura final de Michigan (confianza prevista 55,8; expectativas de inflación, anterior 3,5%) y el índice adelantado del Conference Board.",
  "termometro": [
   {
    "factor": "Consumo",
@@ -60,14 +60,23 @@
   },
   {
    "titulo": "Cuenta corriente del 3T",
-   "texto": "Mide cuánto gasta EE.UU. afuera comparado con lo que recibe. Se espera un déficit de 328B contra 246B antes. Es un dato de bajo impacto, pero muestra cuánto financiamiento externo necesita el país."
+   "texto": "Mide cuánto gasta EE.UU. afuera comparado con lo que recibe. El déficit fue de 361,4B (4,4% del PIB), más que los 328B previstos y que los 260,0B del 2T revisado. Es un dato de bajo impacto, pero muestra cuánto financiamiento externo necesita el país."
   },
   {
    "titulo": "Semana corta por Navidad",
    "texto": "El miércoles 23 a las 10:30 salen el PCE de noviembre y el PIB del 3T (tercera estimación). El PCE es la medida de inflación que prefiere la Fed. El viernes 25 EE.UU. tiene feriado."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Cuenta corriente (3T)",
+   "salio": "-361,4B",
+   "previsto": "-328B",
+   "anterior": "-260,0B (revisado; antes -246B)",
+   "sorpresa": "mayor",
+   "nota": "El déficit se amplió 101.500 millones (39,0%) y equivale a 4,4% del PIB. Sorpresa 'mayor' = déficit más grande que el previsto (BEA)."
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
   "La sesión de hoy todavía no empezó, y no leímos una fuente reconocida con el estado del mercado, así que no describimos movimientos."
@@ -79,7 +88,8 @@
    "evento": "Cuenta corriente (3T)",
    "previsto": "-328B",
    "anterior": "-246B",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "-361,4B"
   },
   {
    "cuando": "2026-12-18T12:00:00-03:00",
@@ -112,7 +122,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | viernes 18/12 — Previa*\n\n*Hoy (hora Argentina):*\n⭐ 10:30 Cuenta corriente 3T (prev. -328B, ant. -246B)\n⭐⭐ 12:00 Confianza de Michigan, final dic (prev. 55,8, ant. 55,7)\n⭐⭐ 12:00 Expectativas de inflación de Michigan (ant. 3,5%)\n⭐ 12:00 Índice adelantado Conference Board, nov (prev. -0,1%, ant. -0,3%)\n\n👀 *Miércoles 23/12 10:30:* PCE de noviembre ⭐⭐⭐ y PIB 3T, tercera estimación ⭐.\n🎄 El viernes 25/12 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | viernes 18/12 — Mañana*\n\n*Hoy (hora Argentina):*\n✅ ⭐ 10:30 Cuenta corriente 3T: -361,4B (prev. -328B, ant. -260,0B revisado)\n⭐⭐ 12:00 Confianza de Michigan, final dic (prev. 55,8, ant. 55,7)\n⭐⭐ 12:00 Expectativas de inflación de Michigan (ant. 3,5%)\n⭐ 12:00 Índice adelantado Conference Board, nov (prev. -0,1%, ant. -0,3%)\n\n👀 *Miércoles 23/12 10:30:* PCE de noviembre ⭐⭐⭐ y PIB 3T, tercera estimación ⭐.\n🎄 El viernes 25/12 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Forex Factory (calendario semanal)",
@@ -137,6 +147,10 @@
   {
    "nombre": "ONS (ventas minoristas, noviembre 2026)",
    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+  },
+  {
+   "nombre": "BEA (transacciones internacionales, 3T 2026)",
+   "url": "https://www.bea.gov/data/intl-trade-investment/international-transactions"
   }
  ],
  "mundo": [
@@ -169,6 +183,10 @@
   {
    "cuando": "2026-12-18T08:10:00-03:00",
    "texto": "Se actualizó la lectura del mercado."
+  },
+  {
+   "cuando": "2026-12-18T11:12:00-03:00",
+   "texto": "Datos nuevos: Cuenta corriente (3T) -361,4B."
   }
  ]
 }
