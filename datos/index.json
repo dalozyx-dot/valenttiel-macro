@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-18",
-   "actualizado": "2026-12-18T08:10:00-03:00",
-   "titular": "Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23",
+   "actualizado": "2026-12-18T11:12:00-03:00",
+   "titular": "Cuenta corriente: el déficit del 3T fue de 361,4B, más que lo previsto; a las 12:00 sale Michigan",
    "novedades": [
     {
      "cuando": "2026-12-18T00:25:00-03:00",
@@ -12,6 +12,10 @@
     {
      "cuando": "2026-12-18T08:10:00-03:00",
      "texto": "Se actualizó la lectura del mercado."
+    },
+    {
+     "cuando": "2026-12-18T11:12:00-03:00",
+     "texto": "Datos nuevos: Cuenta corriente (3T) -361,4B."
     }
    ]
   },
