@@ -1,9 +1,15 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-18T11:12:00-03:00",
- "titular": "Cuenta corriente: el déficit del 3T fue de 361,4B, más que lo previsto; a las 12:00 sale Michigan",
- "bajada": "A las 10:30 la BEA informó que el déficit de cuenta corriente del 3T fue de 361,4 mil millones, contra 328B previstos; el del 2T se revisó a 260,0B. Durante la noche el Banco de Japón subió la tasa a 1,5% (votación 7-2) y en el Reino Unido las ventas minoristas de noviembre subieron 0,3%. A las 12:00 salen la lectura final de Michigan (confianza prevista 55,8; expectativas de inflación, anterior 3,5%) y el índice adelantado del Conference Board.",
+ "actualizado": "2026-12-18T13:10:00-03:00",
+ "titular": "Michigan: la confianza subió a 56,4, por arriba de lo previsto; expectativas de inflación a un año en 3,5%",
+ "bajada": "A las 12:00 la Universidad de Michigan informó que la confianza del consumidor de diciembre quedó en 56,4 (prevista 55,8; preliminar 55,7; noviembre 51,5). Las expectativas de inflación a un año bajaron a 3,5% desde 3,7% de noviembre. El índice adelantado del Conference Board cayó 0,5% en noviembre, contra -0,1% previsto. A las 10:30 el déficit de cuenta corriente del 3T fue de 361,4B, más que los 328B previstos. Durante la noche el Banco de Japón subió la tasa a 1,5%.",
  "termometro": [
+  {
+   "factor": "Confianza del consumidor",
+   "dato": "Michigan 56,4 (dic)",
+   "posicion": 35,
+   "texto": "Subió por segundo mes seguido (noviembre: 51,5), pero según la Universidad de Michigan sigue por debajo de febrero. Las expectativas de inflación a un año bajaron a 3,5% y a cinco años a 3,2%."
+  },
   {
    "factor": "Consumo",
    "dato": "Ventas 0,0% (nov)",
@@ -56,7 +62,7 @@
  "ideas": [
   {
    "titulo": "Michigan: confianza y expectativas de inflación",
-   "texto": "Se espera una confianza de 55,8, casi igual a la lectura anterior de 55,7. Mirá también las expectativas de inflación a un año (anterior 3,5%): muestran qué precios esperan los hogares, y la Fed las sigue de cerca."
+   "texto": "La confianza final fue de 56,4, contra 55,8 previstos. Las expectativas de inflación a un año bajaron a 3,5% (antes 3,7%) y las de largo plazo a 3,2% (antes 3,3%). La Fed sigue de cerca estas expectativas, aunque en este caso la propia encuesta las califica como todavía elevadas."
   },
   {
    "titulo": "Cuenta corriente del 3T",
@@ -69,6 +75,30 @@
  ],
  "datos": [
   {
+   "nombre": "Confianza de Michigan (final dic)",
+   "salio": "56,4",
+   "previsto": "55,8",
+   "anterior": "55,7 (preliminar); nov 51,5",
+   "sorpresa": "mayor",
+   "nota": "Condiciones actuales 52,9 y expectativas 58,7 (Universidad de Michigan)."
+  },
+  {
+   "nombre": "Expectativas de inflación a 1 año (Michigan, final dic)",
+   "salio": "3,5%",
+   "previsto": "s/d",
+   "anterior": "3,5% (preliminar); nov 3,7%",
+   "sorpresa": "sd",
+   "nota": "A cinco años: 3,2%, desde 3,3% (Universidad de Michigan)."
+  },
+  {
+   "nombre": "Índice adelantado Conference Board (nov)",
+   "salio": "-0,5%",
+   "previsto": "-0,1%",
+   "anterior": "-0,2% (revisado; antes -0,3%)",
+   "sorpresa": "menor",
+   "nota": "Nivel del índice: 98,8 (Conference Board)."
+  },
+  {
    "nombre": "Cuenta corriente (3T)",
    "salio": "-361,4B",
    "previsto": "-328B",
@@ -77,11 +107,11 @@
    "nota": "El déficit se amplió 101.500 millones (39,0%) y equivale a 4,4% del PIB. Sorpresa 'mayor' = déficit más grande que el previsto (BEA)."
   }
  ],
- "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman, que apoyó esa decisión, dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
  "mercado": [
-  "La sesión de hoy todavía no empezó, y no leímos una fuente reconocida con el estado del mercado, así que no describimos movimientos."
+  "No tenemos una lectura de mercado de un medio reconocido leído hoy con su hora, así que no describimos movimientos. Los movimientos medidos por las bolsas, si los hay, figuran en la sección de reacción."
  ],
- "leccion": "La confianza del consumidor de Michigan sale de una encuesta a hogares: les preguntan cómo ven sus finanzas y la economía. Importa porque, si la gente se siente mal, suele gastar menos. Además la encuesta pregunta qué inflación esperan: si esas expectativas suben, a la Fed le preocupa más.",
+ "leccion": "Las expectativas de inflación de los hogares importan porque, si la gente cree que los precios van a subir, puede pedir salarios más altos o adelantar compras, y eso alimenta la inflación. Por eso la Fed mira el número que sale de la encuesta de Michigan, además de la inflación ya medida.",
  "agenda": [
   {
    "cuando": "2026-12-18T10:30:00-03:00",
@@ -96,20 +126,23 @@
    "evento": "Confianza de Michigan (final de diciembre)",
    "previsto": "55,8",
    "anterior": "55,7",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "56,4"
   },
   {
    "cuando": "2026-12-18T12:00:00-03:00",
    "evento": "Expectativas de inflación de Michigan (final de diciembre)",
    "anterior": "3,5%",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "3,5%"
   },
   {
    "cuando": "2026-12-18T12:00:00-03:00",
    "evento": "Índice adelantado del Conference Board (noviembre)",
    "previsto": "-0,1%",
    "anterior": "-0,3%",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "-0,5%"
   },
   {
    "cuando": "2026-12-23T10:30:00-03:00",
@@ -122,7 +155,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | viernes 18/12 — Mañana*\n\n*Hoy (hora Argentina):*\n✅ ⭐ 10:30 Cuenta corriente 3T: -361,4B (prev. -328B, ant. -260,0B revisado)\n⭐⭐ 12:00 Confianza de Michigan, final dic (prev. 55,8, ant. 55,7)\n⭐⭐ 12:00 Expectativas de inflación de Michigan (ant. 3,5%)\n⭐ 12:00 Índice adelantado Conference Board, nov (prev. -0,1%, ant. -0,3%)\n\n👀 *Miércoles 23/12 10:30:* PCE de noviembre ⭐⭐⭐ y PIB 3T, tercera estimación ⭐.\n🎄 El viernes 25/12 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | viernes 18/12 — Mediodía*\n\n*Salió hoy (hora Argentina):*\n✅ ⭐ 10:30 Cuenta corriente 3T: -361,4B (prev. -328B, ant. -260,0B revisado)\n✅ ⭐⭐ 12:00 Confianza de Michigan, final dic: 56,4 (prev. 55,8, preliminar 55,7)\n✅ ⭐⭐ 12:00 Expectativas de inflación a 1 año: 3,5% (nov 3,7%)\n✅ ⭐ 12:00 Índice adelantado Conference Board, nov: -0,5% (prev. -0,1%, ant. -0,2% revisado)\n\n🌏 Durante la noche el Banco de Japón subió la tasa a 1,5% y las ventas minoristas del Reino Unido subieron 0,3% en noviembre.\n\n👀 *Miércoles 23/12 10:30:* PCE de noviembre ⭐⭐⭐ y PIB 3T, tercera estimación ⭐.\n🎄 El viernes 25/12 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Forex Factory (calendario semanal)",
@@ -151,6 +184,18 @@
   {
    "nombre": "BEA (transacciones internacionales, 3T 2026)",
    "url": "https://www.bea.gov/data/intl-trade-investment/international-transactions"
+  },
+  {
+   "nombre": "Universidad de Michigan (Encuesta de consumidores, final dic)",
+   "url": "https://www.sca.isr.umich.edu/"
+  },
+  {
+   "nombre": "Conference Board (índice adelantado)",
+   "url": "https://www.conference-board.org/topics/us-leading-indicators"
+  },
+  {
+   "nombre": "Reserva Federal (discurso de Bowman, 16/12)",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
   }
  ],
  "mundo": [
@@ -175,6 +220,507 @@
    }
   }
  ],
+ "tasa10": {
+  "fecha": "2026-12-17",
+  "valor": 4.99,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "Michigan",
+  "cuando": "2026-12-18T12:00:00-03:00",
+  "medido": "2026-12-18T13:06:44-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": -0.53,
+    "r30": 0.111,
+    "normal30": 0.166,
+    "serie": [
+     [
+      -120,
+      0.533
+     ],
+     [
+      -115,
+      0.55
+     ],
+     [
+      -110,
+      0.434
+     ],
+     [
+      -105,
+      0.537
+     ],
+     [
+      -100,
+      0.495
+     ],
+     [
+      -95,
+      0.467
+     ],
+     [
+      -90,
+      0.392
+     ],
+     [
+      -85,
+      0.136
+     ],
+     [
+      -80,
+      0.152
+     ],
+     [
+      -75,
+      0.23
+     ],
+     [
+      -70,
+      0.233
+     ],
+     [
+      -65,
+      0.189
+     ],
+     [
+      -60,
+      0.14
+     ],
+     [
+      -55,
+      0.071
+     ],
+     [
+      -50,
+      0.065
+     ],
+     [
+      -45,
+      0.143
+     ],
+     [
+      -40,
+      0.204
+     ],
+     [
+      -35,
+      0.182
+     ],
+     [
+      -30,
+      0.112
+     ],
+     [
+      -25,
+      0.137
+     ],
+     [
+      -20,
+      0.137
+     ],
+     [
+      -15,
+      -0.085
+     ],
+     [
+      -10,
+      0.078
+     ],
+     [
+      -5,
+      -0.049
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.06
+     ],
+     [
+      10,
+      0.049
+     ],
+     [
+      15,
+      0.067
+     ],
+     [
+      20,
+      0.122
+     ],
+     [
+      25,
+      0.151
+     ],
+     [
+      30,
+      0.159
+     ],
+     [
+      35,
+      0.105
+     ],
+     [
+      40,
+      0.043
+     ],
+     [
+      45,
+      -0.025
+     ],
+     [
+      50,
+      0.106
+     ],
+     [
+      55,
+      0.032
+     ],
+     [
+      60,
+      0.194
+     ],
+     [
+      65,
+      0.208
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": 1.032,
+    "r30": 0.799,
+    "normal30": 0.623,
+    "serie": [
+     [
+      -120,
+      -1.022
+     ],
+     [
+      -115,
+      -1.053
+     ],
+     [
+      -110,
+      -1.163
+     ],
+     [
+      -105,
+      -1.563
+     ],
+     [
+      -100,
+      -1.675
+     ],
+     [
+      -95,
+      -1.679
+     ],
+     [
+      -90,
+      -1.74
+     ],
+     [
+      -85,
+      -1.876
+     ],
+     [
+      -80,
+      -1.899
+     ],
+     [
+      -75,
+      -1.745
+     ],
+     [
+      -70,
+      -1.743
+     ],
+     [
+      -65,
+      -1.771
+     ],
+     [
+      -60,
+      -1.506
+     ],
+     [
+      -55,
+      -1.613
+     ],
+     [
+      -50,
+      -1.671
+     ],
+     [
+      -45,
+      -1.633
+     ],
+     [
+      -40,
+      -1.291
+     ],
+     [
+      -35,
+      -1.284
+     ],
+     [
+      -30,
+      -1.231
+     ],
+     [
+      -25,
+      -0.932
+     ],
+     [
+      -20,
+      -0.824
+     ],
+     [
+      -15,
+      0.632
+     ],
+     [
+      -10,
+      0.94
+     ],
+     [
+      -5,
+      0.068
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.069
+     ],
+     [
+      10,
+      0.299
+     ],
+     [
+      15,
+      0.225
+     ],
+     [
+      20,
+      0.35
+     ],
+     [
+      25,
+      1.005
+     ],
+     [
+      30,
+      0.793
+     ],
+     [
+      35,
+      0.529
+     ],
+     [
+      40,
+      0.312
+     ],
+     [
+      45,
+      0.365
+     ],
+     [
+      50,
+      0.775
+     ],
+     [
+      55,
+      0.543
+     ],
+     [
+      60,
+      1.335
+     ],
+     [
+      65,
+      0.851
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": 2.14,
+    "r30": 0.9,
+    "normal30": 0.629,
+    "serie": [
+     [
+      -120,
+      -2.095
+     ],
+     [
+      -115,
+      -1.996
+     ],
+     [
+      -110,
+      -1.976
+     ],
+     [
+      -105,
+      -2.204
+     ],
+     [
+      -100,
+      -2.264
+     ],
+     [
+      -95,
+      -2.162
+     ],
+     [
+      -90,
+      -2.25
+     ],
+     [
+      -85,
+      -2.415
+     ],
+     [
+      -80,
+      -2.548
+     ],
+     [
+      -75,
+      -2.455
+     ],
+     [
+      -70,
+      -2.552
+     ],
+     [
+      -65,
+      -2.541
+     ],
+     [
+      -60,
+      -2.389
+     ],
+     [
+      -55,
+      -2.43
+     ],
+     [
+      -50,
+      -2.458
+     ],
+     [
+      -45,
+      -2.36
+     ],
+     [
+      -40,
+      -2.065
+     ],
+     [
+      -35,
+      -1.962
+     ],
+     [
+      -30,
+      -1.569
+     ],
+     [
+      -25,
+      -1.356
+     ],
+     [
+      -20,
+      -1.547
+     ],
+     [
+      -15,
+      0.344
+     ],
+     [
+      -10,
+      0.962
+     ],
+     [
+      -5,
+      -0.167
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.103
+     ],
+     [
+      10,
+      0.268
+     ],
+     [
+      15,
+      0.322
+     ],
+     [
+      20,
+      0.242
+     ],
+     [
+      25,
+      1.017
+     ],
+     [
+      30,
+      0.9
+     ],
+     [
+      35,
+      0.641
+     ],
+     [
+      40,
+      0.737
+     ],
+     [
+      45,
+      0.833
+     ],
+     [
+      50,
+      1.397
+     ],
+     [
+      55,
+      1.301
+     ],
+     [
+      60,
+      2.378
+     ],
+     [
+      65,
+      1.612
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ },
  "novedades": [
   {
    "cuando": "2026-12-18T00:25:00-03:00",
@@ -187,6 +733,10 @@
   {
    "cuando": "2026-12-18T11:12:00-03:00",
    "texto": "Datos nuevos: Cuenta corriente (3T) -361,4B."
+  },
+  {
+   "cuando": "2026-12-18T13:10:00-03:00",
+   "texto": "Datos nuevos: Confianza de Michigan (final dic) 56,4; Expectativas de inflación a 1 año (Michigan, final dic) 3,5%; Índice adelantado Conference Board (nov) -0,5%; Expectativas de inflación de Michigan (final de diciembre): 3,5% y 1 más. Se midió cómo se movieron 3 activos tras Michigan."
   }
  ]
 }
