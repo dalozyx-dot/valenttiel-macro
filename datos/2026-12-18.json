@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-18",
+ "actualizado": "2026-12-18T00:25:00-03:00",
+ "titular": "Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23",
+ "bajada": "A las 10:30 sale la cuenta corriente del 3T y a las 12:00, la lectura final de diciembre de la Universidad de Michigan, con la confianza del consumidor (previsto 55,8) y las expectativas de inflación (anterior 3,5%). A las 12:00 también sale el índice adelantado del Conference Board. Todavía no salió ningún dato de hoy.",
+ "termometro": [
+  {
+   "factor": "Consumo",
+   "dato": "Ventas 0,0% (nov)",
+   "posicion": 50,
+   "texto": "Gasto sin cambios en el mes, en línea con lo previsto. Anual sube 6,2%, pero sin descontar inflación."
+  },
+  {
+   "factor": "Industria",
+   "dato": "Producción -0,1% (nov)",
+   "posicion": 40,
+   "texto": "La producción industrial bajó 0,1% tras caer 0,4% en octubre; manufactura -0,2%. Utilización de capacidad: 76,7%."
+  },
+  {
+   "factor": "Actividad (PMI)",
+   "dato": "PMI compuesto 51,3",
+   "posicion": 35,
+   "texto": "Según S&P Global, es el nivel más bajo en nueve meses (venía de 53,7). Sigue arriba de 50, o sea, expansión más lenta."
+  },
+  {
+   "factor": "Comercio",
+   "dato": "Déficit 149,5B",
+   "posicion": 60,
+   "texto": "El déficit de bienes creció 14.400 millones en un mes porque las importaciones subieron más que las exportaciones. Es un dato adelantado, que se revisa."
+  },
+  {
+   "factor": "Crecimiento",
+   "dato": "PIB 4,3% (3T)",
+   "posicion": 82,
+   "texto": "Dato del 25/11: muy por encima de lo previsto, aunque cubre de julio a septiembre."
+  },
+  {
+   "factor": "Empleo",
+   "dato": "Subsidios 181K",
+   "posicion": 80,
+   "texto": "Los pedidos de seguro de desempleo bajaron a 181K, con poca gente quedándose sin trabajo. El promedio de cuatro semanas, 187K, es menor al de la semana previa."
+  },
+  {
+   "factor": "Vivienda",
+   "dato": "Inicios 1,19M (nov)",
+   "posicion": 30,
+   "texto": "Los inicios cayeron 7,1% y los permisos 8,2%, ambos por debajo de lo previsto. Muestra una construcción más débil."
+  },
+  {
+   "factor": "Industria regional",
+   "dato": "Philly Fed 2,3",
+   "posicion": 30,
+   "texto": "Cayó de 6,3 a 2,3, muy por debajo de lo previsto. Sigue positivo: más empresas dicen que crece que que baja."
+  }
+ ],
+ "ideas": [
+  {
+   "titulo": "Michigan: confianza y expectativas de inflación",
+   "texto": "Se espera una confianza de 55,8, casi igual a la lectura anterior de 55,7. Mirá también las expectativas de inflación a un año (anterior 3,5%): muestran qué precios esperan los hogares, y la Fed las sigue de cerca."
+  },
+  {
+   "titulo": "Cuenta corriente del 3T",
+   "texto": "Mide cuánto gasta EE.UU. afuera comparado con lo que recibe. Se espera un déficit de 328B contra 246B antes. Es un dato de bajo impacto, pero muestra cuánto financiamiento externo necesita el país."
+  },
+  {
+   "titulo": "Semana corta por Navidad",
+   "texto": "El miércoles 23 a las 10:30 salen el PCE de noviembre y el PIB del 3T (tercera estimación). El PCE es la medida de inflación que prefiere la Fed. El viernes 25 EE.UU. tiene feriado."
+  }
+ ],
+ "datos": [],
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación unánime. Hoy Bowman, que apoyó esa decisión, dijo que la política no está en un rumbo fijo y que seguirá los datos de empleo e inflación de diciembre antes de la reunión de enero (federalreserve.gov). Ayer Williams dijo que probablemente haga falta más ajuste en 2027 (CNBC).",
+ "mercado": [
+  "La sesión de hoy todavía no empezó, y no leímos una fuente reconocida con el estado del mercado, así que no describimos movimientos."
+ ],
+ "leccion": "La confianza del consumidor de Michigan sale de una encuesta a hogares: les preguntan cómo ven sus finanzas y la economía. Importa porque, si la gente se siente mal, suele gastar menos. Además la encuesta pregunta qué inflación esperan: si esas expectativas suben, a la Fed le preocupa más.",
+ "agenda": [
+  {
+   "cuando": "2026-12-18T10:30:00-03:00",
+   "evento": "Cuenta corriente (3T)",
+   "previsto": "-328B",
+   "anterior": "-246B",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-18T12:00:00-03:00",
+   "evento": "Confianza de Michigan (final de diciembre)",
+   "previsto": "55,8",
+   "anterior": "55,7",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-18T12:00:00-03:00",
+   "evento": "Expectativas de inflación de Michigan (final de diciembre)",
+   "anterior": "3,5%",
+   "impacto": "medio"
+  },
+  {
+   "cuando": "2026-12-18T12:00:00-03:00",
+   "evento": "Índice adelantado del Conference Board (noviembre)",
+   "previsto": "-0,1%",
+   "anterior": "-0,3%",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "Ingresos y gastos personales / PCE (noviembre)",
+   "impacto": "alto"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "PIB del 3T, tercera estimación",
+   "impacto": "bajo"
+  }
+ ],
+ "mensaje": "📊 *EE.UU. | viernes 18/12 — Previa*\n\n*Hoy (hora Argentina):*\n⭐ 10:30 Cuenta corriente 3T (prev. -328B, ant. -246B)\n⭐⭐ 12:00 Confianza de Michigan, final dic (prev. 55,8, ant. 55,7)\n⭐⭐ 12:00 Expectativas de inflación de Michigan (ant. 3,5%)\n⭐ 12:00 Índice adelantado Conference Board, nov (prev. -0,1%, ant. -0,3%)\n\n👀 *Miércoles 23/12 10:30:* PCE de noviembre ⭐⭐⭐ y PIB 3T, tercera estimación ⭐.\n🎄 El viernes 25/12 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Forex Factory (calendario semanal)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
+  },
+  {
+   "nombre": "Investing.com (calendario económico)",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "BEA (calendario de publicaciones)",
+   "url": "https://www.bea.gov/news/schedule"
+  },
+  {
+   "nombre": "Reserva Federal (comunicado del 9/12)",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-12-18T00:25:00-03:00",
+   "texto": "Primer resumen del día: Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23"
+  }
+ ]
+}
