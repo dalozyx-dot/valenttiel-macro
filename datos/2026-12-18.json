@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-18",
- "actualizado": "2026-12-18T00:25:00-03:00",
+ "actualizado": "2026-12-18T08:10:00-03:00",
  "titular": "Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23",
- "bajada": "A las 10:30 sale la cuenta corriente del 3T y a las 12:00, la lectura final de diciembre de la Universidad de Michigan, con la confianza del consumidor (previsto 55,8) y las expectativas de inflación (anterior 3,5%). A las 12:00 también sale el índice adelantado del Conference Board. Todavía no salió ningún dato de hoy.",
+ "bajada": "Durante la noche el Banco de Japón subió la tasa a 1,5% (votación 7-2) y en el Reino Unido las ventas minoristas de noviembre subieron 0,3%. De EE.UU. todavía no salió ningún dato hoy: a las 10:30 sale la cuenta corriente del 3T y a las 12:00, la lectura final de Michigan (confianza prevista 55,8; expectativas de inflación, anterior 3,5%) y el índice adelantado del Conference Board.",
  "termometro": [
   {
    "factor": "Consumo",
@@ -129,12 +129,46 @@
   {
    "nombre": "Reserva Federal (comunicado del 9/12)",
    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "Banco de Japón (decisión del 18/12)",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+  },
+  {
+   "nombre": "ONS (ventas minoristas, noviembre 2026)",
+   "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-18T00:30:00-03:00",
+   "pais": "JPY",
+   "evento": "BOJ Policy Rate",
+   "salio": "1.50%",
+   "fuente": {
+    "nombre": "Banco de Japón (comunicado, votación 7-2)",
+    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+   }
+  },
+  {
+   "cuando": "2026-12-18T04:00:00-03:00",
+   "pais": "GBP",
+   "evento": "Retail Sales m/m",
+   "salio": "0.3%",
+   "fuente": {
+    "nombre": "ONS (ventas minoristas, noviembre 2026)",
+    "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026"
+   }
   }
  ],
  "novedades": [
   {
    "cuando": "2026-12-18T00:25:00-03:00",
    "texto": "Primer resumen del día: Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23"
+  },
+  {
+   "cuando": "2026-12-18T08:10:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
   }
  ]
 }
