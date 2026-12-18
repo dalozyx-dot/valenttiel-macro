@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-18",
-   "actualizado": "2026-12-18T00:25:00-03:00",
+   "actualizado": "2026-12-18T08:10:00-03:00",
    "titular": "Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23",
    "novedades": [
     {
      "cuando": "2026-12-18T00:25:00-03:00",
      "texto": "Primer resumen del día: Viernes de Michigan: a las 12:00 sale la confianza del consumidor y las expectativas de inflación; la semana que viene, el PCE el miércoles 23"
+    },
+    {
+     "cuando": "2026-12-18T08:10:00-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },
