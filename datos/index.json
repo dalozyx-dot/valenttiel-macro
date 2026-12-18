@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-18",
-   "actualizado": "2026-12-18T11:12:00-03:00",
-   "titular": "Cuenta corriente: el déficit del 3T fue de 361,4B, más que lo previsto; a las 12:00 sale Michigan",
+   "actualizado": "2026-12-18T13:10:00-03:00",
+   "titular": "Michigan: la confianza subió a 56,4, por arriba de lo previsto; expectativas de inflación a un año en 3,5%",
    "novedades": [
     {
      "cuando": "2026-12-18T00:25:00-03:00",
@@ -16,6 +16,10 @@
     {
      "cuando": "2026-12-18T11:12:00-03:00",
      "texto": "Datos nuevos: Cuenta corriente (3T) -361,4B."
+    },
+    {
+     "cuando": "2026-12-18T13:10:00-03:00",
+     "texto": "Datos nuevos: Confianza de Michigan (final dic) 56,4; Expectativas de inflación a 1 año (Michigan, final dic) 3,5%; Índice adelantado Conference Board (nov) -0,5%; Expectativas de inflación de Michigan (final de diciembre): 3,5% y 1 más. Se midió cómo se movieron 3 activos tras Michigan."
     }
    ]
   },
