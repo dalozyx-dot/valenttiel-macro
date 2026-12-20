@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-20",
+   "actualizado": "2026-12-20T00:15:00-03:00",
+   "titular": "Domingo sin datos de EE.UU.; el miércoles 23 concentra el PCE, el PIB del 3T y bienes durables",
+   "novedades": [
+    {
+     "cuando": "2026-12-20T00:15:00-03:00",
+     "texto": "Primer resumen del día: Domingo sin datos de EE.UU.; el miércoles 23 concentra el PCE, el PIB del 3T y bienes durables"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-19",
    "actualizado": "2026-12-19T00:20:00-03:00",
    "titular": "Fin de semana sin datos de EE.UU.; la semana que viene, el miércoles 23 concentra el PCE, el PIB del 3T y bienes durables",
