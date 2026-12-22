@@ -4,6 +4,7 @@ Uso:
   python3 actualizar.py                     rehace el índice
   python3 actualizar.py --revisar X.json    solo valida un borrador
   python3 actualizar.py --publicar X.json   lo valida, lo copia a datos/ y lo sube
+  python3 actualizar.py --revisado          no hay novedades: deja la hora de la revisión y refresca el calendario
 Si algo está mal, no toca nada y explica qué corregir."""
 import datetime as dt
 import json
@@ -147,23 +148,34 @@ def publicar(ruta):
     destino.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     indice()
     mundo()
+    marcar()
+    subir(f"Resumen {r.stem}")
+    print("Publicado. La página tarda uno o dos minutos en mostrarlo.")
+
+
+def marcar():
+    """Hora de la última revisión: la web la muestra aunque no haya novedades."""
+    ar = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).isoformat(timespec="seconds")
+    (DATOS / "revisado.json").write_text(json.dumps({"actualizado": ar}) + "\n", encoding="utf-8")
+
+
+def subir(mensaje):
     git("add", "datos")
     if subprocess.run(["git", "-C", str(DATOS.parent), "diff", "--cached", "--quiet", "--", "datos"]).returncode == 0:
         print("No hay cambios nuevos en los datos.")
     else:
-        git("commit", "-q", "-m", f"Resumen {r.stem}", "--", "datos")
+        git("commit", "-q", "-m", mensaje, "--", "datos")
     # En la Mac se usa la credencial de gh; en la nube, la que trae el entorno.
     gh = shutil.which("gh") or str(pathlib.Path.home() / ".local/bin/gh")
     cred = ["-c", "credential.helper=", "-c", f"credential.helper=!{gh} auth git-credential"] if pathlib.Path(gh).exists() else []
     for intento in range(3):  # si otra publicación subió algo antes, se rebasa y se reintenta
         try:
-            git(*cred, "pull", "-q", "--rebase", "origin", "main")
+            git(*cred, "pull", "-q", "--rebase", "--autostash", "origin", "main")
             git(*cred, "push", "-q", "origin", "HEAD:main")
             break
         except subprocess.CalledProcessError:
             if intento == 2:
                 raise
-    print("Publicado. La página tarda uno o dos minutos en mostrarlo.")
 
 
 def mundo():
@@ -218,5 +230,10 @@ elif len(sys.argv) == 3 and sys.argv[1] == "--revisar":
     print("Borrador correcto:", borrador(sys.argv[2]).name)
 elif len(sys.argv) == 3 and sys.argv[1] == "--publicar":
     publicar(sys.argv[2])
+elif sys.argv[1:] == ["--revisado"]:
+    mundo()
+    marcar()
+    subir("Revisado sin novedades")
+    print("Revisión registrada.")
 else:
     sys.exit(__doc__)
