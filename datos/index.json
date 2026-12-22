@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-22",
-   "actualizado": "2026-12-22T00:20:00-03:00",
-   "titular": "Hoy: confianza del consumidor a las 12:00; mañana llegan el PCE, el PIB del 3T y bienes durables",
+   "actualizado": "2026-12-22T13:10:00-03:00",
+   "titular": "La confianza del consumidor cayó a 92,2 en diciembre, muy por debajo de lo previsto",
    "novedades": [
     {
      "cuando": "2026-12-22T00:20:00-03:00",
      "texto": "Primer resumen del día: Hoy: confianza del consumidor a las 12:00; mañana llegan el PCE, el PIB del 3T y bienes durables"
+    },
+    {
+     "cuando": "2026-12-22T13:10:00-03:00",
+     "texto": "Datos nuevos: Confianza del consumidor, Conference Board (dic) 92,2. Se midió cómo se movieron 3 activos tras Confianza del consumidor."
     }
    ]
   },
