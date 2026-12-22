@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-22",
-   "actualizado": "2026-12-22T15:10:00-03:00",
+   "actualizado": "2026-12-22T15:35:00-03:00",
    "titular": "La confianza del consumidor cayó a 92,2 en diciembre, muy por debajo de lo previsto",
    "novedades": [
     {
@@ -16,6 +16,10 @@
     {
      "cuando": "2026-12-22T15:10:00-03:00",
      "texto": "Datos nuevos: Subasta de bonos del Tesoro a 20 años (US$13.000 M) 5,440% | cobertura 2,80."
+    },
+    {
+     "cuando": "2026-12-22T15:35:00-03:00",
+     "texto": "Datos nuevos: Índice manufacturero de la Fed de Richmond (dic) 4."
     }
    ]
   },
