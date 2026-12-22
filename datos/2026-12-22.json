@@ -63,7 +63,7 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-22",
- "actualizado": "2026-12-22T15:10:00-03:00",
+ "actualizado": "2026-12-22T15:35:00-03:00",
  "titular": "La confianza del consumidor cayó a 92,2 en diciembre, muy por debajo de lo previsto",
  "bajada": "El Conference Board informó hoy a las 12:00 (hora argentina) que su índice de confianza bajó 10,2 puntos, a 92,2, contra 102,4 de noviembre. Los economistas consultados por Reuters esperaban 102,0. Mañana miércoles 23, a las 10:30, salen el PCE de noviembre, el PIB del 3T y bienes durables.",
  "ideas": [
@@ -96,6 +96,14 @@
    "previsto": "s/d",
    "anterior": "5,459% | cobertura 2,63",
    "sorpresa": "sd"
+  },
+  {
+   "nombre": "Índice manufacturero de la Fed de Richmond (dic)",
+   "nota": "Mide solo el 5.º distrito de la Fed",
+   "salio": "4",
+   "previsto": "4",
+   "anterior": "3",
+   "sorpresa": "igual"
   }
  ],
  "mercado": [
@@ -114,7 +122,9 @@
    "cuando": "2026-12-22T12:00:00-03:00",
    "evento": "Índice manufacturero de la Fed de Richmond (diciembre)",
    "impacto": "bajo",
-   "anterior": "3"
+   "anterior": "3",
+   "salio": "4",
+   "previsto": "4"
   },
   {
    "cuando": "2026-12-22T15:00:00-03:00",
@@ -187,6 +197,10 @@
   {
    "nombre": "TreasuryDirect: resultado subasta 20 años (22/12)",
    "url": "https://www.treasurydirect.gov/auctions/auction-query/"
+  },
+  {
+   "nombre": "Seeking Alpha – Richmond Fed Manufacturing Index",
+   "url": "https://seekingalpha.com/news/4685639-richmond-fed-manufacturing-index-stays-mostly-flat-in-december"
   }
  ],
  "tasa10": {
@@ -702,6 +716,10 @@
   {
    "cuando": "2026-12-22T15:10:00-03:00",
    "texto": "Datos nuevos: Subasta de bonos del Tesoro a 20 años (US$13.000 M) 5,440% | cobertura 2,80."
+  },
+  {
+   "cuando": "2026-12-22T15:35:00-03:00",
+   "texto": "Datos nuevos: Índice manufacturero de la Fed de Richmond (dic) 4."
   }
  ]
 }
