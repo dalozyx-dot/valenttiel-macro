@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-22",
+   "actualizado": "2026-12-22T00:20:00-03:00",
+   "titular": "Hoy: confianza del consumidor a las 12:00; mañana llegan el PCE, el PIB del 3T y bienes durables",
+   "novedades": [
+    {
+     "cuando": "2026-12-22T00:20:00-03:00",
+     "texto": "Primer resumen del día: Hoy: confianza del consumidor a las 12:00; mañana llegan el PCE, el PIB del 3T y bienes durables"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-21",
    "actualizado": "2026-12-21T00:20:00-03:00",
    "titular": "Semana corta: hoy casi sin datos; el miércoles 23 llegan el PCE, el PIB del 3T y bienes durables",
