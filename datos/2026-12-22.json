@@ -63,7 +63,7 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-22",
- "actualizado": "2026-12-22T13:10:00-03:00",
+ "actualizado": "2026-12-22T15:10:00-03:00",
  "titular": "La confianza del consumidor cayó a 92,2 en diciembre, muy por debajo de lo previsto",
  "bajada": "El Conference Board informó hoy a las 12:00 (hora argentina) que su índice de confianza bajó 10,2 puntos, a 92,2, contra 102,4 de noviembre. Los economistas consultados por Reuters esperaban 102,0. Mañana miércoles 23, a las 10:30, salen el PCE de noviembre, el PIB del 3T y bienes durables.",
  "ideas": [
@@ -88,6 +88,14 @@
    "previsto": "102,0",
    "anterior": "102,4",
    "sorpresa": "menor"
+  },
+  {
+   "nombre": "Subasta de bonos del Tesoro a 20 años (US$13.000 M)",
+   "nota": "Rendimiento más alto 5,440% (mediana 5,390%). Los compradores indirectos se adjudicaron 61,6% del total, los dealers primarios 6,2% y los directos 32,0%. En las cuatro subastas previas de 20 años la cobertura fue de 2,41 a 2,63.",
+   "salio": "5,440% | cobertura 2,80",
+   "previsto": "s/d",
+   "anterior": "5,459% | cobertura 2,63",
+   "sorpresa": "sd"
   }
  ],
  "mercado": [
@@ -110,8 +118,10 @@
   },
   {
    "cuando": "2026-12-22T15:00:00-03:00",
-   "evento": "Subasta de notas del Tesoro a 20 años (US$16.000 M)",
-   "impacto": "bajo"
+   "evento": "Subasta de bonos del Tesoro a 20 años (US$13.000 M)",
+   "impacto": "bajo",
+   "salio": "Rendimiento 5,440%; cobertura 2,80 veces",
+   "anterior": "5,459%; cobertura 2,63 (noviembre)"
   },
   {
    "cuando": "2026-12-23T10:30:00-03:00",
@@ -159,7 +169,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | martes 22/12 — Mediodía*\n\n⭐⭐ *Confianza del consumidor (Conference Board, dic)*\nSalió: 92,2 | Previsto: 102,0 (Reuters) | Anterior: 102,4 (revisado)\nCayó 10,2 puntos y casi revirtió la suba de noviembre. Empleos 'abundantes': 26,3% (antes 30,1%).\n\n📰 Según Reuters, la caída coincidió con ventas de acciones tecnológicas; un economista del Conference Board dijo que probablemente reflejó pérdidas en bolsa, tasas más altas, inflación y preocupación por el empleo.\n\n👀 *Lo que viene:*\n⭐ 15:00 Subasta de notas a 20 años\n⭐⭐⭐ Mié 23, 10:30 PCE de noviembre (previsto: general 0,0%, núcleo +0,2%)\n⭐⭐ Mié 23, 10:30 Bienes durables (previsto -0,5%)\n\n🎄 Jue 24 la bolsa cierra temprano (15:00) y vie 25 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | martes 22/12 — Subasta*\n\n⭐⭐ *Confianza del consumidor (Conference Board, dic)*\nSalió: 92,2 | Previsto: 102,0 (Reuters) | Anterior: 102,4 (revisado)\nCayó 10,2 puntos y casi revirtió la suba de noviembre. Empleos 'abundantes': 26,3% (antes 30,1%).\n\n📰 Según Reuters, la caída coincidió con ventas de acciones tecnológicas; un economista del Conference Board dijo que probablemente reflejó pérdidas en bolsa, tasas más altas, inflación y preocupación por el empleo.\n\n🏦 *Subasta de bonos a 20 años (US$13.000 M)*\nRendimiento: 5,440% (anterior: 5,459%). Cobertura: 2,80 veces (anterior: 2,63). Según TreasuryDirect, la demanda fue mayor que en la subasta de noviembre y que en las cuatro previas.\n\n👀 *Lo que viene:*\n⭐⭐⭐ Mié 23, 10:30 PCE de noviembre (previsto: general 0,0%, núcleo +0,2%)\n⭐⭐ Mié 23, 10:30 Bienes durables (previsto -0,5%)\n\n🎄 Jue 24 la bolsa cierra temprano (15:00) y vie 25 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "leccion": "El PCE (gasto de consumo personal) mide cuánto subieron los precios de lo que la gente efectivamente consume. La Fed lo prefiere al IPC porque se ajusta cuando los consumidores cambian lo que compran. Por eso, cuando sale, los mercados lo leen con mucha atención.",
  "fuentes": [
   {
@@ -173,6 +183,10 @@
   {
    "nombre": "Reserva Federal (comunicado del 9/12)",
    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "nombre": "TreasuryDirect: resultado subasta 20 años (22/12)",
+   "url": "https://www.treasurydirect.gov/auctions/auction-query/"
   }
  ],
  "tasa10": {
@@ -684,6 +698,10 @@
   {
    "cuando": "2026-12-22T13:10:00-03:00",
    "texto": "Datos nuevos: Confianza del consumidor, Conference Board (dic) 92,2. Se midió cómo se movieron 3 activos tras Confianza del consumidor."
+  },
+  {
+   "cuando": "2026-12-22T15:10:00-03:00",
+   "texto": "Datos nuevos: Subasta de bonos del Tesoro a 20 años (US$13.000 M) 5,440% | cobertura 2,80."
   }
  ]
 }
