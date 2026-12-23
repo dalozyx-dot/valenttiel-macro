@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-23",
-   "actualizado": "2026-12-23T13:12:00-03:00",
+   "actualizado": "2026-12-23T15:12:00-03:00",
    "titular": "PCE de noviembre: general +0,1% mensual (3,8% anual) y núcleo +0,2% (3,4% anual)",
    "novedades": [
     {
@@ -16,6 +16,10 @@
     {
      "cuando": "2026-12-23T13:12:00-03:00",
      "texto": "Datos nuevos: Ventas de viviendas nuevas (nov) -11,1% mensual (562 mil)."
+    },
+    {
+     "cuando": "2026-12-23T15:12:00-03:00",
+     "texto": "Datos nuevos: Subasta de TIPS a 5 años (reapertura) 2,712% (rend. real); cobertura 2,62; Subasta de bono de tasa flotante (FRN) a 2 años (reapertura) cobertura 2,84; Subasta de FRN a 2 años (reapertura): cobertura 2,84."
     }
    ]
   },
