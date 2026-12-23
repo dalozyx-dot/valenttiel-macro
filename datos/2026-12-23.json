@@ -27,7 +27,7 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-23",
- "actualizado": "2026-12-23T13:12:00-03:00",
+ "actualizado": "2026-12-23T15:12:00-03:00",
  "titular": "PCE de noviembre: general +0,1% mensual (3,8% anual) y núcleo +0,2% (3,4% anual)",
  "bajada": "El PCE general quedó apenas arriba de lo previsto y el núcleo anual llegó a 3,4%, el nivel más alto desde noviembre de 2023. El PIB del 3T se confirmó en 4,3% y los bienes durables cayeron 1,6%, más de lo esperado. Las ventas de viviendas nuevas cayeron 11,1% en noviembre (562 mil), más que lo previsto (-5,9%).",
  "ideas": [
@@ -97,10 +97,26 @@
    "previsto": "-5,9% mensual",
    "anterior": "+14,2% (701 mil, primera estimación)",
    "sorpresa": "menor"
+  },
+  {
+   "nombre": "Subasta de TIPS a 5 años (reapertura)",
+   "nota": "Rendimiento real 2,712%, relación oferta/adjudicación 2,62 (TreasuryDirect). En la subasta anterior de este mismo bono, el 22/10/2026, fue 2,367% y 2,41. Se ofrecieron USD 24.000 millones frente a 26.000 millones.",
+   "salio": "2,712% (rend. real); cobertura 2,62",
+   "previsto": "s/d",
+   "anterior": "2,367%; cobertura 2,41 (22/10)",
+   "sorpresa": "sd"
+  },
+  {
+   "nombre": "Subasta de bono de tasa flotante (FRN) a 2 años (reapertura)",
+   "nota": "Relación oferta/adjudicación 2,84 por USD 28.000 millones (TreasuryDirect). En la subasta anterior, el 24/11/2026, fue 2,87.",
+   "salio": "cobertura 2,84",
+   "previsto": "s/d",
+   "anterior": "cobertura 2,87 (24/11)",
+   "sorpresa": "sd"
   }
  ],
  "mercado": [
-  "Todavía no tengo una referencia de mercado de un medio reconocido leída hoy. Las mediciones de activos con fuente de bolsa, cuando estén, aparecen en la sección de reacción."
+  "Todavía no tengo una referencia de mercado de un medio reconocido leída hoy. Las mediciones de activos con fuente de bolsa aparecen en la sección de reacción."
  ],
  "leccion": "El PCE (gasto de consumo personal) mide cuánto subieron los precios de lo que la gente efectivamente consume. La Fed lo prefiere al IPC porque se ajusta cuando los consumidores cambian lo que compran. Por eso, cuando sale, los mercados lo leen con mucha atención.",
  "agenda": [
@@ -161,6 +177,20 @@
    "salio": "-11,1% mensual (562 mil)"
   },
   {
+   "cuando": "2026-12-23T15:00:00-03:00",
+   "evento": "Subasta de TIPS a 5 años (reapertura)",
+   "impacto": "bajo",
+   "anterior": "2,367% (22/10)",
+   "salio": "2,712%; cobertura 2,62"
+  },
+  {
+   "cuando": "2026-12-23T15:00:00-03:00",
+   "evento": "Subasta de FRN a 2 años (reapertura)",
+   "impacto": "bajo",
+   "anterior": "cobertura 2,87 (24/11)",
+   "salio": "cobertura 2,84"
+  },
+  {
    "cuando": "2026-12-24T10:30:00-03:00",
    "evento": "Subsidios semanales por desempleo",
    "impacto": "medio",
@@ -178,7 +208,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | miércoles 23/12 — PCE de noviembre*\n\n⭐⭐⭐ *PCE general:* +0,1% mensual, 3,8% anual (previsto 0,0% y 3,7%)\n⭐⭐⭐ *PCE núcleo:* +0,2% mensual (en línea), 3,4% anual (previsto 3,3%; el más alto desde nov. 2023)\n⭐ Gastos personales +0,4% (previsto +0,3%); ingresos +0,3%\n⭐ PIB 3T: 4,3% anualizado (sin cambios)\n⭐⭐ Bienes durables: -1,6% (previsto -0,7%)\n\n⭐⭐ *Viviendas nuevas:* 562 mil, -11,1% mensual (previsto -5,9%); octubre se revisó a 632 mil\n\n👀 *Sigue:* mañana 10:30 subsidios por desempleo; la bolsa cierra temprano y el viernes hay feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | miércoles 23/12 — PCE de noviembre*\n\n⭐⭐⭐ *PCE general:* +0,1% mensual, 3,8% anual (previsto 0,0% y 3,7%)\n⭐⭐⭐ *PCE núcleo:* +0,2% mensual (en línea), 3,4% anual (previsto 3,3%; el más alto desde nov. 2023)\n⭐ Gastos personales +0,4% (previsto +0,3%); ingresos +0,3%\n⭐ PIB 3T: 4,3% anualizado (sin cambios)\n⭐⭐ Bienes durables: -1,6% (previsto -0,7%)\n\n⭐⭐ *Viviendas nuevas:* 562 mil, -11,1% mensual (previsto -5,9%); octubre se revisó a 632 mil\n\n⭐ *Subasta TIPS 5 años:* rendimiento real 2,712% y cobertura 2,62 (la anterior, 22/10: 2,367% y 2,41; fuente TreasuryDirect)\n⭐ *Subasta FRN 2 años:* cobertura 2,84 (anterior 2,87)\n\n👀 *Sigue:* mañana 10:30 subsidios por desempleo; la bolsa cierra temprano y el viernes hay feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "BEA: Personal Income and Outlays, noviembre 2026",
@@ -203,6 +233,10 @@
   {
    "nombre": "Census/HUD: ventas de viviendas nuevas, noviembre 2026",
    "url": "https://www.census.gov/construction/nrs/pdf/newressales.pdf"
+  },
+  {
+   "nombre": "TreasuryDirect: resultados de subastas",
+   "url": "https://www.treasurydirect.gov/auctions/auction-results/"
   }
  ],
  "mundo": [
@@ -678,6 +712,10 @@
   {
    "cuando": "2026-12-23T13:12:00-03:00",
    "texto": "Datos nuevos: Ventas de viviendas nuevas (nov) -11,1% mensual (562 mil)."
+  },
+  {
+   "cuando": "2026-12-23T15:12:00-03:00",
+   "texto": "Datos nuevos: Subasta de TIPS a 5 años (reapertura) 2,712% (rend. real); cobertura 2,62; Subasta de bono de tasa flotante (FRN) a 2 años (reapertura) cobertura 2,84; Subasta de FRN a 2 años (reapertura): cobertura 2,84."
   }
  ]
 }
