@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-23",
-   "actualizado": "2026-12-23T00:25:00-03:00",
-   "titular": "Hoy sale el PCE de noviembre, la inflación que prefiere la Fed, junto con el PIB del 3T y bienes durables",
+   "actualizado": "2026-12-23T11:15:00-03:00",
+   "titular": "PCE de noviembre: general +0,1% mensual (3,8% anual) y núcleo +0,2% (3,4% anual)",
    "novedades": [
     {
      "cuando": "2026-12-23T00:25:00-03:00",
      "texto": "Primer resumen del día: Hoy sale el PCE de noviembre, la inflación que prefiere la Fed, junto con el PIB del 3T y bienes durables"
+    },
+    {
+     "cuando": "2026-12-23T11:15:00-03:00",
+     "texto": "Datos nuevos: PCE general (nov) +0,1% mensual; 3,8% anual; PCE núcleo (nov) +0,2% mensual; 3,4% anual; Ingresos personales (nov) +0,3%; Gastos personales (nov) +0,4% y 2 más. Se midió cómo se movieron 3 activos tras PCE de noviembre."
     }
    ]
   },
