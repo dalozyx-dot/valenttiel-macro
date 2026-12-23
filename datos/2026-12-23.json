@@ -1,0 +1,177 @@
+{
+ "termometro": [
+  {
+   "factor": "Confianza (Conference Board)",
+   "dato": "92,2 (dic)",
+   "posicion": 25,
+   "texto": "Cayó 10,2 puntos y quedó muy por debajo de lo previsto (102,0 según Reuters). Un consumidor menos confiado suele gastar con más cautela; es un dato de encuesta, no de gasto efectivo."
+  },
+  {
+   "factor": "Confianza del consumidor",
+   "dato": "Michigan 56,4 (dic)",
+   "posicion": 35,
+   "texto": "Subió por segundo mes seguido (noviembre: 51,5), pero según la Universidad de Michigan sigue por debajo de febrero. Las expectativas de inflación a un año bajaron a 3,5% y a cinco años a 3,2%."
+  },
+  {
+   "factor": "Consumo",
+   "dato": "Ventas 0,0% (nov)",
+   "posicion": 50,
+   "texto": "Gasto sin cambios en el mes, en línea con lo previsto. Anual sube 6,2%, pero sin descontar inflación."
+  },
+  {
+   "factor": "Industria",
+   "dato": "Producción -0,1% (nov)",
+   "posicion": 40,
+   "texto": "La producción industrial bajó 0,1% tras caer 0,4% en octubre; manufactura -0,2%. Utilización de capacidad: 76,7%."
+  },
+  {
+   "factor": "Actividad (PMI)",
+   "dato": "PMI compuesto 51,3",
+   "posicion": 35,
+   "texto": "Según S&P Global, es el nivel más bajo en nueve meses (venía de 53,7). Sigue arriba de 50, o sea, expansión más lenta."
+  },
+  {
+   "factor": "Comercio",
+   "dato": "Déficit 149,5B",
+   "posicion": 60,
+   "texto": "El déficit de bienes creció 14.400 millones en un mes porque las importaciones subieron más que las exportaciones. Es un dato adelantado, que se revisa."
+  },
+  {
+   "factor": "Crecimiento",
+   "dato": "PIB 4,3% (3T)",
+   "posicion": 82,
+   "texto": "Dato del 25/11: muy por encima de lo previsto, aunque cubre de julio a septiembre."
+  },
+  {
+   "factor": "Empleo",
+   "dato": "Subsidios 181K",
+   "posicion": 80,
+   "texto": "Los pedidos de seguro de desempleo bajaron a 181K, con poca gente quedándose sin trabajo. El promedio de cuatro semanas, 187K, es menor al de la semana previa."
+  },
+  {
+   "factor": "Vivienda",
+   "dato": "Inicios 1,19M (nov)",
+   "posicion": 30,
+   "texto": "Los inicios cayeron 7,1% y los permisos 8,2%, ambos por debajo de lo previsto. Muestra una construcción más débil."
+  },
+  {
+   "factor": "Industria regional",
+   "dato": "Philly Fed 2,3",
+   "posicion": 30,
+   "texto": "Cayó de 6,3 a 2,3, muy por debajo de lo previsto. Sigue positivo: más empresas dicen que crece que que baja."
+  }
+ ],
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
+ "fecha": "2026-12-23",
+ "actualizado": "2026-12-23T00:25:00-03:00",
+ "titular": "Hoy sale el PCE de noviembre, la inflación que prefiere la Fed, junto con el PIB del 3T y bienes durables",
+ "bajada": "A las 10:30 (hora argentina) llegan el PCE y los ingresos y gastos personales, el PIB del 3T (tercera estimación) y bienes durables. A las 12:00, ventas de viviendas nuevas. Mañana jueves 24 salen los subsidios por desempleo y la bolsa cierra temprano; el viernes 25 hay feriado en EE.UU.",
+ "ideas": [
+  {
+   "titulo": "10:30: PCE de noviembre",
+   "texto": "Es la medida de inflación que sigue la Fed. Según el consenso que publica Zerohedge, se espera PCE general sin cambios en el mes (3,7% anual) y núcleo +0,2% (3,3% anual), frente a +0,3% de octubre."
+  },
+  {
+   "titulo": "10:30: PIB del 3T y bienes durables",
+   "texto": "Se espera que el PIB confirme 4,3% anualizado. En bienes durables se espera una baja de 0,7% tras +0,2% en octubre; sirve para ver si las empresas frenan pedidos."
+  },
+  {
+   "titulo": "12:00: viviendas nuevas, tras un salto de 14,2%",
+   "texto": "Se espera una caída de alrededor de 5,9% desde 701 mil unidades anualizadas. Es un dato volátil y se revisa."
+  }
+ ],
+ "datos": [],
+ "mercado": [
+  "La sesión de EE.UU. todavía no empezó, así que no hay movimientos de mercado para informar. Las referencias de la mañana se agregan cuando haya fuente citada."
+ ],
+ "leccion": "El PCE (gasto de consumo personal) mide cuánto subieron los precios de lo que la gente efectivamente consume. La Fed lo prefiere al IPC porque se ajusta cuando los consumidores cambian lo que compran. Por eso, cuando sale, los mercados lo leen con mucha atención.",
+ "agenda": [
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "Ingresos personales (noviembre)",
+   "impacto": "bajo",
+   "previsto": "+0,3%",
+   "anterior": "+0,7%"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "Gastos personales (noviembre)",
+   "impacto": "bajo",
+   "previsto": "+0,3%",
+   "anterior": "+0,3%"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "PCE general (noviembre)",
+   "impacto": "alto",
+   "previsto": "0,0% mensual; 3,7% anual",
+   "anterior": "+0,3% mensual; 3,8% anual"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "PCE núcleo (noviembre)",
+   "impacto": "alto",
+   "previsto": "+0,2% mensual; 3,3% anual",
+   "anterior": "+0,3% mensual; 3,3% anual"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "PIB del 3T, tercera estimación",
+   "impacto": "bajo",
+   "previsto": "4,3% anualizado",
+   "anterior": "4,3%"
+  },
+  {
+   "cuando": "2026-12-23T10:30:00-03:00",
+   "evento": "Bienes durables (noviembre, adelantado)",
+   "impacto": "medio",
+   "previsto": "-0,7%",
+   "anterior": "+0,2%"
+  },
+  {
+   "cuando": "2026-12-23T12:00:00-03:00",
+   "evento": "Ventas de viviendas nuevas (noviembre)",
+   "impacto": "medio",
+   "previsto": "-5,9% mensual",
+   "anterior": "+14,2% (701 mil)"
+  },
+  {
+   "cuando": "2026-12-24T10:30:00-03:00",
+   "evento": "Subsidios semanales por desempleo",
+   "impacto": "medio",
+   "previsto": "188K",
+   "anterior": "181K"
+  },
+  {
+   "cuando": "2026-12-24T15:00:00-03:00",
+   "evento": "Cierre anticipado de la bolsa de EE.UU. (Nochebuena)",
+   "impacto": "bajo"
+  },
+  {
+   "cuando": "2026-12-25T00:00:00-03:00",
+   "evento": "Feriado de Navidad: mercados de EE.UU. cerrados",
+   "impacto": "bajo"
+  }
+ ],
+ "mensaje": "📊 *EE.UU. | miércoles 23/12 — Día de PCE*\n\nHoy (hora argentina):\n\n⭐⭐⭐ 10:30 *PCE de noviembre*\nPrevisto: general 0,0% mensual (3,7% anual); núcleo +0,2% (3,3% anual). Anterior: +0,3%.\n⭐⭐ 10:30 *Bienes durables (nov)*\nPrevisto: -0,7%. Anterior: +0,2%.\n⭐ 10:30 PIB del 3T (tercera estimación)\nPrevisto: 4,3%. Anterior: 4,3%.\n⭐ 10:30 Ingresos y gastos personales\nPrevisto: +0,3% y +0,3%.\n⭐⭐ 12:00 *Ventas de viviendas nuevas (nov)*\nPrevisto: -5,9%. Anterior: +14,2%.\n\n👀 *Lo que viene:*\n⭐⭐ Jue 24, 10:30 Subsidios por desempleo (previsto 188K; anterior 181K)\n🎄 Jue 24 la bolsa cierra temprano (15:00) y vie 25 EE.UU. tiene feriado.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Zerohedge: calendario y consenso de la semana",
+   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
+  },
+  {
+   "nombre": "Investing.com: calendario económico",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "BEA: calendario de publicaciones",
+   "url": "https://www.bea.gov/news/schedule"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-12-23T00:25:00-03:00",
+   "texto": "Primer resumen del día: Hoy sale el PCE de noviembre, la inflación que prefiere la Fed, junto con el PIB del 3T y bienes durables"
+  }
+ ]
+}
