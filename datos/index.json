@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-24",
+   "actualizado": "2026-12-24T00:30:00-03:00",
+   "titular": "Nochebuena: día sin datos de EE.UU. y cierre anticipado de la bolsa; mañana feriado",
+   "novedades": [
+    {
+     "cuando": "2026-12-24T00:30:00-03:00",
+     "texto": "Primer resumen del día: Nochebuena: día sin datos de EE.UU. y cierre anticipado de la bolsa; mañana feriado"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-23",
    "actualizado": "2026-12-23T15:12:00-03:00",
    "titular": "PCE de noviembre: general +0,1% mensual (3,8% anual) y núcleo +0,2% (3,4% anual)",
