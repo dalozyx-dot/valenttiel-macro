@@ -27,7 +27,7 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-25",
- "actualizado": "2026-12-25T00:15:00-03:00",
+ "actualizado": "2026-12-25T08:15:00-03:00",
  "titular": "Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada",
  "bajada": "Hoy viernes 25/12 es feriado en EE.UU.: la bolsa no opera y no hay datos de importancia. Investing.com solo muestra la festividad y posiciones semanales de la CFTC. No pude confirmar en una fuente leída hoy las fechas ni los previstos de los datos de la semana que viene, así que no los incluyo.",
  "ideas": [
@@ -71,6 +71,22 @@
   {
    "cuando": "2026-12-25T00:15:00-03:00",
    "texto": "Primer resumen del día: Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada"
+  },
+  {
+   "cuando": "2026-12-25T08:15:00-03:00",
+   "texto": "Se actualizó la lectura del mercado."
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-25T08:30:00-03:00",
+   "pais": "JPY",
+   "evento": "Tokyo Core CPI y/y",
+   "salio": "3.1%",
+   "fuente": {
+    "nombre": "Jiji Press y Trading Economics (coinciden)",
+    "url": "https://jen.jiji.com/business/economy/2026122500393/"
+   }
   }
  ]
 }
