@@ -1,0 +1,76 @@
+{
+ "termometro": [
+  {
+   "factor": "Inflación (PCE)",
+   "dato": "General 3,8% / núcleo 3,4% anual",
+   "posicion": 65,
+   "texto": "El núcleo anual subió una décima y está en el nivel más alto desde 2023, aunque el mensual (+0,2%) vino en línea. Una inflación que no cede suele darle a la Fed motivos para seguir cautelosa."
+  },
+  {
+   "factor": "Consumo",
+   "dato": "Gastos +0,4% (nov)",
+   "posicion": 60,
+   "texto": "El gasto nominal superó lo previsto (+0,3%) y los ingresos subieron 0,3%. El consumo se mantiene firme."
+  },
+  {
+   "factor": "Inversión en equipos",
+   "dato": "Bienes durables -1,6% (nov)",
+   "posicion": 35,
+   "texto": "Cayó más de lo esperado tras cinco subas. Es un dato volátil, muy influido por aeronaves."
+  },
+  {
+   "factor": "Vivienda",
+   "dato": "Ventas nuevas 562 mil (-11,1% mensual)",
+   "posicion": 35,
+   "texto": "Las ventas cayeron más de lo previsto y la oferta equivale a 10,1 meses de ventas, frente a 8,9 en octubre (Census). Es un dato volátil y octubre se revisó a la baja (de 701 mil a 632 mil)."
+  }
+ ],
+ "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
+ "fecha": "2026-12-25",
+ "actualizado": "2026-12-25T00:15:00-03:00",
+ "titular": "Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada",
+ "bajada": "Hoy viernes 25/12 es feriado en EE.UU.: la bolsa no opera y no hay datos de importancia. Investing.com solo muestra la festividad y posiciones semanales de la CFTC. No pude confirmar en una fuente leída hoy las fechas ni los previstos de los datos de la semana que viene, así que no los incluyo.",
+ "ideas": [
+  {
+   "titulo": "Mercados cerrados",
+   "texto": "Con la bolsa de EE.UU. cerrada por Navidad no hay precios ni datos nuevos. Es un buen día para repasar tu plan y los niveles que viste esta semana."
+  },
+  {
+   "titulo": "Posiciones de la CFTC",
+   "texto": "Investing.com lista las posiciones netas especulativas (S&P 500: -46,2K; Nasdaq 100: 22,3K; oro: 168,6K; petróleo: 28,8K). Muestran cómo están posicionados los grandes jugadores; son datos de la semana previa."
+  },
+  {
+   "titulo": "Preparar la semana corta",
+   "texto": "Según el calendario de la Fed, las minutas de la reunión del 8 y 9/12 se publican normalmente tres semanas después, alrededor del 30/12. Es una estimación mía, no una fecha confirmada: verificala antes de operar."
+  }
+ ],
+ "datos": [],
+ "mercado": [
+  "La sesión todavía no empezó: los mercados de EE.UU. están cerrados por Navidad. No hay una referencia de mercado de un medio reconocido leída hoy."
+ ],
+ "leccion": "Un feriado también es información: sin volumen ni datos, los precios casi no se mueven. Usar los días cerrados para revisar operaciones pasadas y preparar escenarios ayuda más que forzar una entrada.",
+ "agenda": [
+  {
+   "cuando": "2026-12-25T00:00:00-03:00",
+   "evento": "Navidad: feriado en EE.UU., mercados cerrados",
+   "impacto": "bajo"
+  }
+ ],
+ "mensaje": "📅 *EE.UU. | viernes 25/12 — Navidad*\n\n⭐ Feriado en EE.UU.: mercados cerrados y sin datos.\n\n👀 *Sigue:* la agenda de la semana que viene se confirma en próximos resúmenes. Las minutas de la Fed del 8-9/12 saldrían cerca del 30/12 (estimado, sin confirmar).\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "fuentes": [
+  {
+   "nombre": "Investing.com: calendario económico",
+   "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "Reserva Federal: calendario FOMC",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "novedades": [
+  {
+   "cuando": "2026-12-25T00:15:00-03:00",
+   "texto": "Primer resumen del día: Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada"
+  }
+ ]
+}

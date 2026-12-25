@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-25",
+   "actualizado": "2026-12-25T00:15:00-03:00",
+   "titular": "Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada",
+   "novedades": [
+    {
+     "cuando": "2026-12-25T00:15:00-03:00",
+     "texto": "Primer resumen del día: Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-24",
    "actualizado": "2026-12-24T00:30:00-03:00",
    "titular": "Nochebuena: día sin datos de EE.UU. y cierre anticipado de la bolsa; mañana feriado",
