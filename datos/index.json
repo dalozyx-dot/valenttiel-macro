@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-26",
+   "actualizado": "2026-12-26T00:20:00-03:00",
+   "titular": "Sábado sin mercados: la semana trae las minutas de la Fed (miércoles 30/12) y los subsidios por desempleo (jueves 31/12)",
+   "novedades": [
+    {
+     "cuando": "2026-12-26T00:20:00-03:00",
+     "texto": "Primer resumen del día: Sábado sin mercados: la semana trae las minutas de la Fed (miércoles 30/12) y los subsidios por desempleo (jueves 31/12)"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-25",
    "actualizado": "2026-12-25T08:15:00-03:00",
    "titular": "Navidad: mercados de EE.UU. cerrados y sin datos; la agenda de la semana que viene todavía no está confirmada",
