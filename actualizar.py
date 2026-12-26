@@ -130,6 +130,9 @@ def publicar(ruta):
     destino = DATOS / r.name
     viejo = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else None
     nuevo = json.loads(r.read_text(encoding="utf-8"))
+    ahora = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3)))
+    if con_zona(nuevo["actualizado"]) > ahora:  # la hora la pone el reloj, nunca una hora que todavía no llegó
+        nuevo["actualizado"] = ahora.isoformat(timespec="seconds")
     propia = nuevo.pop("novedad", None)  # línea opcional escrita a mano para el historial
     if viejo and con_zona(nuevo["actualizado"]) < con_zona(viejo["actualizado"]):
         sys.exit("El borrador es más viejo que lo publicado. No se publicó nada.")
