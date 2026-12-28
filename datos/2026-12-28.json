@@ -27,13 +27,13 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T00:06:16-03:00",
- "titular": "Lunes de semana corta: hoy el dato es la balanza comercial; el miércoles salen las minutas de la Fed",
- "bajada": "Hoy lunes 28/12 se esperan pocos datos en EE.UU.: balanza comercial de bienes e inventarios mayoristas a las 10:30 (hora argentina) y subastas del Tesoro. El evento clave de la semana son las minutas de la Fed del miércoles a las 16:00; el viernes 1/1 es feriado.",
+ "actualizado": "2026-12-28T11:06:07-03:00",
+ "titular": "El déficit comercial de bienes de noviembre fue de 162,7 mil M USD, más amplio que lo previsto; los inventarios mayoristas subieron 0,2%",
+ "bajada": "Census informó hoy a las 10:30 (hora argentina) el adelanto de noviembre: el déficit de bienes subió a 162,7 mil M USD desde 149,7 en octubre, con exportaciones a la baja e importaciones al alza. Los inventarios mayoristas crecieron 0,2%. Sigue la subasta a 5 años (15:00) y el miércoles, las minutas de la Fed.",
  "ideas": [
   {
-   "titulo": "Hoy: datos de poco impacto (★)",
-   "texto": "A las 10:30 salen la balanza comercial de bienes (previsto -145,8 mil M USD, anterior -149,7) y los inventarios mayoristas (previsto 0,5%, anterior 1%) (Finviz). Suelen mover poco el mercado."
+   "titulo": "Balanza comercial de bienes (★)",
+   "texto": "El déficit fue de 162,7 mil M USD, frente a -145,8 previsto (Finviz) y -149,7 anterior (Census). Census indica que las exportaciones bajaron y las importaciones subieron. Es un adelanto y se revisa."
   },
   {
    "titulo": "Minutas de la Fed (★★★)",
@@ -44,9 +44,26 @@
    "texto": "Entre fin de año y el feriado del 1/1, el volumen suele ser bajo y los movimientos erráticos. Buen momento para revisar tu plan y tu gestión de riesgo."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Balanza comercial de bienes, adelanto (nov)",
+   "nota": "Déficit más amplio que lo previsto. Anterior: dato revisado por Census.",
+   "salio": "-162,7 mil M USD",
+   "previsto": "-145,8 mil M USD",
+   "anterior": "-149,7 mil M USD",
+   "sorpresa": "menor"
+  },
+  {
+   "nombre": "Inventarios mayoristas m/m, adelanto (nov)",
+   "nota": "Anterior revisado por Census de 1% a 1,1%.",
+   "salio": "0,2%",
+   "previsto": "0,5%",
+   "anterior": "1,1%",
+   "sorpresa": "menor"
+  }
+ ],
  "mercado": [
-  "La sesión todavía no empezó: no hay una referencia de mercado de un medio reconocido leída hoy."
+  "Todavía no hay una referencia de mercado de un medio reconocido leída hoy, por eso no se publican movimientos. Las semanas de fin de año suelen tener poco volumen."
  ],
  "leccion": "Cuando el volumen es bajo, un mismo dato puede mover el precio más de lo normal. Reducir el tamaño de las posiciones y no forzar entradas es parte de una buena gestión del riesgo.",
  "agenda": [
@@ -55,14 +72,16 @@
    "evento": "Balanza comercial de bienes, adelanto (nov)",
    "previsto": "-145,8 mil M USD",
    "anterior": "-149,7 mil M USD",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "-162,7 mil M USD"
   },
   {
    "cuando": "2026-12-28T10:30:00-03:00",
    "evento": "Inventarios mayoristas m/m, adelanto (nov)",
    "previsto": "0,5%",
-   "anterior": "1%",
-   "impacto": "bajo"
+   "anterior": "1,1%",
+   "impacto": "bajo",
+   "salio": "0,2%"
   },
   {
    "cuando": "2026-12-28T12:30:00-03:00",
@@ -114,8 +133,12 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📅 *EE.UU. | lunes 28/12*\n\nHoy:\n⭐ 10:30 (Arg): balanza comercial de bienes (prev. -145,8 mil M USD, ant. -149,7)\n⭐ 10:30: inventarios mayoristas (prev. 0,5%, ant. 1%)\n⭐ 15:00: subasta de notas a 5 años\n\nEsta semana:\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a (prev. 2,4%, ant. 2,6%)\n⭐ Mié 30/12, 11:45: PMI de Chicago (prev. 56,6, ant. 57,4)\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed (reunión 8-9/12)\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo (prev. 185 mil, ant. 181 mil)\n⭐ Vie 1/1: feriado en EE.UU.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | lunes 28/12, datos de las 10:30 (Arg)*\n\n⭐ Balanza comercial de bienes (nov, adelanto): -162,7 mil M USD (prev. -145,8, ant. -149,7). Déficit más amplio que lo previsto.\n⭐ Inventarios mayoristas (nov, adelanto): 0,2% (prev. 0,5%, ant. 1,1%).\n\nSigue:\n⭐ 15:00: subasta de notas a 5 años\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "Census: indicadores económicos (adelantos de noviembre)",
+   "url": "https://www.census.gov/economic-indicators/"
+  },
   {
    "nombre": "Finviz: calendario económico",
    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
@@ -133,6 +156,10 @@
   {
    "cuando": "2026-12-28T00:06:16-03:00",
    "texto": "Primer resumen del día: Lunes de semana corta: hoy el dato es la balanza comercial; el miércoles salen las minutas de la Fed"
+  },
+  {
+   "cuando": "2026-12-28T11:06:07-03:00",
+   "texto": "Datos nuevos: Balanza comercial de bienes, adelanto (nov) -162,7 mil M USD; Inventarios mayoristas m/m, adelanto (nov) 0,2%."
   }
  ]
 }
