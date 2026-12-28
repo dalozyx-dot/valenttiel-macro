@@ -4,6 +4,7 @@ Uso:
   python3 actualizar.py                     rehace el índice
   python3 actualizar.py --revisar X.json    solo valida un borrador
   python3 actualizar.py --publicar X.json   lo valida, lo copia a datos/ y lo sube
+  python3 actualizar.py --dichos X.json     suma resúmenes de discursos: {"dichos": [...], "vistos": ["url sin interés de mercado"]}
   python3 actualizar.py --revisado          no hay novedades: deja la hora de la revisión y refresca el calendario
 Si algo está mal, no toca nada y explica qué corregir."""
 import datetime as dt
@@ -35,17 +36,8 @@ def con_zona(s):
     return t
 
 
-def revisar(ruta):
-    e, d = [], json.loads(ruta.read_text(encoding="utf-8"))
-    for k in TEXTOS:
-        if not isinstance(d.get(k), str) or not d[k].strip():
-            e.append(f"falta '{k}'")
-    for k, campos in LISTAS.items():
-        if not isinstance(d.get(k), list) or (not d[k] and k != "datos"):  # la previa de las 00:05 todavía no tiene datos
-            e.append(f"'{k}' tiene que ser una lista con algo adentro")
-            continue
-        for i, x in enumerate(d[k]):
-            e += [f"{k}[{i}]: falta '{c}'" for c in campos if x.get(c) in (None, "")]
+def revisar_opcionales(d):
+    e = []
     for k, campos in OPCIONALES.items():
         if k not in d:
             continue
@@ -66,6 +58,21 @@ def revisar(ruta):
                 e.append(f"dichos[{i}]: impacto tiene que ser alto, medio o bajo")
             if k == "dichos" and len(str(x.get("cita", "")).split()) > 30:
                 e.append(f"dichos[{i}]: la cita textual no puede pasar de 30 palabras")
+    return e
+
+
+def revisar(ruta):
+    e, d = [], json.loads(ruta.read_text(encoding="utf-8"))
+    for k in TEXTOS:
+        if not isinstance(d.get(k), str) or not d[k].strip():
+            e.append(f"falta '{k}'")
+    for k, campos in LISTAS.items():
+        if not isinstance(d.get(k), list) or (not d[k] and k != "datos"):  # la previa de las 00:05 todavía no tiene datos
+            e.append(f"'{k}' tiene que ser una lista con algo adentro")
+            continue
+        for i, x in enumerate(d[k]):
+            e += [f"{k}[{i}]: falta '{c}'" for c in campos if x.get(c) in (None, "")]
+    e += revisar_opcionales(d)
     if not isinstance(d.get("mercado"), list):
         e.append("'mercado' tiene que ser una lista de textos")
     if e:
@@ -149,11 +156,44 @@ def publicar(ruta):
     else:
         nuevo["novedades"] = (viejo or {}).get("novedades", []) + [{"cuando": nuevo["actualizado"], "texto": propia or novedad(viejo, nuevo)}]
     destino.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    guardar_dichos(nuevo.get("dichos", []))
     indice()
     mundo()
     marcar()
     subir(f"Resumen {r.stem}")
     print("Publicado. La página tarda uno o dos minutos en mostrarlo.")
+
+
+def guardar_dichos(nuevos, vistos=()):
+    """Archivo corrido de declaraciones: la web muestra las últimas aunque hoy no haya hablado nadie."""
+    ruta = DATOS / "dichos.json"
+    d = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {"dichos": [], "vistos": []}
+    antes = json.dumps(d)
+    for x in nuevos:  # si ya estaba, gana la versión nueva
+        d["dichos"] = [y for y in d["dichos"] if y["fuente"]["url"] != x["fuente"]["url"] and (y["quien"], y["cuando"]) != (x["quien"], x["cuando"])] + [x]
+    d["dichos"] = sorted(d["dichos"], key=lambda x: con_zona(x["cuando"]), reverse=True)[:40]
+    d["vistos"] = (d["vistos"] + [u for u in vistos if u not in d["vistos"]])[-200:]
+    if json.dumps(d) != antes:
+        d["actualizado"] = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).isoformat(timespec="seconds")
+        ruta.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def dichos(ruta):
+    d = json.loads(pathlib.Path(ruta).read_text(encoding="utf-8"))
+    e = revisar_opcionales({"dichos": d.get("dichos", [])})
+    ahora = dt.datetime.now(dt.timezone.utc)
+    vistos = d.get("vistos", [])
+    if not isinstance(vistos, list) or not all(isinstance(u, str) and u.startswith("https://") for u in vistos):
+        e.append("'vistos' tiene que ser una lista de enlaces https")
+    if not e:
+        e = [f"dichos[{i}]: la fecha todavía no llegó" for i, x in enumerate(d.get("dichos", [])) if con_zona(x["cuando"]) > ahora]
+    if e:
+        print(*e, sep="\n  - ")
+        sys.exit("Hay errores. No se publicó nada.")
+    guardar_dichos(d.get("dichos", []), vistos)
+    marcar()
+    subir("Lo que dicen: " + (", ".join(x["quien"] for x in d.get("dichos", [])) or "sin novedades"))
+    print("Publicado.")
 
 
 def marcar():
@@ -233,6 +273,8 @@ elif len(sys.argv) == 3 and sys.argv[1] == "--revisar":
     print("Borrador correcto:", borrador(sys.argv[2]).name)
 elif len(sys.argv) == 3 and sys.argv[1] == "--publicar":
     publicar(sys.argv[2])
+elif len(sys.argv) == 3 and sys.argv[1] == "--dichos":
+    dichos(sys.argv[2])
 elif sys.argv[1:] == ["--revisado"]:
     mundo()
     marcar()

@@ -1,0 +1,107 @@
+{
+ "dichos": [
+  {
+   "quien": "Junta del Banco de Japón",
+   "cargo": "Resumen de opiniones de la reunión del 17 y 18/12",
+   "cuando": "2026-12-27T20:50:00-03:00",
+   "dijo": "La postura general es seguir subiendo la tasa y ajustar el estímulo según la economía, los precios y las condiciones financieras. Varias opiniones pidieron subir en esa reunión, una de ellas 0,25 puntos; otras prefirieron mantener y esperar. También preocupa que la debilidad del yen empuje los precios.",
+   "cita": "the yen has been under downward pressure",
+   "tema": "Tasas",
+   "porque": "Muestra cuánto apoyo hay para nuevas subas en Japón, un tema que mueve al yen.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Banco de Japón",
+    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+   }
+  },
+  {
+   "quien": "Isabel Schnabel",
+   "cargo": "Miembro del Comité Ejecutivo del BCE, hasta el 3/1",
+   "cuando": "2026-12-24T04:00:00-03:00",
+   "dijo": "Dijo que le preocupa una inflación cercana al 4 %, casi el doble de la meta. Sobre una suba en marzo, respondió que se decidirá con los datos de ese momento, en especial los precios de servicios y los acuerdos salariales. Por ahora ve pocos efectos por el lado de los salarios.",
+   "cita": "Almost 4% is almost twice our target.",
+   "tema": "Tasas",
+   "porque": "Marca qué va a mirar el BCE antes de decidir si vuelve a subir la tasa.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "BCE (entrevista con Frankfurter Allgemeine Zeitung)",
+    "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+   }
+  },
+  {
+   "quien": "Kazuo Ueda",
+   "cargo": "Gobernador del Banco de Japón",
+   "cuando": "2026-12-24T00:47:00-03:00",
+   "dijo": "En un discurso sobre inteligencia artificial, repitió que el banco seguirá subiendo la tasa y ajustando el estímulo según la actividad, los precios y las condiciones financieras. Señaló que lo que pase con la IA es uno de los factores importantes a seguir.",
+   "cita": "it will raise the policy interest rate and adjust the degree of monetary accommodation",
+   "tema": "Tasas",
+   "porque": "Confirma que Japón mantiene el rumbo de subas, sin dar fechas.",
+   "impacto": "medio",
+   "fuente": {
+    "nombre": "Banco de Japón (discurso en Keidanren)",
+    "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+   }
+  },
+  {
+   "quien": "Catherine L. Mann",
+   "cargo": "Miembro del Comité de Política Monetaria del Banco de Inglaterra",
+   "cuando": "2026-12-18T07:00:00-03:00",
+   "dijo": "Explicó por qué votó distinto a la mayoría: en noviembre quiso subir 0,50 puntos y en diciembre otros 0,25, cuando el comité mantuvo la tasa en 4 %. Ve riesgo de que la inflación supere lo proyectado y prefiere actuar antes y con una señal clara.",
+   "cita": "policy must be activist",
+   "tema": "Tasas",
+   "porque": "Es una de las voces a favor de subir más: muestra que el comité está dividido, algo que mueve a la libra.",
+   "impacto": "medio",
+   "fuente": {
+    "nombre": "Banco de Inglaterra",
+    "url": "https://www.bankofengland.co.uk/speech/2026/december/five-reasons-for-50-speech-by-catherine-l-mann"
+   }
+  },
+  {
+   "quien": "Scott Bessent",
+   "cargo": "Secretario del Tesoro de EE.UU.",
+   "cuando": "2026-12-17T00:45:00-03:00",
+   "dijo": "En un evento en Miami el miércoles 16/12, dijo que espera que la Fed no endurezca en exceso, porque autos, vivienda y otros sectores sensibles a las tasas muestran señales de desaceleración, y que la Fed mira demasiado el pasado. Atribuyó la reciente caída de las acciones en parte al temor a más alzas de tasas y en parte a la victoria demócrata en las elecciones de medio término.",
+   "cita": "I hope the Fed doesn't over-tighten",
+   "tema": "Tasas",
+   "porque": "Son críticas de un funcionario del gobierno a la política de la Fed, que subió tasas el 9/12 y proyecta más alzas en 2027.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Bloomberg vía The Spokesman-Review (16/12, 19:45 hora del Pacífico)",
+    "url": "https://www.spokesman.com/stories/2026/dec/16/bessent-says-fed-looking-backwards-signals-its-hit/"
+   }
+  },
+  {
+   "quien": "Michelle Bowman",
+   "cargo": "Vicepresidenta de Supervisión de la Fed",
+   "cuando": "2026-12-16T11:00:00-03:00",
+   "dijo": "Respaldó la suba de tasas del 9/12 y dijo que bajar la inflación sigue siendo su prioridad. Afirmó que la política monetaria no está en un rumbo preestablecido y que ajustará su visión según las condiciones; estima que la inflación subyacente PCE fue 3,4% en noviembre.",
+   "cita": "It is important to remember that monetary policy is not on a preset course.",
+   "tema": "Tasas",
+   "porque": "Indica que la Fed deja abierta la puerta tanto a más subas como a una pausa, según los datos.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Reserva Federal (discurso de Bowman, Yale CEO Summit)",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+   }
+  },
+  {
+   "quien": "John Williams",
+   "cargo": "Presidente de la Fed de Nueva York",
+   "cuando": "2026-12-15T15:15:00-03:00",
+   "dijo": "Dijo que probablemente haga falta algo más de ajuste de la política monetaria el año próximo y que la inflación está muy alta. Describió una economía de \"dos velocidades\", con el boom de la IA empujando el gasto, y proyectó una inflación de vuelta al 2% hacia 2029. No precisó cuándo ni cuánto.",
+   "cita": "some further tightening of the stance of policy will likely be appropriate next year",
+   "tema": "Tasas",
+   "porque": "Marca el tono de la Fed después de la suba del 9/12; la próxima reunión es el 26-27 de enero.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+   }
+  }
+ ],
+ "vistos": [
+  "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+ ],
+ "actualizado": "2026-12-28T19:59:55-03:00"
+}
