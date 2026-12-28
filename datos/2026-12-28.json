@@ -27,21 +27,21 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T11:06:07-03:00",
- "titular": "El déficit comercial de bienes de noviembre fue de 162,7 mil M USD, más amplio que lo previsto; los inventarios mayoristas subieron 0,2%",
- "bajada": "Census informó hoy a las 10:30 (hora argentina) el adelanto de noviembre: el déficit de bienes subió a 162,7 mil M USD desde 149,7 en octubre, con exportaciones a la baja e importaciones al alza. Los inventarios mayoristas crecieron 0,2%. Sigue la subasta a 5 años (15:00) y el miércoles, las minutas de la Fed.",
+ "actualizado": "2026-12-28T13:06:00-03:00",
+ "titular": "El índice manufacturero de la Fed de Dallas cayó a -1,9 en diciembre, el déficit comercial de bienes fue de 162,7 mil M USD",
+ "bajada": "La Fed de Dallas informó hoy a las 12:30 (hora argentina) que su índice de actividad general pasó de 6,8 a -1,9, aunque la producción subió a 20,2. A las 10:30 Census había informado un déficit de bienes de 162,7 mil M USD. Sigue la subasta a 5 años (15:00) y el miércoles, las minutas de la Fed.",
  "ideas": [
   {
    "titulo": "Balanza comercial de bienes (★)",
    "texto": "El déficit fue de 162,7 mil M USD, frente a -145,8 previsto (Finviz) y -149,7 anterior (Census). Census indica que las exportaciones bajaron y las importaciones subieron. Es un adelanto y se revisa."
   },
   {
-   "titulo": "Minutas de la Fed (★★★)",
-   "texto": "El miércoles 30/12 a las 16:00 se publican las minutas de la reunión del 8 y 9/12 (federalreserve.gov). Muestran cómo discutió el comité la tasa y los próximos pasos."
+   "titulo": "Fed de Dallas: índice general negativo (★)",
+   "texto": "El índice cayó a -1,9 desde 6,8, pero la producción subió a 20,2 desde 4,4 (Dallas Fed). Es una encuesta regional de Texas con 62 respuestas: mirala como una pieza más, no como el panorama completo."
   },
   {
-   "titulo": "Semana corta, poco volumen",
-   "texto": "Entre fin de año y el feriado del 1/1, el volumen suele ser bajo y los movimientos erráticos. Buen momento para revisar tu plan y tu gestión de riesgo."
+   "titulo": "Minutas de la Fed (★★★)",
+   "texto": "El miércoles 30/12 a las 16:00 se publican las minutas de la reunión del 8 y 9/12 (federalreserve.gov). Muestran cómo discutió el comité la tasa y los próximos pasos."
   }
  ],
  "datos": [
@@ -60,6 +60,14 @@
    "previsto": "0,5%",
    "anterior": "1,1%",
    "sorpresa": "menor"
+  },
+  {
+   "nombre": "Índice manufacturero de la Fed de Dallas (dic)",
+   "nota": "Índice de actividad general de Texas. Sin previsto publicado en la fuente oficial. La producción subió a 20,2 desde 4,4.",
+   "salio": "-1,9",
+   "previsto": "s/d",
+   "anterior": "6,8",
+   "sorpresa": "sd"
   }
  ],
  "mercado": [
@@ -87,7 +95,8 @@
    "cuando": "2026-12-28T12:30:00-03:00",
    "evento": "Índice manufacturero de la Fed de Dallas (dic)",
    "anterior": "6,8",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "-1,9"
   },
   {
    "cuando": "2026-12-28T15:00:00-03:00",
@@ -133,11 +142,15 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | lunes 28/12, datos de las 10:30 (Arg)*\n\n⭐ Balanza comercial de bienes (nov, adelanto): -162,7 mil M USD (prev. -145,8, ant. -149,7). Déficit más amplio que lo previsto.\n⭐ Inventarios mayoristas (nov, adelanto): 0,2% (prev. 0,5%, ant. 1,1%).\n\nSigue:\n⭐ 15:00: subasta de notas a 5 años\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | lunes 28/12, datos de las 10:30 (Arg)*\n\n⭐ Balanza comercial de bienes (nov, adelanto): -162,7 mil M USD (prev. -145,8, ant. -149,7). Déficit más amplio que lo previsto.\n⭐ Inventarios mayoristas (nov, adelanto): 0,2% (prev. 0,5%, ant. 1,1%).\n⭐ Índice manufacturero Fed de Dallas (dic, 12:30): -1,9 (ant. 6,8). La producción subió a 20,2.\n\nSigue:\n⭐ 15:00: subasta de notas a 5 años\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Census: indicadores económicos (adelantos de noviembre)",
    "url": "https://www.census.gov/economic-indicators/"
+  },
+  {
+   "nombre": "Fed de Dallas: Texas Manufacturing Outlook Survey, diciembre 2026",
+   "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612"
   },
   {
    "nombre": "Finviz: calendario económico",
@@ -152,6 +165,567 @@
    "url": "https://es.investing.com/economic-calendar"
   }
  ],
+ "tasa10": {
+  "fecha": "2026-12-24",
+  "valor": 5.04,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "Balanza comercial de bienes",
+  "cuando": "2026-12-28T10:30:00-03:00",
+  "medido": "2026-12-28T13:06:03-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": -0.244,
+    "r30": 0.096,
+    "normal30": 0.127,
+    "serie": [
+     [
+      -120,
+      0.245
+     ],
+     [
+      -115,
+      0.245
+     ],
+     [
+      -110,
+      0.243
+     ],
+     [
+      -105,
+      0.209
+     ],
+     [
+      -100,
+      0.242
+     ],
+     [
+      -95,
+      0.234
+     ],
+     [
+      -90,
+      0.225
+     ],
+     [
+      -85,
+      0.289
+     ],
+     [
+      -80,
+      0.237
+     ],
+     [
+      -75,
+      0.194
+     ],
+     [
+      -70,
+      0.107
+     ],
+     [
+      -65,
+      0.144
+     ],
+     [
+      -60,
+      0.146
+     ],
+     [
+      -55,
+      0.186
+     ],
+     [
+      -50,
+      0.121
+     ],
+     [
+      -45,
+      0.127
+     ],
+     [
+      -40,
+      0.084
+     ],
+     [
+      -35,
+      0.218
+     ],
+     [
+      -30,
+      0.268
+     ],
+     [
+      -25,
+      0.197
+     ],
+     [
+      -20,
+      0.066
+     ],
+     [
+      -15,
+      0.088
+     ],
+     [
+      -10,
+      0.088
+     ],
+     [
+      -5,
+      0.022
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      -0.015
+     ],
+     [
+      10,
+      0.117
+     ],
+     [
+      15,
+      0.112
+     ],
+     [
+      20,
+      0.019
+     ],
+     [
+      25,
+      0.067
+     ],
+     [
+      30,
+      0.093
+     ],
+     [
+      35,
+      0.234
+     ],
+     [
+      40,
+      0.139
+     ],
+     [
+      45,
+      0.212
+     ],
+     [
+      50,
+      0.237
+     ],
+     [
+      55,
+      0.17
+     ],
+     [
+      60,
+      0.113
+     ],
+     [
+      65,
+      -0.011
+     ],
+     [
+      70,
+      -0.056
+     ],
+     [
+      75,
+      -0.098
+     ],
+     [
+      80,
+      -0.086
+     ],
+     [
+      85,
+      -0.086
+     ],
+     [
+      90,
+      -0.036
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": 0.433,
+    "r30": 0.179,
+    "normal30": 0.38,
+    "serie": [
+     [
+      -120,
+      -0.431
+     ],
+     [
+      -115,
+      -0.382
+     ],
+     [
+      -110,
+      -0.488
+     ],
+     [
+      -105,
+      -0.493
+     ],
+     [
+      -100,
+      -0.582
+     ],
+     [
+      -95,
+      -0.784
+     ],
+     [
+      -90,
+      -0.805
+     ],
+     [
+      -85,
+      -0.794
+     ],
+     [
+      -80,
+      -0.699
+     ],
+     [
+      -75,
+      -0.669
+     ],
+     [
+      -70,
+      -0.804
+     ],
+     [
+      -65,
+      -0.766
+     ],
+     [
+      -60,
+      -0.737
+     ],
+     [
+      -55,
+      -0.523
+     ],
+     [
+      -50,
+      -0.365
+     ],
+     [
+      -45,
+      -0.433
+     ],
+     [
+      -40,
+      -0.478
+     ],
+     [
+      -35,
+      -0.417
+     ],
+     [
+      -30,
+      -0.444
+     ],
+     [
+      -25,
+      -0.419
+     ],
+     [
+      -20,
+      -0.419
+     ],
+     [
+      -15,
+      -0.426
+     ],
+     [
+      -10,
+      -0.301
+     ],
+     [
+      -5,
+      0.194
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      0.256
+     ],
+     [
+      10,
+      0.749
+     ],
+     [
+      15,
+      0.684
+     ],
+     [
+      20,
+      0.094
+     ],
+     [
+      25,
+      0.258
+     ],
+     [
+      30,
+      0.19
+     ],
+     [
+      35,
+      0.134
+     ],
+     [
+      40,
+      0.154
+     ],
+     [
+      45,
+      0.161
+     ],
+     [
+      50,
+      -0.114
+     ],
+     [
+      55,
+      -0.219
+     ],
+     [
+      60,
+      -0.219
+     ],
+     [
+      65,
+      0.079
+     ],
+     [
+      70,
+      -0.326
+     ],
+     [
+      75,
+      0.039
+     ],
+     [
+      80,
+      -0.083
+     ],
+     [
+      85,
+      -0.149
+     ],
+     [
+      90,
+      -0.027
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": 0.176,
+    "r30": 0.225,
+    "normal30": 0.394,
+    "serie": [
+     [
+      -120,
+      -0.176
+     ],
+     [
+      -115,
+      -0.099
+     ],
+     [
+      -110,
+      -0.15
+     ],
+     [
+      -105,
+      -0.195
+     ],
+     [
+      -100,
+      -0.382
+     ],
+     [
+      -95,
+      -0.696
+     ],
+     [
+      -90,
+      -0.722
+     ],
+     [
+      -85,
+      -0.623
+     ],
+     [
+      -80,
+      -0.423
+     ],
+     [
+      -75,
+      -0.404
+     ],
+     [
+      -70,
+      -0.534
+     ],
+     [
+      -65,
+      -0.534
+     ],
+     [
+      -60,
+      -0.556
+     ],
+     [
+      -55,
+      -0.341
+     ],
+     [
+      -50,
+      -0.242
+     ],
+     [
+      -45,
+      -0.365
+     ],
+     [
+      -40,
+      -0.337
+     ],
+     [
+      -35,
+      -0.249
+     ],
+     [
+      -30,
+      -0.298
+     ],
+     [
+      -25,
+      -0.253
+     ],
+     [
+      -20,
+      -0.182
+     ],
+     [
+      -15,
+      -0.111
+     ],
+     [
+      -10,
+      -0.059
+     ],
+     [
+      -5,
+      0.176
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      0.119
+     ],
+     [
+      10,
+      0.796
+     ],
+     [
+      15,
+      0.603
+     ],
+     [
+      20,
+      0.092
+     ],
+     [
+      25,
+      0.263
+     ],
+     [
+      30,
+      0.211
+     ],
+     [
+      35,
+      0.201
+     ],
+     [
+      40,
+      0.241
+     ],
+     [
+      45,
+      0.242
+     ],
+     [
+      50,
+      -0.075
+     ],
+     [
+      55,
+      -0.127
+     ],
+     [
+      60,
+      -0.192
+     ],
+     [
+      65,
+      0.118
+     ],
+     [
+      70,
+      -0.33
+     ],
+     [
+      75,
+      -0.046
+     ],
+     [
+      80,
+      -0.159
+     ],
+     [
+      85,
+      -0.118
+     ],
+     [
+      90,
+      -0.02
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ },
  "novedades": [
   {
    "cuando": "2026-12-28T00:06:16-03:00",
@@ -160,6 +734,10 @@
   {
    "cuando": "2026-12-28T11:06:07-03:00",
    "texto": "Datos nuevos: Balanza comercial de bienes, adelanto (nov) -162,7 mil M USD; Inventarios mayoristas m/m, adelanto (nov) 0,2%."
+  },
+  {
+   "cuando": "2026-12-28T13:06:00-03:00",
+   "texto": "Datos nuevos: Índice manufacturero de la Fed de Dallas (dic) -1,9. Se midió cómo se movieron 3 activos tras Balanza comercial de bienes."
   }
  ]
 }

@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-28",
-   "actualizado": "2026-12-28T11:06:07-03:00",
-   "titular": "El déficit comercial de bienes de noviembre fue de 162,7 mil M USD, más amplio que lo previsto; los inventarios mayoristas subieron 0,2%",
+   "actualizado": "2026-12-28T13:06:00-03:00",
+   "titular": "El índice manufacturero de la Fed de Dallas cayó a -1,9 en diciembre, el déficit comercial de bienes fue de 162,7 mil M USD",
    "novedades": [
     {
      "cuando": "2026-12-28T00:06:16-03:00",
@@ -12,6 +12,10 @@
     {
      "cuando": "2026-12-28T11:06:07-03:00",
      "texto": "Datos nuevos: Balanza comercial de bienes, adelanto (nov) -162,7 mil M USD; Inventarios mayoristas m/m, adelanto (nov) 0,2%."
+    },
+    {
+     "cuando": "2026-12-28T13:06:00-03:00",
+     "texto": "Datos nuevos: Índice manufacturero de la Fed de Dallas (dic) -1,9. Se midió cómo se movieron 3 activos tras Balanza comercial de bienes."
     }
    ]
   },
