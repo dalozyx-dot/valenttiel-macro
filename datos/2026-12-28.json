@@ -27,9 +27,9 @@
  ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "fecha": "2026-12-28",
- "actualizado": "2026-12-28T13:06:00-03:00",
- "titular": "El índice manufacturero de la Fed de Dallas cayó a -1,9 en diciembre, el déficit comercial de bienes fue de 162,7 mil M USD",
- "bajada": "La Fed de Dallas informó hoy a las 12:30 (hora argentina) que su índice de actividad general pasó de 6,8 a -1,9, aunque la producción subió a 20,2. A las 10:30 Census había informado un déficit de bienes de 162,7 mil M USD. Sigue la subasta a 5 años (15:00) y el miércoles, las minutas de la Fed.",
+ "actualizado": "2026-12-28T15:06:22-03:00",
+ "titular": "El Tesoro colocó USD 70.000 M en notas a 5 años a un rendimiento de 4,888%, frente a 4,719% de la subasta anterior",
+ "bajada": "Según el resultado oficial del Tesoro, el rendimiento más alto fue 4,888% y la relación oferta/adjudicado (bid-to-cover) fue 2,26, contra 4,719% y 2,37 el 24/11. Antes salieron la balanza comercial de bienes (-162,7 mil M USD) y el índice de la Fed de Dallas (-1,9). El miércoles, las minutas de la Fed.",
  "ideas": [
   {
    "titulo": "Balanza comercial de bienes (★)",
@@ -68,10 +68,18 @@
    "previsto": "s/d",
    "anterior": "6,8",
    "sorpresa": "sd"
+  },
+  {
+   "nombre": "Subasta de notas del Tesoro a 5 años: rendimiento más alto",
+   "nota": "Bid-to-cover 2,26 (anterior 2,37, subasta del 24/11). 49,19% adjudicado al rendimiento más alto. Compradores indirectos: USD 42.822 M de USD 70.000 M adjudicados. Es una comparación de cifras, sin juicio sobre la demanda.",
+   "salio": "4,888%",
+   "previsto": "s/d",
+   "anterior": "4,719%",
+   "sorpresa": "sd"
   }
  ],
  "mercado": [
-  "Todavía no hay una referencia de mercado de un medio reconocido leída hoy, por eso no se publican movimientos. Las semanas de fin de año suelen tener poco volumen."
+  "Todavía no hay una referencia de mercado de un medio reconocido leída hoy, por eso no se publican movimientos de precios. Las semanas de fin de año suelen tener poco volumen."
  ],
  "leccion": "Cuando el volumen es bajo, un mismo dato puede mover el precio más de lo normal. Reducir el tamaño de las posiciones y no forzar entradas es parte de una buena gestión del riesgo.",
  "agenda": [
@@ -102,7 +110,8 @@
    "cuando": "2026-12-28T15:00:00-03:00",
    "evento": "Subasta de notas del Tesoro a 5 años",
    "anterior": "4,719%",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "4,888%"
   },
   {
    "cuando": "2026-12-29T11:00:00-03:00",
@@ -142,7 +151,7 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | lunes 28/12, datos de las 10:30 (Arg)*\n\n⭐ Balanza comercial de bienes (nov, adelanto): -162,7 mil M USD (prev. -145,8, ant. -149,7). Déficit más amplio que lo previsto.\n⭐ Inventarios mayoristas (nov, adelanto): 0,2% (prev. 0,5%, ant. 1,1%).\n⭐ Índice manufacturero Fed de Dallas (dic, 12:30): -1,9 (ant. 6,8). La producción subió a 20,2.\n\nSigue:\n⭐ 15:00: subasta de notas a 5 años\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | lunes 28/12, datos de las 10:30 (Arg)*\n\n⭐ Balanza comercial de bienes (nov, adelanto): -162,7 mil M USD (prev. -145,8, ant. -149,7). Déficit más amplio que lo previsto.\n⭐ Inventarios mayoristas (nov, adelanto): 0,2% (prev. 0,5%, ant. 1,1%).\n⭐ Índice manufacturero Fed de Dallas (dic, 12:30): -1,9 (ant. 6,8). La producción subió a 20,2.\n\n⭐ Subasta de notas a 5 años (15:00): rendimiento 4,888% (ant. 4,719%), bid-to-cover 2,26 (ant. 2,37). Fuente: Tesoro.\n\nSigue:\n⭐ Mar 29/12, 15:00: subasta a 7 años\n⭐⭐ Mar 29/12, 11:00: Case-Shiller a/a\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Census: indicadores económicos (adelantos de noviembre)",
@@ -163,6 +172,14 @@
   {
    "nombre": "Investing.com: calendario económico",
    "url": "https://es.investing.com/economic-calendar"
+  },
+  {
+   "nombre": "TreasuryDirect: resultado subasta 5 años 28/12/2026",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261228_4.pdf"
+  },
+  {
+   "nombre": "TreasuryDirect: resultado subasta 5 años 24/11/2026",
+   "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261124_3.pdf"
   }
  ],
  "tasa10": {
@@ -738,6 +755,10 @@
   {
    "cuando": "2026-12-28T13:06:00-03:00",
    "texto": "Datos nuevos: Índice manufacturero de la Fed de Dallas (dic) -1,9. Se midió cómo se movieron 3 activos tras Balanza comercial de bienes."
+  },
+  {
+   "cuando": "2026-12-28T15:06:22-03:00",
+   "texto": "Datos nuevos: Subasta de notas del Tesoro a 5 años: rendimiento más alto 4,888%."
   }
  ]
 }
