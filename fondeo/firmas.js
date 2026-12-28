@@ -1,8 +1,8 @@
 /* Reglas de prop firms leídas de sus páginas oficiales.
    Cada plan tiene sus fuentes. Si una regla no figura en la web oficial, se deja vacía (no se completa de memoria).
-   Verificado: 21/12/2026. Para actualizar: volver a leer cada fuente y cambiar VERIFICADO. */
+   Verificado: 28/12/2026. Para actualizar: volver a leer cada fuente y cambiar VERIFICADO. */
 window.FONDEO={
-VERIFICADO:'2026-12-21',
+VERIFICADO:'2026-12-28',
 PLANES:[
 /* ---------- FUTUROS ---------- */
 {f:'Topstep',m:'futuros',plan:'Trading Combine 50K',cuenta:'50.000 USD',
@@ -50,7 +50,7 @@ PLANES:[
  dd:{monto:'2.000 USD',tipo:'intradia',txt:'Trailing intradía que se congela 100 USD arriba del saldo inicial. Ojo: la misma web también lo muestra como "al cierre" en otra tabla.'},
  diaria:{tipo:'no',txt:'No tiene.'},
  consistencia:'50 %, solo en la evaluación.',
- dias:'2',contratos:'5 minis / 50 micros (la web también muestra 4 / 40 y 3 / 30 en otras tablas)',
+ dias:'2',contratos:'La web muestra tres máximos distintos para el 50K: 5 minis / 50 micros, 4 / 40 y 3 / 30',
  noticias:'En la cuenta fondeada no se puede operar 2 minutos antes ni después de FOMC, empleo e IPC.',
  overnight:'No. Todo cerrado antes del cierre de la sesión.',
  split:'90/10',retiro:'Diario. Mínimo 500 USD y colchón de 2.100 USD.',
@@ -102,7 +102,7 @@ PLANES:[
 {f:'FTMO',m:'forex',plan:'Challenge 2-Step 100K',cuenta:'100.000 USD',
  objetivo:'10 % en el Challenge y 5 % en la Verificación',
  dd:{monto:'10 %',tipo:'estatico',txt:'Fijo: el equity nunca puede bajar de 90.000 USD.'},
- diaria:{tipo:'falla',txt:'5 %: el saldo de las 00:00 (hora de Europa central) menos 5.000 USD. Si el equity baja de ahí, la cuenta falla.'},
+ diaria:{tipo:'falla',txt:'5 %: el saldo de las 00:00 (hora de Europa central) menos 5.000 USD. Si el equity baja de ahí, la cuenta falla. Aviso de la web: en cuentas Swing compradas desde el 17/12/2026 en países seleccionados, el límite diario es 3 % y los objetivos son 10 % y 6 %.'},
  consistencia:'',
  dias:'4 por fase',contratos:'',
  noticias:'Libre en Challenge y Verificación. En la cuenta fondeada estándar: nada 2 minutos antes ni después de noticias seleccionadas.',
@@ -132,9 +132,9 @@ PLANES:[
  consistencia:'',
  dias:'5 por fase',contratos:'',
  noticias:'Permitido. En la cuenta fondeada, lo ganado 5 minutos antes o después de una noticia de alto impacto cuenta solo el 40 %.',
- overnight:'',
- split:'80 % con el ciclo de 21 días (60 % con la opción de 3 días rentables y 90 % con on-demand). Sube de 80 a 90 % con el escalado.',retiro:'Con el ciclo estándar: primer ciclo a los 21 días, después cada 14. Al comprar se elige entre tres opciones de cobro (21 días, 3 días rentables u on-demand). La cuota se devuelve con el primer pago.',
- precio:'',
+ overnight:'Se puede mantener el fin de semana, en el Challenge y en la cuenta fondeada.',
+ split:'80 % con el ciclo de 21 días y 90 % con on-demand. Sube de 80 a 90 % con el escalado (95 % de por vida con un complemento).',retiro:'Con el ciclo de 21 días: primer cobro a los 21 días, después cada 14. Al comprar se elige entre el ciclo de 21 días y on-demand, y no se puede cambiar. La cuota se devuelve con el primer pago.',
+ precio:'549,99 USD (pago único)',
  extra:'En cuentas de 50.000 USD o más no se permiten EAs. Copy trading solo entre tus propias cuentas de challenge.',
  pierde:'Perdés 5.000 USD en un día o bajás de 90.000 USD.',
  fuentes:['https://fundednext.com/cfds/stellar-2-step','https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge']},
