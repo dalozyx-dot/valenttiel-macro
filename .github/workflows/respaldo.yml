@@ -1,0 +1,24 @@
+# Respaldo sin IA: mantiene calendario, discursos y subastas aunque Claude no funcione.
+name: Respaldo automático
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: respaldo
+jobs:
+  respaldo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 respaldo.py --subir
+        env:
+          GH_TOKEN: ${{ github.token }}
