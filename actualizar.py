@@ -267,18 +267,23 @@ def indice():
     print(f"Listo: {len(dias)} día(s). Último: {dias[0]['fecha']}")
 
 
-if len(sys.argv) == 1:
-    indice()
-elif len(sys.argv) == 3 and sys.argv[1] == "--revisar":
-    print("Borrador correcto:", borrador(sys.argv[2]).name)
-elif len(sys.argv) == 3 and sys.argv[1] == "--publicar":
-    publicar(sys.argv[2])
-elif len(sys.argv) == 3 and sys.argv[1] == "--dichos":
-    dichos(sys.argv[2])
-elif sys.argv[1:] == ["--revisado"]:
-    mundo()
-    marcar()
-    subir("Revisado sin novedades")
-    print("Revisión registrada.")
-else:
-    sys.exit(__doc__)
+def principal():
+    if len(sys.argv) == 1:
+        indice()
+    elif len(sys.argv) == 3 and sys.argv[1] == "--revisar":
+        print("Borrador correcto:", borrador(sys.argv[2]).name)
+    elif len(sys.argv) == 3 and sys.argv[1] == "--publicar":
+        publicar(sys.argv[2])
+    elif len(sys.argv) == 3 and sys.argv[1] == "--dichos":
+        dichos(sys.argv[2])
+    elif sys.argv[1:] == ["--revisado"]:
+        mundo()
+        marcar()
+        subir("Revisado sin novedades")
+        print("Revisión registrada.")
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    principal()
