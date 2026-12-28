@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-28",
+   "actualizado": "2026-12-28T00:06:16-03:00",
+   "titular": "Lunes de semana corta: hoy el dato es la balanza comercial; el miércoles salen las minutas de la Fed",
+   "novedades": [
+    {
+     "cuando": "2026-12-28T00:06:16-03:00",
+     "texto": "Primer resumen del día: Lunes de semana corta: hoy el dato es la balanza comercial; el miércoles salen las minutas de la Fed"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-27",
    "actualizado": "2026-12-27T00:06:22-03:00",
    "titular": "Domingo sin mercados: la semana trae las minutas de la Fed (miércoles 30/12) y los subsidios por desempleo (jueves 31/12)",
