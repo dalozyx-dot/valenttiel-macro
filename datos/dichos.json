@@ -15,6 +15,20 @@
    }
   },
   {
+   "quien": "Isabel Schnabel",
+   "cargo": "Miembro del Directorio Ejecutivo del BCE",
+   "cuando": "2026-12-24T04:00-03:00",
+   "dijo": "En una entrevista con Frankfurter Allgemeine Zeitung (realizada el 21/12), dijo que la inflación de la eurozona, cerca de 4%, la preocupa. Sobre una posible suba de tasas en marzo, respondió que dependerá de los datos, en especial servicios y salarios, y que por ahora hay solo señales iniciales de efectos de segunda ronda por salarios. Dejará el BCE el 3 de enero para sumarse al FMI.",
+   "cita": "Almost 4% is almost twice our target.",
+   "tema": "Tasas",
+   "porque": "Muestra que el BCE sigue atento a la inflación antes de decidir sus próximas tasas.",
+   "impacto": "medio",
+   "fuente": {
+    "nombre": "BCE (ecb.europa.eu)",
+    "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+   }
+  },
+  {
    "quien": "Kazuo Ueda",
    "cargo": "Gobernador del Banco de Japón",
    "cuando": "2026-12-24T00:47:00-03:00",
@@ -87,7 +101,8 @@
  ],
  "vistos": [
   "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+  "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
  ],
- "actualizado": "2026-12-28T19:59:55-03:00"
+ "actualizado": "2026-12-28T20:02:28-03:00"
 }
