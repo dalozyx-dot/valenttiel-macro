@@ -2,6 +2,14 @@
  "discursos": [],
  "subastas": [
   {
+   "cuando": "2026-12-29T15:00-03:00",
+   "tipo": "notas",
+   "anos": 7,
+   "tasa": "4,985%",
+   "cobertura": "2,30",
+   "anterior": "4,708%"
+  },
+  {
    "cuando": "2026-12-28T15:00-03:00",
    "tipo": "notas",
    "anos": 5,
@@ -34,5 +42,5 @@
    "anterior": "5,459%"
   }
  ],
- "actualizado": "2026-12-28T20:15:32-03:00"
+ "actualizado": "2026-12-29T19:47:56-03:00"
 }
