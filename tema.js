@@ -1,20 +1,31 @@
-/* Modo oscuro y modo descanso. Se elige con el botón del encabezado y queda guardado en el dispositivo.
-   Descanso: colores cálidos, menos luz azul, menos contraste y sin animaciones, para cuidar la vista de noche. */
+/* Modos Día, Noche y Descanso. Se eligen en el encabezado de cualquier página y quedan guardados en el dispositivo.
+   Descanso: colores cálidos, menos luz azul, menos contraste y sin animaciones.
+   window.TEMA.claro dice si el modo es claro; al cambiar se avisa con el evento "tema" (lo usan los gráficos de TradingView). */
 (function(){
-  var K='valenttiel-tema',M={oscuro:['☾','Modo oscuro'],descanso:['☕','Modo descanso']};
-  var t='oscuro';try{t=localStorage.getItem(K)||'oscuro'}catch(e){}
-  if(!M[t])t='oscuro';
-  document.documentElement.setAttribute('data-tema',t);
-  function poner(n){t=n;document.documentElement.setAttribute('data-tema',n);try{localStorage.setItem(K,n)}catch(e){}
-    var c=document.querySelector('meta[name=theme-color]');if(c)c.setAttribute('content',n==='descanso'?'#1D1A16':'#131722');pinta();}
-  var b=null;
-  function pinta(){if(!b)return;var otro=t==='oscuro'?'descanso':'oscuro';b.textContent=M[otro][0];b.title='Pasar a '+M[otro][1].toLowerCase();b.setAttribute('aria-label','Pasar a '+M[otro][1].toLowerCase());b.setAttribute('aria-pressed',String(t==='descanso'));}
-  function armar(){
-    b=document.createElement('button');b.type='button';b.className='modo';b.onclick=function(){poner(t==='oscuro'?'descanso':'oscuro')};
-    var dest=document.querySelector('.top .wrap .clock')||null;
-    if(dest)dest.parentNode.insertBefore(b,dest.nextSibling);
-    else{var nav=document.querySelector('header.top nav')||document.querySelector('header nav');if(nav)nav.appendChild(b);else{b.classList.add('flota');document.body.appendChild(b);}}
-    pinta();
+  var K='valenttiel-tema',R=document.documentElement,
+  M={dia:['Día','#F5F7FB','<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>'],
+     noche:['Noche','#131722','<path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/>'],
+     descanso:['Descanso','#1D1A16','<path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.6"/>']};
+  function leer(){var t=null;try{t=localStorage.getItem(K)}catch(e){}return M[t]?t:'noche';}   /* "oscuro" era el nombre viejo de Noche */
+  var t=leer(),bs={};
+  function aplicar(n){
+    var antes=t==='dia';t=n;R.setAttribute('data-tema',n);window.TEMA={modo:n,claro:n==='dia'};
+    var c=document.querySelector('meta[name=theme-color]');if(c)c.setAttribute('content',M[n][1]);
+    for(var k in bs)bs[k].setAttribute('aria-pressed',String(k===n));
+    if(antes!==(n==='dia'))window.dispatchEvent(new Event('tema'));
   }
+  aplicar(t);
+  function armar(){
+    var g=document.createElement('div');g.className='modos';g.setAttribute('role','group');g.setAttribute('aria-label','Modo de pantalla');
+    Object.keys(M).forEach(function(k){
+      var b=bs[k]=document.createElement('button');b.type='button';b.title='Modo '+M[k][0].toLowerCase();
+      b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+M[k][2]+'</svg><span>'+M[k][0]+'</span>';
+      b.onclick=function(){aplicar(k);try{localStorage.setItem(K,k)}catch(e){}};g.appendChild(b);
+    });
+    var r=document.querySelector('.top .wrap .clock'),h=document.querySelector('header.top');
+    if(r)r.parentNode.insertBefore(g,r.nextSibling);else if(h)h.appendChild(g);else{g.classList.add('flota');document.body.appendChild(g);}
+    aplicar(t);
+  }
+  window.addEventListener('storage',function(e){if(e.key===K)aplicar(leer())});   /* otra pestaña abierta */
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',armar);else armar();
 })();
