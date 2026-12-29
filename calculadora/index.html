@@ -2,7 +2,7 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<script src="../tema.js?v=3"></script>
+<script src="../tema.js?v=4"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" type="image/png" href="../img/icono.png">
 <link rel="apple-touch-icon" href="../img/icono.png">
@@ -12,8 +12,8 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Calculadora Valenttiel">
 <meta property="og:description" content="Lotes, contratos, microcontratos y apalancamiento según tu riesgo. Gratis y sin crear cuenta.">
-<meta property="og:url" content="https://dalozyx-dot.github.io/valenttiel-macro/calculadora/">
-<meta property="og:image" content="https://dalozyx-dot.github.io/valenttiel-macro/img/icono.png">
+<meta property="og:url" content="https://valenttielmacro.github.io/calculadora/">
+<meta property="og:image" content="https://valenttielmacro.github.io/img/icono.png">
 <meta name="twitter:card" content="summary">
 <script src="../medir.js" defer></script>
 <!--INICIO-->
@@ -178,7 +178,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 34px;display:grid;gap
 <!--CUERPO-->
 <div class="aura" aria-hidden="true"></div>
 <div class="wrap">
-  <header class="top"><div class="brand">Valenttiel <span>Calculadora</span></div><nav aria-label="Secciones"><a href="https://dalozyx-dot.github.io/valenttiel-macro/">Macro</a> <a href="https://dalozyx-dot.github.io/valenttiel-macro/cabina/">Cabina</a> <a href="https://dalozyx-dot.github.io/valenttiel-macro/fondeo/">Fondeo</a> <a href="https://dalozyx-dot.github.io/valenttiel-macro/reto/">Liga</a> <a href="https://dalozyx-dot.github.io/valenttiel-macro/academia/">Academia</a></nav></header>
+  <header class="top"><div class="brand">Valenttiel <span>Calculadora</span></div><nav aria-label="Secciones"><a href="https://valenttielmacro.github.io/">Macro</a> <a href="https://valenttielmacro.github.io/cabina/">Cabina</a> <a href="https://valenttielmacro.github.io/fondeo/">Fondeo</a> <a href="https://valenttielmacro.github.io/reto/">Liga</a> <a href="https://valenttielmacro.github.io/academia/">Academia</a></nav></header>
   <div class="intro"><h1 class="grad">¿Con cuánto entro?</h1><p>Poné tu cuenta, tu riesgo y tu stop. Te dice cuántos contratos, micros, lotes o monedas, y con qué apalancamiento.</p></div>
   <div class="tabs" id="tabs" role="group" aria-label="Mercado"></div>
   <div class="aviso" id="aviso" role="status" hidden></div>
@@ -191,7 +191,7 @@ footer{border-top:1px solid var(--line);padding-block:20px 34px;display:grid;gap
     <section class="glass" id="racha"></section>
     <section class="glass" id="diario"></section>
     <section class="glass" id="specs"></section>
-    <div class="cta"><div><h2>¿Querés aprender a manejar el riesgo con guía?</h2><p class="muted small">Dejanos tus datos en Valenttiel Macro y te contamos cómo seguir.</p></div><a class="btn main" href="https://dalozyx-dot.github.io/valenttiel-macro/?de=calculadora#sumate">Quiero aprender</a></div>
+    <div class="cta"><div><h2>¿Querés aprender a manejar el riesgo con guía?</h2><p class="muted small">Dejanos tus datos en Valenttiel Macro y te contamos cómo seguir.</p></div><a class="btn main" href="https://valenttielmacro.github.io/?de=calculadora#sumate">Quiero aprender</a></div>
   </div>
   <footer class="small muted"><p>Contenido educativo, no es asesoramiento financiero. Operar implica riesgo de pérdida, y un stop puede ejecutarse a peor precio que el marcado.</p><p>Confirmá el valor del tick y el tamaño del lote en tu bróker antes de operar.</p><p data-medir></p></footer>
 </div>
@@ -633,7 +633,7 @@ function conv(m,v){
 /* Lleva el plan a la Liga, con lo que ya se sabe cargado. */
 function sellarUrl(r,m){
   var a=S.mkt==='fut'?({GC:'Oro',SI:'Plata',CL:'Petróleo','6E':'EUR/USD','6B':'GBP/USD'})[m.inst]||r.sel[r.sel.length-1].p.s:S.mkt==='fx'?pairTxt(m.inst):S.mkt==='cfd'?({XAUUSD:'Oro',XAGUSD:'Plata',WTI:'Petróleo',BTCUSD:'BTC'})[m.inst]||m.inst:S.mkt==='acc'?'Acciones':m.inst;
-  return 'https://dalozyx-dot.github.io/valenttiel-macro/reto/?sellar='+encodeURIComponent(a)+'&riesgo='+(+r.pct.toFixed(2))+'&r='+(+S.R||2)+(r.entry?'&dir='+r.dir:'')+'&desde=calculadora';
+  return 'https://valenttielmacro.github.io/reto/?sellar='+encodeURIComponent(a)+'&riesgo='+(+r.pct.toFixed(2))+'&r='+(+S.R||2)+(r.entry?'&dir='+r.dir:'')+'&desde=calculadora';
 }
 function copiar(t,b,rotulo){
   var ok=function(){b.textContent='Copiado';setTimeout(function(){if(b.isConnected)b.textContent=rotulo},1800)},bad=function(){
@@ -699,7 +699,7 @@ function diario(){
     h+='<ul class="diario">'+D.slice(0,50).map(function(x){var f=new Date(x.t);
       return '<li><div><b>'+txt(x.n)+', '+txt(x.st)+'</b><div class="muted small">'+f.toLocaleDateString('es-AR',{day:'2-digit',month:'2-digit'})+' '+f.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false})+'. Riesgo '+usd(x.risk)+', objetivo '+(x.gain>=0?'+':'')+usd(x.gain)+'</div></div><div class="btns">'+[['g','Ganó'],['p','Perdió'],['e','Empate']].map(function(o){return '<button type="button" class="chipb '+o[0]+'" data-e="'+o[0]+'" data-i="'+x.t+'" aria-pressed="'+(x.e===o[0])+'">'+o[1]+'</button>'}).join('')+'<button type="button" class="chipb" data-b="'+x.t+'">Borrar</button></div></li>'}).join('')+'</ul>';
     if(D.length>50)h+='<p class="muted small">Se muestran las últimas 50 de '+nf(D.length)+'.</p>';
-    h+='<p class="muted small">¿Cumpliste tu plan? <a href="https://dalozyx-dot.github.io/valenttiel-macro/reto/?desde=diario">Anotalo en la Liga</a> y sumá puntos.</p><div class="btns"><button type="button" class="btn" id="csv">Copiar para Excel</button></div><p class="muted small">Queda solo en este navegador: si borrás sus datos o cambiás de dispositivo, se pierde. Ganó cuenta el objetivo completo, con comisiones.</p>';
+    h+='<p class="muted small">¿Cumpliste tu plan? <a href="https://valenttielmacro.github.io/reto/?desde=diario">Anotalo en la Liga</a> y sumá puntos.</p><div class="btns"><button type="button" class="btn" id="csv">Copiar para Excel</button></div><p class="muted small">Queda solo en este navegador: si borrás sus datos o cambiás de dispositivo, se pierde. Ganó cuenta el objetivo completo, con comisiones.</p>';
   }
   $('diario').innerHTML=h;
 }
@@ -732,7 +732,7 @@ function cargaAgenda(){
 }
 if(EN_WEB){cargaAgenda();setInterval(cargaAgenda,300000);setInterval(aviso,30000)}
 
-if('serviceWorker' in navigator&&location.hostname==='dalozyx-dot.github.io')navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
+if('serviceWorker' in navigator&&location.hostname==='valenttielmacro.github.io')navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
 desdeLink();all();diario();
 })();
 </script>

@@ -3,7 +3,7 @@
 (function(){
 'use strict';
 var local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-if(!local&&location.hostname!=='dalozyx-dot.github.io')return;
+if(!local&&location.hostname!=='valenttielmacro.github.io')return;
 var API=local?'http://localhost:3100/api/visita':'https://leads-vbm4.vercel.app/api/visita';
 var K='vt-visita',KP='vt-persona',KN='vt-no-contar',CADA=60000,CORTE=30*60000,QUIETO=10*60000;
 var q=new URLSearchParams(location.search),calc=/\/cabina\//.test(location.pathname)?'cabina':/\/fondeo\//.test(location.pathname)?'fondeo':/\/calculadora\//.test(location.pathname)?'calculadora':/\/reto\//.test(location.pathname)?'reto':/\/academia\//.test(location.pathname)?'academia':'';

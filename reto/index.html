@@ -2,7 +2,7 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<script src="../tema.js?v=3"></script>
+<script src="../tema.js?v=4"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Liga de Disciplina | Valenttiel Macro</title>
 <meta name="description" content="Competencia semanal de disciplina. Hasta 100 puntos por día por cumplir tu plan. Gratis y con apodo.">
@@ -13,8 +13,8 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Liga de Disciplina: ¿quién cumple más su plan?">
 <meta property="og:description" content="Cada semana, todos contra todos. No importa cuánto ganás: importa si hacés lo que dijiste. Gratis.">
-<meta property="og:url" content="https://dalozyx-dot.github.io/valenttiel-macro/reto/">
-<meta property="og:image" content="https://dalozyx-dot.github.io/valenttiel-macro/img/icono-512.png">
+<meta property="og:url" content="https://valenttielmacro.github.io/reto/">
+<meta property="og:image" content="https://valenttielmacro.github.io/img/icono-512.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="../img/icono.png">
 <link rel="apple-touch-icon" href="../img/icono.png">
@@ -156,7 +156,7 @@ option{background:#101815;color:#F1F6F3}
 (function(){
 'use strict';
 var LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-var API=LOCAL?'http://localhost:3100/api/reto':'https://leads-vbm4.vercel.app/api/reto',BASE='https://dalozyx-dot.github.io/valenttiel-macro/reto/',KL='valenttiel-reto';
+var API=LOCAL?'http://localhost:3100/api/reto':'https://leads-vbm4.vercel.app/api/reto',BASE='https://valenttielmacro.github.io/reto/',KL='valenttiel-reto';
 var MENTORIA='https://leads-vbm4.vercel.app/aplicar?origen=reto',DIAS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'];
 var app=document.getElementById('app'),q=new URLSearchParams(location.search),E=null,secreto=null,borrador='',nota=null;
 try{secreto=localStorage.getItem(KL)}catch(e){}
@@ -402,7 +402,7 @@ function dibujar(){
   }
   t(y.apodo,90,1372,cabe(y.apodo,'600',66,900),'#F1F6F3');
   t('¿Me ganás?',90,1500,'600 76px '+F,g);
-  t('dalozyx-dot.github.io/valenttiel-macro/reto',90,1570,'400 36px '+F,'#94A69E');
+  t('valenttielmacro.github.io/reto',90,1570,'400 36px '+F,'#94A69E');
   t('Puntos por cumplir el plan, según registro propio. No muestra ganancias.',90,1640,cabe('Puntos por cumplir el plan, según registro propio. No muestra ganancias.','400',28,900),'rgba(148,166,158,.85)');
   return c;
 }
@@ -426,7 +426,7 @@ function inicio(){
   else pedir({accion:'publico',por:por}).then(function(j){E=j;pintar()}).catch(cae);
 }
 inicio();
-if('serviceWorker' in navigator&&location.hostname==='dalozyx-dot.github.io')navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
+if('serviceWorker' in navigator&&location.hostname==='valenttielmacro.github.io')navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
 })();
 </script>
 </body>

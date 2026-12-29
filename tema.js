@@ -1,3 +1,16 @@
+/* Mudanza del 28/12/2026: quien llega desde la dirección vieja trae su progreso en el enlace.
+   Solo se acepta si viene de esa página (referrer), solo claves conocidas y sin pisar lo que ya haya acá. */
+(function(){
+  var h=location.hash,i=h.indexOf('mudanza=');if(i<0)return;
+  try{
+    if(new URL(document.referrer).origin==='https://dalozyx-dot.github.io'){
+      var d=JSON.parse(decodeURIComponent(h.slice(i+8)));
+      for(var k in d.g)if(/^(valenttiel-|vt-)[a-z0-9-]+$/.test(k)&&typeof d.g[k]==='string'&&localStorage.getItem(k)===null)localStorage.setItem(k,d.g[k]);
+      h=typeof d.h==='string'?d.h:'';
+    }else h='';
+  }catch(e){h=''}
+  history.replaceState(null,'',location.pathname+location.search+h);
+})();
 /* Modos Día, Noche y Descanso. Se eligen en el encabezado de cualquier página y quedan guardados en el dispositivo.
    Descanso: colores cálidos, menos luz azul, menos contraste y sin animaciones.
    window.TEMA.claro dice si el modo es claro; al cambiar se avisa con el evento "tema" (lo usan los gráficos de TradingView). */

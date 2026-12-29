@@ -10,6 +10,7 @@ concurrency:
   group: respaldo
 jobs:
   respaldo:
+    if: github.repository == 'dalozyx-dot/valenttiel-macro'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
