@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-29T13:06:17-03:00",
- "titular": "Precios de viviendas: Case-Shiller 2,4% anual, en línea con lo previsto; FHFA 1,5%",
- "bajada": "A las 11:00 salieron los precios de la vivienda de octubre: el Case-Shiller de 20 ciudades subió 2,4% anual (igual a lo previsto, contra 2,6% anterior) y el índice FHFA subió 1,5% anual, con una baja de 0,6% mensual. A las 15:00 el Tesoro subasta notas a 7 años y el miércoles 30/12 a las 16:00 salen las minutas de la Fed.",
+ "actualizado": "2026-12-29T15:06:05-03:00",
+ "titular": "Subasta de notas a 7 años: rindió 4,985%, contra 4,708% de la anterior; demanda algo menor",
+ "bajada": "A las 15:00 el Tesoro subastó USD 44.000 millones en notas a 7 años: rendimiento 4,985% (anterior, 25/11: 4,708%) y relación oferta/adjudicado 2,30 (anterior: 2,43). Antes, a las 11:00, salieron los precios de la vivienda: Case-Shiller 2,4% anual (igual a lo previsto, ant. 2,6%) y FHFA 1,5%. El miércoles 30/12 a las 16:00 salen las minutas de la Fed.",
  "termometro": [
   {
    "factor": "Inflación (PCE)",
@@ -36,7 +36,7 @@
   },
   {
    "titulo": "Subasta de notas a 7 años (★)",
-   "texto": "A las 15:00 el Tesoro subasta notas a 7 años; el rendimiento de la anterior fue 4,708% (Finviz). Sirve para comparar con la de 5 años de ayer (4,888%)."
+   "texto": "Salió a 4,985%, contra 4,708% en la subasta del 25/11. La demanda fue algo menor: relación oferta/adjudicado 2,30 contra 2,43 anterior, y los compradores indirectos pasaron de 57,6% a 50,4% (TreasuryDirect). Un rendimiento más alto significa que el Tesoro paga más por endeudarse a 7 años."
   },
   {
    "titulo": "Minutas de la Fed, el miércoles (★★★)",
@@ -58,6 +58,14 @@
    "salio": "1,5%",
    "previsto": "s/d",
    "anterior": "2,5%",
+   "sorpresa": "sd"
+  },
+  {
+   "nombre": "Subasta de notas del Tesoro a 7 años (rendimiento)",
+   "nota": "Oferta/adjudicado 2,30 (anterior 2,43). Compradores indirectos: 50,4% de lo adjudicado a competitivas (anterior 57,6%). Monto: USD 44.000 M (Tesoro).",
+   "salio": "4,985%",
+   "previsto": "s/d",
+   "anterior": "4,708%",
    "sorpresa": "sd"
   }
  ],
@@ -86,7 +94,8 @@
    "cuando": "2026-12-29T15:00:00-03:00",
    "evento": "Subasta de notas del Tesoro a 7 años",
    "anterior": "4,708%",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "salio": "4,985%"
   },
   {
    "cuando": "2026-12-30T11:45:00-03:00",
@@ -113,8 +122,12 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | martes 29/12, precios de viviendas (hora Arg)*\n\n✅ 11:00 Case-Shiller 20 ciudades a/a (oct): 2,4% (prev. 2,4%, ant. 2,6%) → en línea\n✅ 11:00 FHFA a/a (oct): 1,5% (ant. 2,5%); mensual -0,6%\n\nLos precios de las casas siguen subiendo, pero más despacio.\n\nSigue:\n⭐ 15:00 Subasta de notas a 7 años (ant. 4,708%)\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | martes 29/12, subasta a 7 años (hora Arg)*\n\n✅ 15:00 Subasta notas 7 años: 4,985% (ant. 4,708%). Oferta/adjudicado 2,30 (ant. 2,43); indirectos 50,4% (ant. 57,6%) → demanda algo menor que la anterior\n✅ 11:00 Case-Shiller 20 ciudades a/a (oct): 2,4% (prev. 2,4%, ant. 2,6%) → en línea\n✅ 11:00 FHFA a/a (oct): 1,5% (ant. 2,5%)\n\nEl Tesoro pagó más que en noviembre por endeudarse a 7 años.\n\nSigue:\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "TreasuryDirect: resultados de subastas de notas",
+   "url": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&type=Note&days=60"
+  },
   {
    "nombre": "FHFA: índice de precios de la vivienda, oct 2026",
    "url": "https://www.fhfa.gov/news/news-release"
@@ -144,6 +157,10 @@
   {
    "cuando": "2026-12-29T13:06:17-03:00",
    "texto": "Datos nuevos: Case-Shiller 20 ciudades a/a (oct) 2,4%; Índice de precios de la vivienda FHFA a/a (oct) 1,5%; Índice Case-Shiller de precios de viviendas a/a (oct): 2,4%. Se midió cómo se movieron 3 activos tras Case-Shiller."
+  },
+  {
+   "cuando": "2026-12-29T15:06:05-03:00",
+   "texto": "Datos nuevos: Subasta de notas del Tesoro a 7 años (rendimiento) 4,985%."
   }
  ],
  "tasa10": {
