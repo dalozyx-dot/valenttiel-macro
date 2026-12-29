@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-29",
+   "actualizado": "2026-12-29T00:06:02-03:00",
+   "titular": "Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed",
+   "novedades": [
+    {
+     "cuando": "2026-12-29T00:06:02-03:00",
+     "texto": "Primer resumen del día: Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-28",
    "actualizado": "2026-12-28T15:06:22-03:00",
    "titular": "El Tesoro colocó USD 70.000 M en notas a 5 años a un rendimiento de 4,888%, frente a 4,719% de la subasta anterior",
