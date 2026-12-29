@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-29",
- "actualizado": "2026-12-29T00:06:02-03:00",
- "titular": "Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed",
- "bajada": "Martes tranquilo y de poco volumen: a las 11:00 salen los precios de la vivienda de octubre y a las 15:00 el Tesoro subasta notas a 7 años. El miércoles 30/12 a las 16:00 se publican las minutas de la Fed, el dato de más peso de la semana.",
+ "actualizado": "2026-12-29T13:06:17-03:00",
+ "titular": "Precios de viviendas: Case-Shiller 2,4% anual, en línea con lo previsto; FHFA 1,5%",
+ "bajada": "A las 11:00 salieron los precios de la vivienda de octubre: el Case-Shiller de 20 ciudades subió 2,4% anual (igual a lo previsto, contra 2,6% anterior) y el índice FHFA subió 1,5% anual, con una baja de 0,6% mensual. A las 15:00 el Tesoro subasta notas a 7 años y el miércoles 30/12 a las 16:00 salen las minutas de la Fed.",
  "termometro": [
   {
    "factor": "Inflación (PCE)",
@@ -31,8 +31,8 @@
  ],
  "ideas": [
   {
-   "titulo": "Case-Shiller a/a (★★)",
-   "texto": "A las 11:00 sale el índice de octubre: se espera 2,4% anual, contra 2,6% anterior (Finviz). Mide cómo evolucionan los precios de las casas en 20 ciudades."
+   "titulo": "Vivienda: precios que se enfrían (★★)",
+   "texto": "El Case-Shiller de 20 ciudades marcó 2,4% anual (igual a lo previsto) y el FHFA 1,5% anual, con -0,6% mensual. Los precios de las casas siguen subiendo, pero cada vez más despacio."
   },
   {
    "titulo": "Subasta de notas a 7 años (★)",
@@ -43,10 +43,27 @@
    "texto": "El 30/12 a las 16:00 se publican las minutas de la reunión del 8 y 9/12 (federalreserve.gov). Muestran cómo discutió el comité la tasa y los próximos pasos."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Case-Shiller 20 ciudades a/a (oct)",
+   "nota": "Segundo mes seguido de desaceleración. El índice nacional subió 1,9% anual, contra 2,1% en septiembre (S&P).",
+   "salio": "2,4%",
+   "previsto": "2,4%",
+   "anterior": "2,6%",
+   "sorpresa": "igual"
+  },
+  {
+   "nombre": "Índice de precios de la vivienda FHFA a/a (oct)",
+   "nota": "En el mes, los precios bajaron 0,6% (FHFA). La agenda no traía previsto.",
+   "salio": "1,5%",
+   "previsto": "s/d",
+   "anterior": "2,5%",
+   "sorpresa": "sd"
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "mercado": [
-  "La sesión todavía no empezó, por eso no hay movimientos de precios para citar. Las semanas de fin de año suelen tener poco volumen."
+  "Sin movimientos de precios para citar: no hay medición ni medio leído con hora. Las semanas de fin de año suelen tener poco volumen."
  ],
  "leccion": "Cuando el volumen es bajo, un mismo dato puede mover el precio más de lo normal. Reducir el tamaño de las posiciones y no forzar entradas es parte de una buena gestión del riesgo.",
  "agenda": [
@@ -55,13 +72,15 @@
    "evento": "Índice Case-Shiller de precios de viviendas a/a (oct)",
    "previsto": "2,4%",
    "anterior": "2,6%",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "2,4%"
   },
   {
    "cuando": "2026-12-29T11:00:00-03:00",
    "evento": "Índice de precios de la vivienda FHFA a/a (oct)",
    "anterior": "2,5%",
-   "impacto": "medio"
+   "impacto": "medio",
+   "salio": "1,5%"
   },
   {
    "cuando": "2026-12-29T15:00:00-03:00",
@@ -94,8 +113,16 @@
    "impacto": "bajo"
   }
  ],
- "mensaje": "📊 *EE.UU. | martes 29/12, agenda del día (hora Arg)*\n\n⭐⭐ 11:00 Case-Shiller a/a (oct): prev. 2,4%, ant. 2,6%\n⭐⭐ 11:00 Precios de vivienda FHFA a/a (oct): ant. 2,5%\n⭐ 15:00 Subasta de notas a 7 años: ant. 4,708%\n\nSigue:\n⭐ Mié 30/12, 11:45: PMI de Chicago (prev. 56,6, ant. 57,4)\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n⭐⭐ Jue 31/12, 10:30: subsidios por desempleo (prev. 185 mil, ant. 181 mil)\n⭐ Vie 1/1: feriado en EE.UU.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *EE.UU. | martes 29/12, precios de viviendas (hora Arg)*\n\n✅ 11:00 Case-Shiller 20 ciudades a/a (oct): 2,4% (prev. 2,4%, ant. 2,6%) → en línea\n✅ 11:00 FHFA a/a (oct): 1,5% (ant. 2,5%); mensual -0,6%\n\nLos precios de las casas siguen subiendo, pero más despacio.\n\nSigue:\n⭐ 15:00 Subasta de notas a 7 años (ant. 4,708%)\n⭐⭐⭐ Mié 30/12, 16:00: minutas de la Fed\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "FHFA: índice de precios de la vivienda, oct 2026",
+   "url": "https://www.fhfa.gov/news/news-release"
+  },
+  {
+   "nombre": "InvestingLive: Case-Shiller oct 2026",
+   "url": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/"
+  },
   {
    "nombre": "Finviz: calendario económico",
    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-29"
@@ -113,6 +140,571 @@
   {
    "cuando": "2026-12-29T00:06:02-03:00",
    "texto": "Primer resumen del día: Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed"
+  },
+  {
+   "cuando": "2026-12-29T13:06:17-03:00",
+   "texto": "Datos nuevos: Case-Shiller 20 ciudades a/a (oct) 2,4%; Índice de precios de la vivienda FHFA a/a (oct) 1,5%; Índice Case-Shiller de precios de viviendas a/a (oct): 2,4%. Se midió cómo se movieron 3 activos tras Case-Shiller."
   }
- ]
+ ],
+ "tasa10": {
+  "fecha": "2026-12-28",
+  "valor": 5.04,
+  "fuente": "Departamento del Tesoro de EE.UU."
+ },
+ "reaccion": {
+  "evento": "Case-Shiller",
+  "cuando": "2026-12-29T11:00:00-03:00",
+  "medido": "2026-12-29T13:06:17-03:00",
+  "activos": [
+   {
+    "id": "oro",
+    "unidad": "%",
+    "antes": -0.014,
+    "r30": 0.029,
+    "normal30": 0.119,
+    "serie": [
+     [
+      -120,
+      0.014
+     ],
+     [
+      -115,
+      0.033
+     ],
+     [
+      -110,
+      0.049
+     ],
+     [
+      -105,
+      0.074
+     ],
+     [
+      -100,
+      0.07
+     ],
+     [
+      -95,
+      0.02
+     ],
+     [
+      -90,
+      0.02
+     ],
+     [
+      -85,
+      0.039
+     ],
+     [
+      -80,
+      0.02
+     ],
+     [
+      -75,
+      -0.003
+     ],
+     [
+      -70,
+      -0.006
+     ],
+     [
+      -65,
+      0.019
+     ],
+     [
+      -60,
+      0.013
+     ],
+     [
+      -55,
+      0.008
+     ],
+     [
+      -50,
+      0.046
+     ],
+     [
+      -45,
+      0.078
+     ],
+     [
+      -40,
+      0.052
+     ],
+     [
+      -35,
+      0.026
+     ],
+     [
+      -30,
+      0.062
+     ],
+     [
+      -25,
+      0.271
+     ],
+     [
+      -20,
+      0.162
+     ],
+     [
+      -15,
+      0.162
+     ],
+     [
+      -10,
+      0.174
+     ],
+     [
+      -5,
+      0.103
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      0.086
+     ],
+     [
+      10,
+      -0.026
+     ],
+     [
+      15,
+      0.017
+     ],
+     [
+      20,
+      0.004
+     ],
+     [
+      25,
+      -0.022
+     ],
+     [
+      30,
+      0.022
+     ],
+     [
+      35,
+      -0.091
+     ],
+     [
+      40,
+      -0.215
+     ],
+     [
+      45,
+      -0.234
+     ],
+     [
+      50,
+      -0.306
+     ],
+     [
+      55,
+      -0.225
+     ],
+     [
+      60,
+      -0.323
+     ],
+     [
+      65,
+      -0.347
+     ],
+     [
+      70,
+      -0.345
+     ],
+     [
+      75,
+      -0.337
+     ],
+     [
+      80,
+      -0.4
+     ],
+     [
+      85,
+      -0.671
+     ],
+     [
+      90,
+      -0.618
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "bitcoin",
+    "unidad": "%",
+    "antes": -0.033,
+    "r30": 0.249,
+    "normal30": 0.44,
+    "serie": [
+     [
+      -120,
+      0.033
+     ],
+     [
+      -115,
+      -0.053
+     ],
+     [
+      -110,
+      0.009
+     ],
+     [
+      -105,
+      0.146
+     ],
+     [
+      -100,
+      0.208
+     ],
+     [
+      -95,
+      0.205
+     ],
+     [
+      -90,
+      0.266
+     ],
+     [
+      -85,
+      0.331
+     ],
+     [
+      -80,
+      0.22
+     ],
+     [
+      -75,
+      0.075
+     ],
+     [
+      -70,
+      0.234
+     ],
+     [
+      -65,
+      0.237
+     ],
+     [
+      -60,
+      0.208
+     ],
+     [
+      -55,
+      0.1
+     ],
+     [
+      -50,
+      0.192
+     ],
+     [
+      -45,
+      0.084
+     ],
+     [
+      -40,
+      0.044
+     ],
+     [
+      -35,
+      0.01
+     ],
+     [
+      -30,
+      -0.087
+     ],
+     [
+      -25,
+      -0.005
+     ],
+     [
+      -20,
+      -0.142
+     ],
+     [
+      -15,
+      -0.185
+     ],
+     [
+      -10,
+      0.004
+     ],
+     [
+      -5,
+      0.138
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      0.016
+     ],
+     [
+      10,
+      0.137
+     ],
+     [
+      15,
+      0.074
+     ],
+     [
+      20,
+      -0.08
+     ],
+     [
+      25,
+      0.072
+     ],
+     [
+      30,
+      0.255
+     ],
+     [
+      35,
+      0.571
+     ],
+     [
+      40,
+      0.07
+     ],
+     [
+      45,
+      0.102
+     ],
+     [
+      50,
+      -0.012
+     ],
+     [
+      55,
+      0.336
+     ],
+     [
+      60,
+      0.23
+     ],
+     [
+      65,
+      0.138
+     ],
+     [
+      70,
+      -0.04
+     ],
+     [
+      75,
+      -0.144
+     ],
+     [
+      80,
+      0.025
+     ],
+     [
+      85,
+      -0.53
+     ],
+     [
+      90,
+      -0.051
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   },
+   {
+    "id": "ethereum",
+    "unidad": "%",
+    "antes": -0.101,
+    "r30": 0.382,
+    "normal30": 0.474,
+    "serie": [
+     [
+      -120,
+      0.102
+     ],
+     [
+      -115,
+      0.049
+     ],
+     [
+      -110,
+      0.039
+     ],
+     [
+      -105,
+      0.124
+     ],
+     [
+      -100,
+      0.122
+     ],
+     [
+      -95,
+      0.167
+     ],
+     [
+      -90,
+      0.219
+     ],
+     [
+      -85,
+      0.342
+     ],
+     [
+      -80,
+      0.206
+     ],
+     [
+      -75,
+      -0.019
+     ],
+     [
+      -70,
+      0.193
+     ],
+     [
+      -65,
+      0.166
+     ],
+     [
+      -60,
+      0.201
+     ],
+     [
+      -55,
+      0.142
+     ],
+     [
+      -50,
+      0.229
+     ],
+     [
+      -45,
+      0.107
+     ],
+     [
+      -40,
+      0.177
+     ],
+     [
+      -35,
+      0.164
+     ],
+     [
+      -30,
+      0.067
+     ],
+     [
+      -25,
+      0.086
+     ],
+     [
+      -20,
+      -0.017
+     ],
+     [
+      -15,
+      -0.151
+     ],
+     [
+      -10,
+      -0.027
+     ],
+     [
+      -5,
+      0.177
+     ],
+     [
+      0,
+      0.0
+     ],
+     [
+      5,
+      0.018
+     ],
+     [
+      10,
+      0.125
+     ],
+     [
+      15,
+      0.041
+     ],
+     [
+      20,
+      -0.023
+     ],
+     [
+      25,
+      0.227
+     ],
+     [
+      30,
+      0.38
+     ],
+     [
+      35,
+      0.783
+     ],
+     [
+      40,
+      0.284
+     ],
+     [
+      45,
+      0.219
+     ],
+     [
+      50,
+      0.155
+     ],
+     [
+      55,
+      0.436
+     ],
+     [
+      60,
+      0.293
+     ],
+     [
+      65,
+      0.148
+     ],
+     [
+      70,
+      -0.127
+     ],
+     [
+      75,
+      -0.159
+     ],
+     [
+      80,
+      0.011
+     ],
+     [
+      85,
+      -0.519
+     ],
+     [
+      90,
+      0.024
+     ]
+    ],
+    "fuente": "Kraken + Coinbase",
+    "fuentes": 2
+   }
+  ]
+ }
 }

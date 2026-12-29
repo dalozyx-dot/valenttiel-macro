@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-29",
-   "actualizado": "2026-12-29T00:06:02-03:00",
-   "titular": "Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed",
+   "actualizado": "2026-12-29T13:06:17-03:00",
+   "titular": "Precios de viviendas: Case-Shiller 2,4% anual, en línea con lo previsto; FHFA 1,5%",
    "novedades": [
     {
      "cuando": "2026-12-29T00:06:02-03:00",
      "texto": "Primer resumen del día: Hoy: precios de viviendas (Case-Shiller) y subasta a 7 años; el miércoles, minutas de la Fed"
+    },
+    {
+     "cuando": "2026-12-29T13:06:17-03:00",
+     "texto": "Datos nuevos: Case-Shiller 20 ciudades a/a (oct) 2,4%; Índice de precios de la vivienda FHFA a/a (oct) 1,5%; Índice Case-Shiller de precios de viviendas a/a (oct): 2,4%. Se midió cómo se movieron 3 activos tras Case-Shiller."
     }
    ]
   },
