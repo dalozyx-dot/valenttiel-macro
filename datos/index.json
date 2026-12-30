@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-30",
+   "actualizado": "2026-12-30T00:06:27-03:00",
+   "titular": "Hoy, a las 16:00, salen las minutas de la Fed; antes, el PMI de Chicago",
+   "novedades": [
+    {
+     "cuando": "2026-12-30T00:06:27-03:00",
+     "texto": "Primer resumen del día: Hoy, a las 16:00, salen las minutas de la Fed; antes, el PMI de Chicago"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-29",
    "actualizado": "2026-12-29T15:06:05-03:00",
    "titular": "Subasta de notas a 7 años: rindió 4,985%, contra 4,708% de la anterior; demanda algo menor",
