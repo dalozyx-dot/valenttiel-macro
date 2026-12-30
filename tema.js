@@ -35,8 +35,8 @@
       b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+M[k][2]+'</svg><span>'+M[k][0]+'</span>';
       b.onclick=function(){aplicar(k);try{localStorage.setItem(K,k)}catch(e){}};g.appendChild(b);
     });
-    var r=document.querySelector('.top .wrap .clock'),h=document.querySelector('header.top');
-    if(r)r.parentNode.insertBefore(g,r.nextSibling);else if(h)h.appendChild(g);else{g.classList.add('flota');document.body.appendChild(g);}
+    var u=document.querySelector('.cabezal .join');
+    if(u)u.parentNode.insertBefore(g,u);else{g.classList.add('flota');document.body.appendChild(g);}
     aplicar(t);
   }
   window.addEventListener('storage',function(e){if(e.key===K)aplicar(leer())});   /* otra pestaña abierta */

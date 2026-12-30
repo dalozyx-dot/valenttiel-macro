@@ -2,7 +2,7 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<script src="../tema.js?v=4"></script>
+<script src="../tema.js?v=6"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" type="image/png" href="../img/icono.png">
 <link rel="apple-touch-icon" href="../img/icono.png">
@@ -13,11 +13,11 @@
 <meta property="og:title" content="Calculadora Valenttiel">
 <meta property="og:description" content="Lotes, contratos, microcontratos y apalancamiento según tu riesgo. Gratis y sin crear cuenta.">
 <meta property="og:url" content="https://valenttielmacro.github.io/calculadora/">
-<meta property="og:image" content="https://valenttielmacro.github.io/img/icono.png">
+<meta property="og:image" content="https://valenttielmacro.github.io/img/portada.jpg">
 <meta name="twitter:card" content="summary">
 <script src="../medir.js" defer></script>
 <!--INICIO-->
-<title>Calculadora Valenttiel</title>
+<title>Calculadora de riesgo | Valenttiel Macro</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Lotes, contratos, microcontratos y apalancamiento según tu riesgo.">
 <meta name="robots" content="noindex">
@@ -51,10 +51,6 @@ button{cursor:pointer}
 .muted{color:var(--muted)}.small{font-size:14px}
 .num{font-family:var(--m);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
 .grad{background:linear-gradient(100deg,var(--ink) 35%,var(--mint) 78%,var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
-header.top{padding-block:20px 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}
-header.top nav{display:flex;gap:18px}
-header.top a{font-size:14.5px;color:var(--muted);text-underline-offset:3px;text-decoration-color:var(--line)}header.top a:hover{color:var(--mint)}
-.brand{font-weight:600;font-size:17px;letter-spacing:-.03em}.brand span{color:var(--mint)}
 .intro{display:grid;gap:10px;padding-block:22px 24px}
 .intro p{color:var(--muted);max-width:58ch;font-size:17px}
 
@@ -96,7 +92,7 @@ details[open]>summary::after{content:"–"}
 details>div{display:grid;gap:14px;padding-top:14px}
 form>div.grp{display:grid;gap:16px}
 
-.res{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px);display:grid;gap:20px}
+.res{position:sticky;top:calc(env(safe-area-inset-top,0px) + 80px);display:grid;gap:20px}
 .ans{display:grid;gap:5px}
 .ans .big{font:600 clamp(40px,6vw,66px)/1.04 var(--f);letter-spacing:-.05em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .ans .big small{font-size:.46em;font-weight:500;letter-spacing:-.03em;color:var(--muted);-webkit-text-fill-color:var(--muted)}
@@ -172,13 +168,18 @@ footer{border-top:1px solid var(--line);padding-block:20px 34px;display:grid;gap
 @media(max-width:430px){.racha{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <!--CORTE-->
-<link rel="stylesheet" href="../tema.css?v=3">
+<link rel="stylesheet" href="../tema.css?v=8">
 </head>
 <body>
 <!--CUERPO-->
 <div class="aura" aria-hidden="true"></div>
+<header class="cabezal"><div class="cabezal-in">
+  <a class="marca-v" href="../" aria-label="Valenttiel Macro, inicio">Valenttiel <span>Macro</span></a>
+  <nav class="menu-v" aria-label="Secciones"><a href="../">Mercado</a><a href="../cabina/" class="on">Cabina</a><a href="../fondeo/">Fondeo</a><a href="../academia/">Academia</a></nav>
+  <a class="join" href="../?de=calculadora#sumate">Sumate</a>
+</div></header>
+<nav class="submenu" aria-label="Dentro de Cabina"><div class="cabezal-in"><a href="../cabina/">Sesión</a><a href="../calculadora/" aria-current="page">Calculadora</a><a href="../reto/">Liga</a></div></nav>
 <div class="wrap">
-  <header class="top"><div class="brand">Valenttiel <span>Calculadora</span></div><nav aria-label="Secciones"><a href="https://valenttielmacro.github.io/">Macro</a> <a href="https://valenttielmacro.github.io/cabina/">Cabina</a> <a href="https://valenttielmacro.github.io/fondeo/">Fondeo</a> <a href="https://valenttielmacro.github.io/reto/">Liga</a> <a href="https://valenttielmacro.github.io/academia/">Academia</a></nav></header>
   <div class="intro"><h1 class="grad">¿Con cuánto entro?</h1><p>Poné tu cuenta, tu riesgo y tu stop. Te dice cuántos contratos, micros, lotes o monedas, y con qué apalancamiento.</p></div>
   <div class="tabs" id="tabs" role="group" aria-label="Mercado"></div>
   <div class="aviso" id="aviso" role="status" hidden></div>
@@ -595,15 +596,20 @@ function desdeLink(){
 }
 addEventListener('hashchange',function(){desdeLink();all()});
 var PROD={BTC:'BTC-USD',ETH:'ETH-USD',SOL:'SOL-USD',XRP:'XRP-USD'};
-function traerPrecio(b){
+/* Cripto arranca con el precio real: solo si siguen los valores de ejemplo, así nunca pisa lo que escribiste. */
+var AUTO={};
+function deEjemplo(){var m=S.m.cri,c=C.COIN[m.inst];return m.inst!=='Otra'&&m.sm==='precio'&&m.entry===c.ex[0]&&m.stop===c.ex[1]}
+function autoPrecio(){var b=$('precio');if(!b||S.mkt!=='cri'||AUTO[S.m.cri.inst]||!deEjemplo())return;AUTO[S.m.cri.inst]=1;traerPrecio(b,true)}
+function traerPrecio(b,solo){
   var m=S.m.cri,inst=m.inst;b.disabled=true;b.textContent='Buscando…';
   var c=new AbortController(),t=setTimeout(function(){c.abort()},8000);
   fetch('https://api.exchange.coinbase.com/products/'+PROD[inst]+'/ticker',{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
     var p=parseFloat(j.price);if(!(p>0))throw 0;if(S.mkt!=='cri'||m.inst!==inst)return;
+    if(solo&&!deEjemplo()){var x=$('precio');if(x){x.disabled=false;x.textContent='Usar el precio actual'}return}
     var dec=C.COIN[inst].dec;
     if(m.sm==='precio'&&m.entry>0&&m.stop>0)m.stop=+(p*m.stop/m.entry).toFixed(dec);
-    m.entry=+p.toFixed(dec);all();var n=$('precio-n');n.hidden=false;n.textContent='Precio de Coinbase en dólares de las '+new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false})+'. El stop mantiene la misma distancia; tu exchange puede diferir.';$('precio').focus({preventScroll:true});
-  }).catch(function(){b.disabled=false;b.textContent='Usar el precio actual';var n=$('precio-n');if(n){n.hidden=false;n.textContent='No se pudo traer el precio. Escribilo a mano.'}}).finally(function(){clearTimeout(t)});
+    m.entry=+p.toFixed(dec);all();var n=$('precio-n');n.hidden=false;n.textContent='Precio de Coinbase en dólares de las '+new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false})+'. El stop mantiene la misma distancia; tu exchange puede diferir.';if(!solo)$('precio').focus({preventScroll:true});
+  }).catch(function(){b.disabled=false;b.textContent='Usar el precio actual';var n=$('precio-n');if(n&&!solo){n.hidden=false;n.textContent='No se pudo traer el precio. Escribilo a mano.'}}).finally(function(){clearTimeout(t)});
 }
 $('form').addEventListener('click',function(e){
   var m=S.m[S.mkt],b=e.target.closest('button');if(!b)return;
@@ -733,7 +739,8 @@ function cargaAgenda(){
 if(EN_WEB){cargaAgenda();setInterval(cargaAgenda,300000);setInterval(aviso,30000)}
 
 if('serviceWorker' in navigator&&location.hostname==='valenttielmacro.github.io')navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){});
-desdeLink();all();diario();
+desdeLink();all();diario();autoPrecio();
+$('tabs').addEventListener('click',function(){setTimeout(autoPrecio,0)});$('form').addEventListener('change',function(){setTimeout(autoPrecio,0)});
 })();
 </script>
 </body>

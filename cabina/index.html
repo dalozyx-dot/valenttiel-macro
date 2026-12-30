@@ -2,7 +2,7 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
-<script src="../tema.js?v=4"></script>
+<script src="../tema.js?v=6"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Cabina de sesión | Valenttiel Macro</title>
 <meta name="description" content="Tu sesión de Nueva York en una sola pantalla: cuándo mirar, qué dato viene, si tu protocolo te deja operar y cuánto arriesgar.">
@@ -11,9 +11,9 @@
 <meta property="og:site_name" content="Valenttiel Macro">
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="Cabina de sesión Valenttiel">
-<meta property="og:description" content="Semáforo de sesión, killzones, datos fuertes, protocolo del día y tamaño de posición. Todo en una pantalla, gratis.">
+<meta property="og:description" content="Semáforo de sesión, horarios, datos fuertes, protocolo del día y tamaño de posición. Todo en una pantalla, gratis.">
 <meta property="og:url" content="https://valenttielmacro.github.io/cabina/">
-<meta property="og:image" content="https://valenttielmacro.github.io/img/icono-512.png">
+<meta property="og:image" content="https://valenttielmacro.github.io/img/portada.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="../img/icono.png">
 <link rel="apple-touch-icon" href="../img/icono.png">
@@ -30,18 +30,15 @@ h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.028em;text-w
 h2{font-size:20px;line-height:1.2}h3{font-size:15px}
 a{color:var(--mint)}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px}
-.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
 .muted{color:var(--muted)}.small{font-size:13.5px}.num{font-family:var(--m);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
 .aura{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 10% -10%,color-mix(in srgb,var(--up) 22%,transparent),transparent),radial-gradient(50% 50% at 100% 0%,rgba(58,150,178,.18),transparent),var(--bg)}
 .aura.rojo{background:radial-gradient(60% 50% at 10% -10%,rgba(240,123,107,.2),transparent),radial-gradient(50% 50% at 100% 0%,rgba(58,150,178,.12),transparent),var(--bg)}
 .aura.ambar{background:radial-gradient(60% 50% at 10% -10%,color-mix(in srgb,var(--amber) 18%,transparent),transparent),radial-gradient(50% 50% at 100% 0%,rgba(58,150,178,.14),transparent),var(--bg)}
-header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 18px;padding-block:16px 0}
-.brand{font-weight:600;font-size:17px;letter-spacing:-.03em;text-decoration:none;color:inherit}.brand span{color:var(--mint)}
-header nav{display:flex;flex-wrap:wrap;gap:4px 16px}header nav a{font-size:14px;color:var(--muted);text-decoration:none}header nav a:hover{color:var(--ink)}
 main{display:grid;gap:16px;padding-block:22px 60px}
 .card{background:linear-gradient(160deg,var(--glass2),var(--glass));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:20px;padding:20px}
 .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}.grid>.ancha{grid-column:span 2}
-.k{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.k{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 /* semáforo */
 .sem{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px 26px;align-items:center;padding:22px 24px;border-radius:24px}
 .luz{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;position:relative;background:#1a2420;box-shadow:inset 0 0 0 1px var(--line)}
@@ -60,7 +57,7 @@ main{display:grid;gap:16px;padding-block:22px 60px}
 .datos .h{font:600 14px var(--m);color:var(--amber)}.datos .t{min-width:0}.datos .t b{display:block;font-weight:500;line-height:1.3}.datos .t small{color:var(--muted);font-size:12px}
 .chip{font-size:12px;border-radius:999px;padding:2px 9px;box-shadow:inset 0 0 0 1px var(--line);color:var(--muted);white-space:nowrap}
 .stars{color:var(--amber);letter-spacing:.05em;font-size:12px}.stars i{color:color-mix(in srgb,var(--ink) 18%,transparent);font-style:normal}
-.pais{font:600 11px var(--m);color:var(--muted);padding:2px 6px;border-radius:5px;background:color-mix(in srgb,var(--ink) 6%,transparent);margin-right:6px}
+.pais{font:600 12px var(--m);color:var(--muted);padding:2px 6px;border-radius:5px;background:color-mix(in srgb,var(--ink) 6%,transparent);margin-right:6px}
 /* protocolo */
 .marcador{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
 .marcador div{padding:12px;border-radius:14px;background:color-mix(in srgb,var(--bg) 50%,transparent);box-shadow:inset 0 0 0 1px var(--line)}.marcador b{display:block;font:600 26px/1.1 var(--m);letter-spacing:-.04em}
@@ -90,12 +87,17 @@ footer{padding-block:10px 40px;color:var(--muted);font-size:13px;display:grid;ga
 @media(max-width:1020px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.grid>.ancha{grid-column:1/-1}}
 @media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}.grid>.ancha{grid-column:auto}.sem{grid-template-columns:auto minmax(0,1fr);padding:18px}.relojes{grid-column:1/-1;grid-template-columns:repeat(2,auto);justify-content:space-between;text-align:left}.luz{width:62px;height:62px}.luz i{width:40px;height:40px}.campos{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:16px}}
 </style>
-<link rel="stylesheet" href="../tema.css?v=3">
+<link rel="stylesheet" href="../tema.css?v=8">
 </head>
 <body>
 <div class="aura" id="aura" aria-hidden="true"></div>
+<header class="cabezal"><div class="cabezal-in">
+  <a class="marca-v" href="../" aria-label="Valenttiel Macro, inicio">Valenttiel <span>Macro</span></a>
+  <nav class="menu-v" aria-label="Secciones"><a href="../">Mercado</a><a href="../cabina/" class="on">Cabina</a><a href="../fondeo/">Fondeo</a><a href="../academia/">Academia</a></nav>
+  <a class="join" href="../?de=cabina#sumate">Sumate</a>
+</div></header>
+<nav class="submenu" aria-label="Dentro de Cabina"><div class="cabezal-in"><a href="../cabina/" aria-current="page">Sesión</a><a href="../calculadora/">Calculadora</a><a href="../reto/">Liga</a></div></nav>
 <div class="wrap">
-  <header class="top"><a class="brand" href="../">Valenttiel <span>Cabina</span></a><nav aria-label="Secciones"><a href="../">Macro</a><a href="../academia/">Academia</a><a href="../fondeo/">Fondeo</a><a href="../calculadora/">Calculadora</a><a href="../reto/">Liga</a></nav></header>
   <main id="app">
     <section class="card sem gris" id="sem" aria-live="polite">
       <div class="luz" aria-hidden="true"><i></i></div>
@@ -106,7 +108,7 @@ footer{padding-block:10px 40px;color:var(--muted);font-size:13px;display:grid;ga
 
     <section class="card linea"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h2>Tu día en una línea</h2><span class="muted small" id="lin-sub">Horario de Argentina</span></div>
       <div id="lin" style="margin-top:12px"></div>
-      <div class="ley"><span><i style="background:rgba(92,198,214,.45)"></i>Asia · acumulación</span><span><i style="background:rgba(165,140,230,.5)"></i>Londres · manipulación</span><span><i style="background:rgba(38,166,154,.5)"></i>Nueva York · distribución</span><span><i style="background:rgba(134,137,147,.5)"></i>Cierre de Londres · gestión</span><span><i style="background:#FF9800"></i>Tu ventana</span><span><i style="background:var(--muted);width:2px;height:12px"></i>Apertura 00:00 NY · caro arriba, barato abajo</span><span><i style="background:var(--red);width:3px;height:12px"></i>Dato ★★★</span></div>
+      <div class="ley"><span><i style="background:rgba(92,198,214,.45)"></i>Asia</span><span><i style="background:rgba(165,140,230,.5)"></i>Londres</span><span><i style="background:rgba(38,166,154,.5)"></i>Nueva York</span><span><i style="background:rgba(134,137,147,.5)"></i>Cierre de Londres</span><span><i style="background:#FF9800"></i>Tu ventana</span><span><i style="background:var(--muted);width:2px;height:12px"></i>Apertura 00:00 NY</span><span><i style="background:var(--red);width:3px;height:12px"></i>Dato ★★★</span></div>
     </section>
 
     <div class="grid">
@@ -140,7 +142,7 @@ footer{padding-block:10px 40px;color:var(--muted);font-size:13px;display:grid;ga
         <p class="small" style="margin-top:10px"><a href="../calculadora/">Calculadora completa: forex, CFD, cripto y acciones</a></p>
       </section>
 
-      <section class="card ancha"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h2>Nasdaq 100</h2><span class="muted small">H1 manda, M5 ejecuta</span></div><div class="tv" id="tv" style="margin-top:12px"></div></section>
+      <section class="card ancha"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap"><h2>Nasdaq 100</h2><span class="muted small">Primero el contexto, después la entrada</span></div><div class="tv" id="tv" style="margin-top:12px"></div></section>
     </div>
   </main>
   <footer><p>El semáforo aplica tus reglas y los horarios del método: es una herramienta de disciplina, no una señal de compra o venta. Contenido educativo, no es asesoramiento financiero. Operar implica riesgo de pérdida.</p><p>Calendario: Forex Factory y resúmenes verificados de Valenttiel Macro. Gráfico: TradingView. Lo que anotás queda solo en este dispositivo.</p><p data-medir></p></footer>
@@ -230,10 +232,10 @@ function estado(now){
   if(vent){if(medio)return{c:'ambar',k:'Ventana abierta',t:'Esperá el dato',p:medio.n+' ('+'★★) '+(medio.t>now?'sale en '+dur(medio.t-now):'acaba de salir')+'.',n:'Dejá que el precio lo digiera antes de ejecutar.'};
     if(faltan)return{c:'ambar',k:'Ventana abierta · cierra en '+dur(vent.fin-now),t:'Buscá tu setup',p:'Te faltan '+faltan+' punto'+(faltan>1?'s':'')+' del checklist para tener un trade.',n:'Sin checklist completo no hay entrada.'};
     return{c:'verde',k:'Ventana abierta · cierra en '+dur(vent.fin-now),t:'Checklist completo',p:'Tu operación cumple tu plan. Ejecutá con el tamaño calculado y el stop puesto.',n:'Es tu protocolo, no una señal de compra o venta.'};}
-  if(nyk&&hoyV&&hoyV.ini>now)return{c:'ambar',k:'Killzone de Nueva York',t:'Mirá, no ejecutes',p:'Tu ventana abre en '+dur(hoyV.ini-now)+', a las '+hora(hoyV.ini)+'.',n:'Marcá tus niveles y esperá tu momento.'};
-  if(nyk||cie)return{c:'gris',k:cie?'Cierre de Londres':'Killzone de Nueva York',t:hoyV&&hoyV.fin<=now?'Tu ventana de hoy ya cerró':'Gestioná, no inicies',p:cie?'Toma de ganancias y retrocesos: ideal para gestionar, no para iniciar.':'Fuera de tu ventana.',n:'No opero todo el día. Opero mi ventana.'};
+  if(nyk&&hoyV&&hoyV.ini>now)return{c:'ambar',k:'Sesión de Nueva York',t:'Mirá, no ejecutes',p:'Tu ventana abre en '+dur(hoyV.ini-now)+', a las '+hora(hoyV.ini)+'.',n:'Marcá tus niveles y esperá tu momento.'};
+  if(nyk||cie)return{c:'gris',k:cie?'Cierre de Londres':'Sesión de Nueva York',t:hoyV&&hoyV.fin<=now?'Tu ventana de hoy ya cerró':'Gestioná, no inicies',p:cie?'Toma de ganancias y retrocesos: ideal para gestionar, no para iniciar.':'Fuera de tu ventana.',n:'No opero todo el día. Opero mi ventana.'};
   const l=en('londres');
-  return{c:'gris',k:l?'Killzone de Londres':en('asia')?'Sesión de Asia':'Fuera de la ventana',t:pv?(pv.ini-now<12*36e5?'Ventana en '+dur(pv.ini-now):'Próxima ventana '+cuandoLargo(pv.ini)):'Sin ventana',p:pv?'De '+hora(pv.ini)+' a '+hora(pv.fin)+' de Argentina'+(pv.ini-now<12*36e5?'.':', en '+dur(pv.ini-now)+'.'):'',n:l?'Londres suele manipular: anotá a dónde fue a buscar liquidez.':'Prepará tu análisis en H1 mientras tanto.'};
+  return{c:'gris',k:l?'Sesión de Londres':en('asia')?'Sesión de Asia':'Fuera de la ventana',t:pv?(pv.ini-now<12*36e5?'Ventana en '+dur(pv.ini-now):'Próxima ventana '+cuandoLargo(pv.ini)):'Sin ventana',p:pv?'De '+hora(pv.ini)+' a '+hora(pv.fin)+' de Argentina'+(pv.ini-now<12*36e5?'.':', en '+dur(pv.ini-now)+'.'):'',n:l?'Tu sesión todavía no empezó: mirá sin operar.':'Prepará tu análisis mientras tanto.'};
 }
 
 /* ---------- línea del día (SVG) ---------- */
@@ -243,7 +245,7 @@ function linea(){
   g.append(sv('rect',{x:0,y:44,width:W,height:34,rx:8,fill:'var(--hondo)'}));
   for(const s of sesionesDe(ini,fin)){const a=x(s.ini),b=x(s.fin);if(b-a<1)continue;
     if(s.id==='ventana'){g.append(sv('rect',{x:a,y:40,width:b-a,height:42,rx:6,fill:'none',stroke:'var(--amber)','stroke-width':2}));g.append(sv('text',{x:(a+b)/2,y:100,'text-anchor':'middle','font-size':13,fill:'var(--amber)','font-family':'Geist,sans-serif','font-weight':600},hora(s.ini)+'–'+hora(s.fin)));}
-    else{g.append(sv('rect',{x:a,y:44,width:b-a,height:34,rx:6,fill:s.c}));if(b-a>60)g.append(sv('text',{x:a+8,y:65,'font-size':12.5,fill:'var(--ink-fuerte)','font-family':'Geist,sans-serif'},s.n));}}
+    else{g.append(sv('rect',{x:a,y:44,width:b-a,height:34,rx:6,fill:s.c}));if(b-a>60)g.append(sv('text',{x:a+8,y:65,'font-size':12.5,fill:'var(--ink-fuerte)','font-family':'Geist,sans-serif'},s.n.length*6.9+12>b-a&&s.n.indexOf(' de ')>0?s.n.split(' de ')[0]:s.n));}}
   /* apertura de medianoche de Nueva York: la referencia del día (Clase 2) */
   for(let k=-1;k<=1;k++){const b=new Date(+ini+k*864e5+12*36e5),q=partes(b,NY),m=enNY(+q.year,+q.month,+q.day,0,0);if(m>=ini&&m<fin){const xm=x(m);g.append(sv('line',{x1:xm,x2:xm,y1:36,y2:84,stroke:'var(--muted)','stroke-width':1.5,'stroke-dasharray':'3 4'}),sv('text',{x:xm+5,y:34,'font-size':11.5,fill:'var(--muted)','font-family':'Geist Mono,monospace'},'00:00 NY'));}}
   for(let h=0;h<=24;h+=paso){const xx=h/24*W;g.append(sv('line',{x1:xx,x2:xx,y1:80,y2:86,stroke:'var(--line)'}));if(h<24)g.append(sv('text',{x:xx+(h?0:2),y:116,'text-anchor':h?'middle':'start','font-size':11.5,fill:'var(--muted)','font-family':'Geist Mono,monospace'},String(h).padStart(2,'0')+':00'));}
@@ -262,9 +264,9 @@ function lista(){
 
 /* ---------- checklist ---------- */
 const CHK=[
-  {t:'H1 marca la dirección: sé si hoy busco compras o ventas.'},
+  {t:'Tengo clara la dirección: sé si hoy busco compras o ventas.'},
   {t:'El precio llegó al nivel que marqué antes, no a uno que elegí recién.'},
-  {t:'Tengo mi confirmación en M5, con la vela cerrada.'},
+  {t:'Tengo mi confirmación, con la vela cerrada.'},
   {t:'La entrada está en mi plan, escrita antes de la sesión.'},
   {t:'Stop y objetivo marcados antes de entrar, como mínimo 1:2.'},
   {t:'Sin dato de impacto alto en los próximos 15 minutos.',auto:true}];
@@ -306,7 +308,7 @@ function sonar(n=2){try{ac=ac||new(window.AudioContext||window.webkitAudioContex
   for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),a=t0+i*.24;o.type='sine';o.frequency.value=i?1046.5:880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.0001,a);g.gain.exponentialRampToValueAtTime(.2,a+.02);g.gain.exponentialRampToValueAtTime(.0001,a+.2);o.start(a);o.stop(a+.22);}}catch(e){}}
 function avisar(t,cuerpo){if(!ST.cfg.avisos)return;sonar();try{if('Notification'in window&&Notification.permission==='granted'&&document.hidden)new Notification(t,{body:cuerpo,icon:'../img/icono.png',tag:'cabina'});}catch(e){}}
 function pintaBtns(){
-  const a=$('b-av');a.textContent=ST.cfg.avisos?'🔔 Avisos activados':'🔕 Activar avisos';a.setAttribute('aria-pressed',String(!!ST.cfg.avisos));
+  const a=$('b-av');a.textContent=ST.cfg.avisos?'Avisos activados':'Activar avisos';a.setAttribute('aria-pressed',String(!!ST.cfg.avisos));
   $('av-n').textContent=ST.cfg.avisos?'Suena cuando cambia el semáforo'+('Notification'in window&&Notification.permission==='granted'?', y te avisa aunque estés en otra pestaña.':'. Dejá esta pestaña abierta.'):'';
   const w=$('b-wl');if('wakeLock'in navigator){w.hidden=false;w.textContent=wl?'☀️ Pantalla encendida':'Mantener pantalla encendida';w.setAttribute('aria-pressed',String(!!wl));}
 }
