@@ -1,6 +1,20 @@
 {
  "dichos": [
   {
+   "quien": "Comité Federal de Mercado Abierto (FOMC)",
+   "cargo": "Minutas de la reunión del 8 y 9/12",
+   "cuando": "2026-12-30T16:00-03:00",
+   "dijo": "Todos los participantes apoyaron subir la tasa 0,25 puntos, a 4%-4,25%. La mayoría consideró que el avance para bajar la inflación hacia 2% se había estancado, y casi todos vieron probable que hagan falta más subas. Un par de participantes vio mérito en subir 0,5 puntos, pero eligieron 0,25.",
+   "cita": "The Committee will deliver price stability.",
+   "tema": "Tasas",
+   "porque": "Las minutas muestran hacia dónde miraba el comité y por eso el mercado las sigue de cerca.",
+   "impacto": "alto",
+   "fuente": {
+    "nombre": "Reserva Federal: minutas del FOMC",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+   }
+  },
+  {
    "quien": "Junta del Banco de Japón",
    "cargo": "Resumen de opiniones de la reunión del 17 y 18/12",
    "cuando": "2026-12-27T20:50:00-03:00",
@@ -102,7 +116,8 @@
  "vistos": [
   "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
   "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+  "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
  ],
- "actualizado": "2026-12-28T20:02:28-03:00"
+ "actualizado": "2026-12-30T17:06:14-03:00"
 }
