@@ -2,8 +2,8 @@
  "dias": [
   {
    "fecha": "2026-12-30",
-   "actualizado": "2026-12-30T13:06:07-03:00",
-   "titular": "El PMI de Chicago de diciembre bajó a 53,9, menos de lo previsto; a las 16:00 salen las minutas de la Fed",
+   "actualizado": "2026-12-30T17:06:30-03:00",
+   "titular": "Minutas de la Fed: todos apoyaron la suba de 0,25 puntos y casi todos ven probables más subas",
    "novedades": [
     {
      "cuando": "2026-12-30T00:06:27-03:00",
@@ -12,6 +12,10 @@
     {
      "cuando": "2026-12-30T13:06:07-03:00",
      "texto": "Datos nuevos: PMI de Chicago (dic) 53,9."
+    },
+    {
+     "cuando": "2026-12-30T17:06:30-03:00",
+     "texto": "Datos nuevos: Minutas de la Fed (reunión del 8 y 9/12): Publicadas."
     }
    ]
   },

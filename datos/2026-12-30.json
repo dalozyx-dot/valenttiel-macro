@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-30",
- "actualizado": "2026-12-30T13:06:07-03:00",
- "titular": "El PMI de Chicago de diciembre bajó a 53,9, menos de lo previsto; a las 16:00 salen las minutas de la Fed",
- "bajada": "El índice de Chicago cayó de 57,4 a 53,9 (previsto: 56) y sigue sobre 50. A las 16:00 la Fed publica las minutas de su reunión del 8 y 9/12. El jueves 31/12 salen los subsidios por desempleo y el viernes 1/1 es feriado en EE.UU.",
+ "actualizado": "2026-12-30T17:06:30-03:00",
+ "titular": "Minutas de la Fed: todos apoyaron la suba de 0,25 puntos y casi todos ven probables más subas",
+ "bajada": "Las minutas de la reunión del 8 y 9/12 salieron a las 16:00. La mayoría vio estancado el avance de la inflación. El jueves 31/12 salen los subsidios por desempleo y el viernes 1/1 es feriado en EE.UU.",
  "termometro": [
   {
    "factor": "Inflación (PCE)",
@@ -32,7 +32,7 @@
  "ideas": [
   {
    "titulo": "Minutas de la Fed (★★★)",
-   "texto": "A las 16:00 (hora Arg) se publican las minutas de la reunión del 8 y 9/12. Cuentan cómo discutió el comité la tasa y los próximos pasos, por eso se las mira con atención."
+   "texto": "Todos los participantes apoyaron subir la tasa a 4%-4,25%. La mayoría dijo que el avance hacia la meta de 2% se había estancado, y casi todos ven probables más subas. Un par vio mérito en subir 0,5 puntos (federalreserve.gov)."
   },
   {
    "titulo": "PMI de Chicago (★)",
@@ -53,11 +53,11 @@
    "sorpresa": "menor"
   }
  ],
- "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
+ "fed": "Las minutas del 8 y 9/12 confirman que la suba de 0,25 puntos, a 4%-4,25%, fue por unanimidad (12-0). Casi todos los participantes ven probable que haya más subas y un par admitió que podrían ser mayores a 0,25 si la inflación no muestra avances (federalreserve.gov, 30/12 16:00 hora Arg).",
  "mercado": [
-  "Todavía no hay una medición de activos publicada para el dato de la mañana; la atención está en las minutas de la Fed de las 16:00."
+  "No hay una medición de activos publicada para las minutas: no se mide a mano. Sin cifras de un medio reconocido leído hoy, no se informan movimientos."
  ],
- "leccion": "Las minutas de la Fed no cambian la tasa: muestran cómo pensaba el comité en la reunión pasada. El mercado las lee buscando pistas sobre las próximas decisiones, y a veces reacciona en pocos minutos.",
+ "leccion": "Las minutas no cambian la tasa: cuentan cómo discutió el comité la decisión anterior. Se leen buscando pistas sobre los próximos pasos, aunque la situación puede haber cambiado desde la reunión.",
  "agenda": [
   {
    "cuando": "2026-12-30T11:45:00-03:00",
@@ -70,7 +70,8 @@
   {
    "cuando": "2026-12-30T16:00:00-03:00",
    "evento": "Minutas de la Fed (reunión del 8 y 9/12)",
-   "impacto": "alto"
+   "impacto": "alto",
+   "salio": "Publicadas"
   },
   {
    "cuando": "2026-12-31T10:30:00-03:00",
@@ -126,7 +127,7 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *Valenttiel Macro · mediodía*\n\nEl PMI de Chicago de diciembre salió en 53,9 (previsto 56, anterior 57,4): sigue sobre 50 pero es el nivel más bajo desde agosto.\n\nA las 16:00 (hora Arg) salen las minutas de la Fed de la reunión del 8 y 9/12. Mañana, subsidios por desempleo; el viernes 1/1 es feriado en EE.UU.\n\nhttps://dalozyx-dot.github.io/valenttiel-macro/\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *Valenttiel Macro · tarde*\n\nSalieron las minutas de la Fed (reunión del 8 y 9/12): todos apoyaron subir la tasa 0,25 puntos a 4%-4,25%, la mayoría vio estancado el avance de la inflación y casi todos ven probables más subas.\n\nMañana, subsidios por desempleo; el viernes 1/1 es feriado en EE.UU.\n\nhttps://dalozyx-dot.github.io/valenttiel-macro/\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Finviz: calendario económico (30/12 al 1/1)",
@@ -151,6 +152,10 @@
   {
    "nombre": "Rio Times: Chicago Business Barometer de diciembre (cita a MNI)",
    "url": "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/"
+  },
+  {
+   "nombre": "Reserva Federal: minutas del FOMC del 8 y 9/12",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
   }
  ],
  "novedades": [
@@ -161,6 +166,10 @@
   {
    "cuando": "2026-12-30T13:06:07-03:00",
    "texto": "Datos nuevos: PMI de Chicago (dic) 53,9."
+  },
+  {
+   "cuando": "2026-12-30T17:06:30-03:00",
+   "texto": "Datos nuevos: Minutas de la Fed (reunión del 8 y 9/12): Publicadas."
   }
  ],
  "mundo": [
