@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-30",
- "actualizado": "2026-12-30T00:06:27-03:00",
- "titular": "Hoy, a las 16:00, salen las minutas de la Fed; antes, el PMI de Chicago",
- "bajada": "A las 11:45 sale el PMI de Chicago de diciembre (anterior: 57,4) y a las 16:00 la Fed publica las minutas de su reunión del 8 y 9/12. El jueves 31/12 salen los subsidios por desempleo, el viernes 1/1 es feriado en EE.UU. y la semana próxima llegan ISM, JOLTS y el informe de empleo (viernes 8/1).",
+ "actualizado": "2026-12-30T13:06:07-03:00",
+ "titular": "El PMI de Chicago de diciembre bajó a 53,9, menos de lo previsto; a las 16:00 salen las minutas de la Fed",
+ "bajada": "El índice de Chicago cayó de 57,4 a 53,9 (previsto: 56) y sigue sobre 50. A las 16:00 la Fed publica las minutas de su reunión del 8 y 9/12. El jueves 31/12 salen los subsidios por desempleo y el viernes 1/1 es feriado en EE.UU.",
  "termometro": [
   {
    "factor": "Inflación (PCE)",
@@ -36,17 +36,26 @@
   },
   {
    "titulo": "PMI de Chicago (★)",
-   "texto": "A las 11:45 sale el índice de actividad de diciembre. El mes anterior marcó 57,4. Sobre el previsto, las fuentes leídas hoy no coinciden (56,6 y 56,2), así que no lo fijamos."
+   "texto": "Salió en 53,9 contra 57,4 de noviembre y 56 previsto (MNI, vía Rio Times). Sigue sobre 50, pero marca el nivel más bajo desde agosto. Es un dato regional y volátil."
   },
   {
    "titulo": "Fin de año con poco volumen",
    "texto": "Entre Navidad y Año Nuevo se opera menos. Con poco volumen, un dato puede mover más el precio. Por eso conviene bajar el tamaño de las posiciones."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "PMI de Chicago (dic)",
+   "nota": "Índice de actividad de empresas de la región; sobre 50 indica expansión. Es un dato de impacto bajo.",
+   "salio": "53,9",
+   "previsto": "56,0",
+   "anterior": "57,4",
+   "sorpresa": "menor"
+  }
+ ],
  "fed": "El 9/12 la Fed subió la tasa 0,25 puntos, a un rango de 4% a 4,25%, con votación 12-0 (federalreserve.gov). El 16/12 Bowman dijo que la política monetaria 'no está en un rumbo prefijado' y que volverá a evaluar tras los datos de empleo e inflación de diciembre, antes de la reunión de enero (federalreserve.gov).",
  "mercado": [
-  "La sesión todavía no empezó: no hay movimientos de precios para citar. Las semanas de fin de año suelen tener poco volumen."
+  "Todavía no hay una medición de activos publicada para el dato de la mañana; la atención está en las minutas de la Fed de las 16:00."
  ],
  "leccion": "Las minutas de la Fed no cambian la tasa: muestran cómo pensaba el comité en la reunión pasada. El mercado las lee buscando pistas sobre las próximas decisiones, y a veces reacciona en pocos minutos.",
  "agenda": [
@@ -54,7 +63,9 @@
    "cuando": "2026-12-30T11:45:00-03:00",
    "evento": "PMI de Chicago (dic)",
    "anterior": "57,4",
-   "impacto": "bajo"
+   "impacto": "bajo",
+   "previsto": "56,0",
+   "salio": "53,9"
   },
   {
    "cuando": "2026-12-30T16:00:00-03:00",
@@ -115,7 +126,7 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *EE.UU. | miércoles 30/12, previa (hora Arg)*\n\n⭐ 11:45 PMI de Chicago (dic) (ant. 57,4)\n⭐⭐⭐ 16:00 Minutas de la Fed (reunión del 8 y 9/12)\n\nMañana: ⭐⭐ 10:30 subsidios por desempleo (prev. 185 mil, ant. 181 mil). El viernes 1/1 es feriado en EE.UU.\n\nLa semana próxima: ISM manufacturero (mar 5/1), JOLTS (mar 5/1), ISM de servicios (jue 7/1) y empleo NFP (vie 8/1), todos ⭐⭐⭐ salvo JOLTS ⭐⭐.\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *Valenttiel Macro · mediodía*\n\nEl PMI de Chicago de diciembre salió en 53,9 (previsto 56, anterior 57,4): sigue sobre 50 pero es el nivel más bajo desde agosto.\n\nA las 16:00 (hora Arg) salen las minutas de la Fed de la reunión del 8 y 9/12. Mañana, subsidios por desempleo; el viernes 1/1 es feriado en EE.UU.\n\nhttps://dalozyx-dot.github.io/valenttiel-macro/\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
   {
    "nombre": "Finviz: calendario económico (30/12 al 1/1)",
@@ -136,12 +147,32 @@
   {
    "nombre": "Reserva Federal: calendario de diciembre 2026",
    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "nombre": "Rio Times: Chicago Business Barometer de diciembre (cita a MNI)",
+   "url": "https://www.riotimesonline.com/united-states-chicago-pmi-december-2026/"
   }
  ],
  "novedades": [
   {
    "cuando": "2026-12-30T00:06:27-03:00",
    "texto": "Primer resumen del día: Hoy, a las 16:00, salen las minutas de la Fed; antes, el PMI de Chicago"
+  },
+  {
+   "cuando": "2026-12-30T13:06:07-03:00",
+   "texto": "Datos nuevos: PMI de Chicago (dic) 53,9."
+  }
+ ],
+ "mundo": [
+  {
+   "cuando": "2026-12-30T04:00:00-03:00",
+   "pais": "EUR",
+   "evento": "Spanish Flash CPI y/y",
+   "salio": "3.5%",
+   "fuente": {
+    "nombre": "INE (España): IPC adelantado de diciembre",
+    "url": "https://www.ine.es/dyngs/INEbase/en/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607"
+   }
   }
  ]
 }
