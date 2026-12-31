@@ -26,13 +26,13 @@
   }
  ],
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T00:06:24-03:00",
- "titular": "Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU.",
- "bajada": "A las 10:30 (hora Arg) salen los subsidios iniciales de la semana al 26/12: se espera 185 mil contra 181 mil previos. El viernes 1/1 los mercados de EE.UU. están cerrados y la semana próxima arrancan ISM, JOLTS, ADP y el informe de empleo.",
+ "actualizado": "2026-12-31T11:06:06-03:00",
+ "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
+ "bajada": "Los pedidos iniciales de la semana al 26/12 fueron 188 mil, contra 182 mil de la semana anterior (revisada desde 181 mil), según el Departamento de Trabajo. Mañana 1/1 los mercados de EE.UU. están cerrados y la semana próxima arrancan ISM, JOLTS y el informe de empleo.",
  "ideas": [
   {
    "titulo": "Subsidios por desempleo (★★)",
-   "texto": "Salen a las 10:30. Se espera 185 mil contra 181 mil de la semana anterior (Finviz). Es un termómetro semanal del empleo: un número muy distinto al previsto puede mover las expectativas sobre la Fed."
+   "texto": "Salieron 188 mil, 6 mil más que la semana anterior (revisada a 182 mil). El promedio de cuatro semanas subió a 186.250. Siguen en niveles bajos, algo que el DOL registra como dato administrativo y volátil en estas semanas de feriados."
   },
   {
    "titulo": "Último día del año, poco volumen",
@@ -43,19 +43,29 @@
    "texto": "El 1/1 no hay mercado en EE.UU. El martes 5/1 salen el ISM manufacturero y JOLTS, el jueves 7/1 el ISM de servicios y el viernes 8/1 el NFP (★★★)."
   }
  ],
- "datos": [],
+ "datos": [
+  {
+   "nombre": "Subsidios por desempleo iniciales (semana al 26/12)",
+   "nota": "Promedio de 4 semanas: 186.250, 1.750 más que antes. Reclamos continuos (semana al 19/12): 1,637 millones. Previsto: las fuentes consultadas difieren, por eso va s/d.",
+   "salio": "188 mil",
+   "previsto": "s/d",
+   "anterior": "182 mil (revisado desde 181 mil)",
+   "sorpresa": "sd"
+  }
+ ],
  "fed": "Las minutas del 8 y 9/12, publicadas ayer, mostraron apoyo unánime a la suba de 0,25 puntos, a 4%-4,25%, y que casi todos ven probables más subas (federalreserve.gov). Hoy no hay eventos de la Fed en la agenda.",
  "mercado": [
-  "La sesión de EE.UU. todavía no empezó. No hay cifras de un medio reconocido leídas hoy, así que no se informan movimientos."
+  "No hay cifras de mercado de un medio reconocido leídas hoy, así que no se informan movimientos."
  ],
  "leccion": "Los subsidios iniciales por desempleo se publican todos los jueves y miden cuánta gente pidió el beneficio por primera vez. Como cambian semana a semana, se mira el promedio de cuatro semanas para ver la tendencia y no un solo dato.",
  "agenda": [
   {
    "cuando": "2026-12-31T10:30:00-03:00",
    "evento": "Subsidios por desempleo iniciales (semana al 26/12)",
-   "previsto": "185 mil",
-   "anterior": "181 mil",
-   "impacto": "medio"
+   "previsto": "s/d",
+   "anterior": "182 mil",
+   "impacto": "medio",
+   "salio": "188 mil"
   },
   {
    "cuando": "2027-01-01T00:00:00-03:00",
@@ -104,8 +114,12 @@
    "impacto": "medio"
   }
  ],
- "mensaje": "📊 *Valenttiel Macro · previa*\n\nHoy 31/12:\n• 10:30 (Arg) · Subsidios por desempleo iniciales ★★ · previsto 185 mil, anterior 181 mil\n\nMañana 1/1 es feriado en EE.UU. La semana próxima: ISM manufacturero ★★★ (martes), ISM de servicios ★★★ (jueves) y NFP ★★★ (viernes 8/1).\n\nhttps://dalozyx-dot.github.io/valenttiel-macro/\n\n_Contenido educativo. No es asesoramiento financiero._",
+ "mensaje": "📊 *Valenttiel Macro · mañana*\n\nSalió hoy 31/12:\n• Subsidios por desempleo iniciales ★★ · 188 mil (anterior 182 mil, revisado desde 181 mil). Promedio de 4 semanas: 186.250.\n\nMañana 1/1 es feriado en EE.UU. La semana próxima: ISM manufacturero ★★★ (martes), ISM de servicios ★★★ (jueves) y NFP ★★★ (viernes 8/1).\n\nhttps://dalozyx-dot.github.io/valenttiel-macro/\n\n_Contenido educativo. No es asesoramiento financiero._",
  "fuentes": [
+  {
+   "nombre": "Departamento de Trabajo (DOL): subsidios semanales por desempleo",
+   "url": "https://www.dol.gov/ui/data.pdf"
+  },
   {
    "nombre": "Finviz: calendario económico (31/12 al 1/1)",
    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-31"
@@ -127,6 +141,10 @@
   {
    "cuando": "2026-12-31T00:06:24-03:00",
    "texto": "Primer resumen del día: Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU."
+  },
+  {
+   "cuando": "2026-12-31T11:06:06-03:00",
+   "texto": "Datos nuevos: Subsidios por desempleo iniciales (semana al 26/12) 188 mil."
   }
  ]
 }

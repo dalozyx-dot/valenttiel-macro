@@ -2,12 +2,16 @@
  "dias": [
   {
    "fecha": "2026-12-31",
-   "actualizado": "2026-12-31T00:06:24-03:00",
-   "titular": "Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU.",
+   "actualizado": "2026-12-31T11:06:06-03:00",
+   "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
    "novedades": [
     {
      "cuando": "2026-12-31T00:06:24-03:00",
      "texto": "Primer resumen del día: Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU."
+    },
+    {
+     "cuando": "2026-12-31T11:06:06-03:00",
+     "texto": "Datos nuevos: Subsidios por desempleo iniciales (semana al 26/12) 188 mil."
     }
    ]
   },
