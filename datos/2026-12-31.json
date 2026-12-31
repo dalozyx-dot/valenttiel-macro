@@ -26,7 +26,7 @@
   }
  ],
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T15:05:52-03:00",
+ "actualizado": "2026-12-31T17:06:23-03:00",
  "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
  "bajada": "Los pedidos iniciales de la semana al 26/12 fueron 188 mil, contra 182 mil de la semana anterior (revisada desde 181 mil), según el Departamento de Trabajo. Mañana 1/1 los mercados de EE.UU. están cerrados y la semana próxima arrancan ISM, JOLTS y el informe de empleo.",
  "ideas": [
@@ -55,7 +55,8 @@
  ],
  "fed": "Las minutas del 8 y 9/12, publicadas ayer, mostraron apoyo unánime a la suba de 0,25 puntos, a 4%-4,25%, y que casi todos ven probables más subas (federalreserve.gov). Hoy no hay eventos de la Fed en la agenda.",
  "mercado": [
-  "No hay cifras de mercado de un medio reconocido leídas hoy, así que no se informan movimientos."
+  "Antes de la apertura (según CNBC, 6:22 a.m. de Nueva York, 8:22 en Argentina), los futuros de acciones operaban a la baja en el último día de negociación del año, tras tres sesiones seguidas de pérdidas. El S&P 500 había cerrado el miércoles en 7.331,44 puntos y acumulaba +7,1% en 2026 (Nasdaq +6,4%, Dow casi +4%).",
+  "Según la misma nota, a las 5:20 a.m. de Nueva York el Brent subía 5,7%, a USD 89,14, y el WTI 5,7%, a USD 80,74, tras un reporte sobre una posible nueva ola de ataques de EE.UU. contra Irán. Todavía no leímos el cierre de hoy, así que no se informa."
  ],
  "leccion": "Los subsidios iniciales por desempleo se publican todos los jueves y miden cuánta gente pidió el beneficio por primera vez. Como cambian semana a semana, se mira el promedio de cuatro semanas para ver la tendencia y no un solo dato.",
  "agenda": [
@@ -135,6 +136,10 @@
   {
    "nombre": "Reserva Federal: minutas del FOMC del 8 y 9/12",
    "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+  },
+  {
+   "nombre": "CNBC: Wall Street's last test of 2026",
+   "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
   }
  ],
  "mundo": [
@@ -174,6 +179,10 @@
   },
   {
    "cuando": "2026-12-31T15:05:52-03:00",
+   "texto": "Se actualizó la lectura del mercado."
+  },
+  {
+   "cuando": "2026-12-31T17:06:23-03:00",
    "texto": "Se actualizó la lectura del mercado."
   }
  ]
