@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-31",
-   "actualizado": "2026-12-31T11:06:06-03:00",
+   "actualizado": "2026-12-31T13:06:21-03:00",
    "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
    "novedades": [
     {
@@ -12,6 +12,10 @@
     {
      "cuando": "2026-12-31T11:06:06-03:00",
      "texto": "Datos nuevos: Subsidios por desempleo iniciales (semana al 26/12) 188 mil."
+    },
+    {
+     "cuando": "2026-12-31T13:06:21-03:00",
+     "texto": "Se actualizó la lectura del mercado."
     }
    ]
   },
