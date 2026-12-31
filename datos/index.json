@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-31",
+   "actualizado": "2026-12-31T00:06:24-03:00",
+   "titular": "Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU.",
+   "novedades": [
+    {
+     "cuando": "2026-12-31T00:06:24-03:00",
+     "texto": "Primer resumen del día: Hoy salen los subsidios por desempleo; mañana es feriado en EE.UU."
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-30",
    "actualizado": "2026-12-30T17:06:30-03:00",
    "titular": "Minutas de la Fed: todos apoyaron la suba de 0,25 puntos y casi todos ven probables más subas",
