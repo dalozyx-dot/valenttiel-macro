@@ -26,7 +26,7 @@
   }
  ],
  "fecha": "2026-12-31",
- "actualizado": "2026-12-31T13:06:21-03:00",
+ "actualizado": "2026-12-31T15:05:52-03:00",
  "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
  "bajada": "Los pedidos iniciales de la semana al 26/12 fueron 188 mil, contra 182 mil de la semana anterior (revisada desde 181 mil), según el Departamento de Trabajo. Mañana 1/1 los mercados de EE.UU. están cerrados y la semana próxima arrancan ISM, JOLTS y el informe de empleo.",
  "ideas": [
@@ -137,6 +137,28 @@
    "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
   }
  ],
+ "mundo": [
+  {
+   "cuando": "2026-12-30T22:30:00-03:00",
+   "pais": "CNY",
+   "evento": "Manufacturing PMI",
+   "salio": "49.5",
+   "fuente": {
+    "nombre": "FXStreet (cita a la Oficina Nacional de Estadísticas de China)",
+    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
+   }
+  },
+  {
+   "cuando": "2026-12-31T12:30:00-03:00",
+   "pais": "USD",
+   "evento": "Natural Gas Storage",
+   "salio": "-79B",
+   "fuente": {
+    "nombre": "EIA (Weekly Natural Gas Storage Report)",
+    "url": "https://ir.eia.gov/ngs/ngs.html"
+   }
+  }
+ ],
  "novedades": [
   {
    "cuando": "2026-12-31T00:06:24-03:00",
@@ -149,18 +171,10 @@
   {
    "cuando": "2026-12-31T13:06:21-03:00",
    "texto": "Se actualizó la lectura del mercado."
-  }
- ],
- "mundo": [
+  },
   {
-   "cuando": "2026-12-30T22:30:00-03:00",
-   "pais": "CNY",
-   "evento": "Manufacturing PMI",
-   "salio": "49.5",
-   "fuente": {
-    "nombre": "FXStreet (cita a la Oficina Nacional de Estadísticas de China)",
-    "url": "https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132"
-   }
+   "cuando": "2026-12-31T15:05:52-03:00",
+   "texto": "Se actualizó la lectura del mercado."
   }
  ]
 }
