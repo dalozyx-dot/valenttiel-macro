@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2027-01-01",
+   "actualizado": "2027-01-01T00:06:17-03:00",
+   "titular": "Año Nuevo: mercados de EE.UU. cerrados; la semana arranca con ISM, JOLTS y cierra con el NFP",
+   "novedades": [
+    {
+     "cuando": "2027-01-01T00:06:17-03:00",
+     "texto": "Primer resumen del día: Año Nuevo: mercados de EE.UU. cerrados; la semana arranca con ISM, JOLTS y cierra con el NFP"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-31",
    "actualizado": "2026-12-31T17:06:23-03:00",
    "titular": "Subsidios por desempleo: 188 mil, 6 mil más que la semana previa",
