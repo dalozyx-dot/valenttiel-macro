@@ -1,6 +1,17 @@
 {
  "dias": [
   {
+   "fecha": "2027-01-02",
+   "actualizado": "2027-01-02T00:06:10-03:00",
+   "titular": "Fin de semana sin datos: la semana arranca con ISM, JOLTS y cierra con el NFP",
+   "novedades": [
+    {
+     "cuando": "2027-01-02T00:06:10-03:00",
+     "texto": "Primer resumen del día: Fin de semana sin datos: la semana arranca con ISM, JOLTS y cierra con el NFP"
+    }
+   ]
+  },
+  {
    "fecha": "2027-01-01",
    "actualizado": "2027-01-01T00:06:17-03:00",
    "titular": "Año Nuevo: mercados de EE.UU. cerrados; la semana arranca con ISM, JOLTS y cierra con el NFP",
